@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nomi444.github.io/Tool-Site/sitemap.xml

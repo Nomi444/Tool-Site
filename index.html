@@ -1,0 +1,1457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="CommerceKit — free eCommerce calculators and tools for Shopify merchants, entrepreneurs, marketers and agencies. Profit margin, break-even ROAS, COD returns, shipping, ad budgets, WhatsApp links and image resizing.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CommerceKit">
+<meta property="og:title" content="CommerceKit — Free eCommerce Tools & Calculators">
+<meta property="og:description" content="Know your numbers before you spend. Free profit, ROAS, COD, shipping and ad budget calculators for online sellers.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 22V10h3v9h9v3z' fill='white'/%3E%3C/svg%3E">
+<title>CommerceKit — Free eCommerce Tools & Calculators</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"CommerceKit","description":"Free eCommerce calculators and tools for Shopify merchants, entrepreneurs, digital marketers and agencies.","potentialAction":{"@type":"SearchAction","target":"#/tools?q={query}","query-input":"required name=query"}}
+</script>
+<style>
+:root{
+  --charcoal:#16161d; --charcoal2:#1e1e28; --ink:#1b1b24; --body:#454556; --muted:#71718a;
+  --bg:#ffffff; --bg2:#f6f6fb; --card:#ffffff; --line:#e6e6f0; --line2:#d9d9ea;
+  --indigo:#4f46e5; --indigo2:#6366f1; --indigo-soft:#eef0ff; --indigo-ink:#3730a3;
+  --green:#0e7a4d; --green-soft:#e6f6ee; --red:#c0272d; --red-soft:#fdecec; --amber:#9a6206; --amber-soft:#fdf3e0;
+  --radius:16px; --shadow:0 1px 2px rgba(22,22,29,.05),0 10px 30px -12px rgba(22,22,29,.14);
+  --shadow-lg:0 24px 60px -20px rgba(22,22,29,.35);
+}
+body.dark{
+  --ink:#f2f2f8; --body:#c3c3d4; --muted:#9696ad; --bg:#121218; --bg2:#191922; --card:#1c1c27;
+  --line:#2b2b3a; --line2:#3a3a4e; --indigo-soft:#26264a; --indigo-ink:#c7d2fe;
+  --green-soft:#123527; --red-soft:#3d1a1c; --amber-soft:#3a2c10;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -12px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,sans-serif;color:var(--body);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,h4{font-family:Sora,Manrope,sans-serif;color:var(--ink);line-height:1.15;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:var(--indigo);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--indigo2);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--indigo);color:#fff;padding:12px 18px;z-index:300;border-radius:0 0 10px 10px;font-weight:700;transition:top .15s}
+.skip:focus{top:0;color:#fff}
+/* ---------- header ---------- */
+header.site{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:800;font-size:20px;color:var(--ink);letter-spacing:-.02em;min-height:44px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--indigo),#7c6cf8);display:grid;place-items:center;color:#fff;flex:none}
+.logo span em{font-style:normal;color:var(--indigo)}
+.nav-links{display:flex;gap:4px;margin-left:18px}
+.nav-links a{color:var(--body);font-weight:600;font-size:15px;padding:9px 13px;border-radius:9px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:var(--bg2);color:var(--ink);text-decoration:none}
+.nav-links a[aria-current="page"]{color:var(--indigo);background:var(--indigo-soft)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.icon-btn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--body);display:grid;place-items:center}
+.icon-btn:hover{color:var(--ink);border-color:var(--line2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:11px;border:1px solid transparent;font-weight:700;font-size:15px;padding:11px 20px;min-height:46px;transition:background .15s,transform .15s;text-align:center}
+.btn:hover{text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--indigo);color:#fff}
+.btn-primary:hover{background:#4338ca}
+.btn-dark{background:var(--charcoal);color:#fff}
+.btn-dark:hover{background:#262633}
+body.dark .btn-dark{background:#fff;color:var(--charcoal)}
+.btn-ghost{background:var(--card);border-color:var(--line2);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn-white{background:#fff;color:var(--charcoal)}
+.btn-white:hover{background:var(--indigo-soft)}
+.btn-sm{padding:8px 15px;min-height:40px;font-size:14px;border-radius:9px}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.burger{display:none}
+/* ---------- hero ---------- */
+.hero{background:var(--charcoal);color:#c9c9da;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 380px at 85% -10%,rgba(99,102,241,.38),transparent 65%),
+  radial-gradient(520px 320px at -5% 110%,rgba(79,70,229,.25),transparent 65%),
+  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:auto,auto,44px 44px,44px 44px}
+.hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:72px 20px 80px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(99,102,241,.16);border:1px solid rgba(129,140,248,.4);color:#c7d2fe;font-weight:700;font-size:13px;padding:6px 13px;border-radius:999px}
+.hero h1{color:#fff;font-size:clamp(36px,5.2vw,58px);font-weight:800;margin:20px 0 16px}
+.hero h1 .grad{background:linear-gradient(92deg,#a5b4fc,#818cf8 55%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:18px;max-width:540px;color:#b9b9cc}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-points{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:14px;font-weight:600;color:#a7a7bd}
+.hero-points li{display:flex;gap:7px;align-items:center;list-style:none}
+.hero-points{padding:0}
+.hero-points svg{color:#818cf8;flex:none}
+/* hero mini calculator */
+.mini{background:#fff;color:var(--body);border-radius:20px;padding:24px;box-shadow:var(--shadow-lg)}
+body.dark .mini{background:var(--card)}
+.mini-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.mini-head h2{font-size:17px}
+.live-dot{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--green);text-transform:uppercase;letter-spacing:.06em}
+.live-dot::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.mini p.sub{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.field .help{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.45}
+.input-wrap{position:relative}
+.input-wrap .affix{position:absolute;top:50%;transform:translateY(-50%);font-weight:700;color:var(--muted);font-size:14px;pointer-events:none}
+.affix.l{left:13px}.affix.r{right:13px}
+input[type=number],input[type=text],input[type=email],input[type=url],input[type=tel],select,textarea{
+  width:100%;border:1.5px solid var(--line2);border-radius:11px;background:var(--card);color:var(--ink);
+  padding:11px 13px;min-height:48px;font-weight:600}
+textarea{min-height:110px;resize:vertical;font-weight:500}
+input.has-l{padding-left:30px}input.has-r{padding-right:36px}
+input:focus,select:focus,textarea:focus{border-color:var(--indigo);outline:3px solid var(--indigo-soft)}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--red)}
+.err{display:none;color:var(--red);font-size:13px;font-weight:600;margin-top:5px}
+.err.show{display:block}
+.mini-result{margin-top:18px;background:var(--charcoal);border-radius:14px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mini-result .lbl{font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#9d9db4}
+.mini-result .val{font-family:Sora,sans-serif;font-size:32px;font-weight:800;color:#fff;line-height:1.1}
+.mini-result .val.neg{color:#fca5a5}
+.mini-result .margin{text-align:right}
+.mini-result .margin .val{font-size:22px;color:#a5b4fc}
+.mini .full-link{display:inline-flex;margin-top:14px;font-weight:700;font-size:14.5px;min-height:36px;align-items:center;gap:6px}
+/* ---------- sections ---------- */
+section.block{padding:76px 0}
+section.block.alt{background:var(--bg2)}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--indigo)}
+.sec-head h2{font-size:clamp(27px,3.6vw,38px);margin:10px 0 12px}
+.sec-head p{font-size:17px;color:var(--muted)}
+/* tool cards */
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tool-grid.related{grid-template-columns:repeat(3,1fr)}
+.tool-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,box-shadow .15s;color:var(--body)}
+.tool-card:hover{border-color:var(--indigo2);box-shadow:var(--shadow);text-decoration:none}
+.tool-ic{width:46px;height:46px;border-radius:12px;background:var(--indigo-soft);color:var(--indigo);display:grid;place-items:center}
+.tool-card h3{font-size:17px}
+.tool-card p{font-size:14.5px;color:var(--muted);flex:1}
+.tool-meta{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700}
+.tag{font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--indigo-ink);background:var(--indigo-soft);padding:4px 9px;border-radius:999px}
+.tag.free{color:var(--green);background:var(--green-soft)}
+.open-link{color:var(--indigo);display:inline-flex;align-items:center;gap:5px}
+/* audience */
+.aud-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.aud{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.aud h3{font-size:16.5px;margin:12px 0 7px}
+.aud p{font-size:14.5px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--charcoal);border-radius:var(--radius);padding:28px;color:#b9b9cc}
+.step .num{font-family:"JetBrains Mono",monospace;color:#818cf8;font-weight:600;font-size:14px}
+.step h3{color:#fff;font-size:18px;margin:10px 0 8px}
+.step p{font-size:15px}
+/* page head */
+.page-head{padding:52px 0 8px}
+.page-head h1{font-size:clamp(30px,4.4vw,44px);margin:12px 0 12px}
+.page-head .lede{font-size:17.5px;color:var(--muted);max-width:720px}
+.crumbs{font-size:14px;font-weight:600;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--indigo)}
+/* directory controls */
+.dir-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:30px 0 8px}
+.search-box{flex:1;min-width:230px;position:relative}
+.search-box svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search-box input{padding-left:42px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 26px}
+.chip{border:1.5px solid var(--line2);background:var(--card);color:var(--body);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;min-height:40px}
+.chip:hover{border-color:var(--indigo);color:var(--indigo)}
+.chip[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.empty{border:1.5px dashed var(--line2);border-radius:var(--radius);padding:44px 24px;text-align:center;color:var(--muted)}
+.empty h3{margin-bottom:8px}
+/* tool page layout */
+.tool-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;margin:34px 0 10px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.panel h2{font-size:19px;margin-bottom:4px}
+.panel .panel-sub{font-size:14px;color:var(--muted);margin-bottom:20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-grid .span2{grid-column:span 2}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.results-panel{position:sticky;top:88px;background:var(--charcoal);border-color:var(--charcoal);color:#c9c9da}
+.results-panel h2{color:#fff}
+.results-panel .panel-sub{color:#9d9db4}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.metric{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px}
+.metric.hero-metric{grid-column:span 2;background:linear-gradient(135deg,rgba(99,102,241,.35),rgba(99,102,241,.12));border-color:rgba(129,140,248,.45)}
+.metric .m-lbl{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#a7a7bd}
+.metric .m-val{font-family:Sora,sans-serif;font-size:24px;font-weight:800;color:#fff;line-height:1.2;margin-top:3px;word-break:break-word}
+.metric.hero-metric .m-val{font-size:36px}
+.metric .m-val.pos{color:#6ee7b7}.metric .m-val.neg{color:#fca5a5}
+.metric .m-sub{font-size:13px;color:#a7a7bd;margin-top:2px}
+.breakdown{margin-top:18px;border-top:1px solid rgba(255,255,255,.12);padding-top:6px}
+.breakdown table{width:100%;border-collapse:collapse;font-size:14.5px}
+.breakdown td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.breakdown td:last-child{text-align:right;font-weight:700;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:14px}
+.insight{margin-top:16px;background:rgba(99,102,241,.16);border:1px solid rgba(129,140,248,.35);border-radius:12px;padding:14px 16px;font-size:14.5px;color:#dfe3ff}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn-outline-w{background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-outline-w:hover{border-color:#fff}
+.prose{max-width:760px}
+.prose h2{font-size:24px;margin:36px 0 12px}
+.prose h3{font-size:18px;margin:26px 0 8px}
+.prose p{margin-bottom:14px}
+.prose ul,.prose ol{margin:0 0 16px;padding-left:22px}
+.prose li{margin-bottom:7px}
+.formula{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-family:"JetBrains Mono",monospace;font-size:14.5px;color:var(--ink);overflow-x:auto;margin:14px 0 18px;line-height:1.8}
+body.dark .formula{background:var(--card)}
+.callout{background:var(--indigo-soft);border-radius:14px;padding:18px 20px;margin:20px 0;font-size:15px}
+.callout strong{color:var(--ink)}
+/* ad + affiliate */
+.ad-slot{border:1.5px dashed var(--line2);border-radius:var(--radius);padding:22px;text-align:center;color:var(--muted);margin:34px 0;background:var(--bg2)}
+.ad-slot .ad-lbl{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.ad-slot p{font-size:14px;margin:6px auto 12px;max-width:480px}
+.affiliate{background:var(--amber-soft);border-radius:14px;padding:16px 20px;font-size:14px;margin:26px 0;color:var(--body)}
+.affiliate strong{color:var(--ink)}
+/* pricing */
+.billing-toggle{display:inline-flex;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:4px;margin:26px 0 34px}
+.billing-toggle button{border:0;background:transparent;font-weight:700;color:var(--muted);padding:9px 20px;border-radius:999px;min-height:42px}
+.billing-toggle button[aria-pressed="true"]{background:var(--charcoal);color:#fff}
+body.dark .billing-toggle button[aria-pressed="true"]{background:#fff;color:var(--charcoal)}
+.save-badge{color:var(--green);font-size:12.5px;font-weight:800}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.plan.featured{border-color:var(--indigo);box-shadow:0 20px 44px -18px rgba(79,70,229,.4);position:relative}
+.plan .pop{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--indigo);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
+.plan h3{font-size:19px}
+.plan .plan-sub{font-size:14.5px;color:var(--muted);margin:6px 0 20px;min-height:44px}
+.price{font-family:Sora,sans-serif;font-size:44px;font-weight:800;color:var(--ink);line-height:1}
+.price small{font-size:15px;color:var(--muted);font-family:Manrope,sans-serif;font-weight:600}
+.price-note{font-size:13.5px;color:var(--muted);margin:8px 0 22px;min-height:20px}
+.plan ul{list-style:none;padding:0;margin:0 0 26px;flex:1}
+.plan li{display:flex;gap:10px;font-size:15px;padding:7px 0;align-items:flex-start}
+.plan li svg{color:var(--indigo);flex:none;margin-top:3px}
+.plan li.off{color:var(--muted)}
+.plan li.off svg{color:var(--line2)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);margin:20px 0}
+table.cmp{width:100%;border-collapse:collapse;font-size:15px;min-width:560px;background:var(--card)}
+table.cmp th,table.cmp td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left}
+table.cmp th{font-family:Sora,sans-serif;color:var(--ink);background:var(--bg2)}
+table.cmp td:not(:first-child),table.cmp th:not(:first-child){text-align:center}
+/* blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;color:var(--body)}
+.post-card:hover{border-color:var(--indigo2);box-shadow:var(--shadow);text-decoration:none}
+.post-art{height:150px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--charcoal2),var(--indigo))}
+.post-art.alt1{background:linear-gradient(135deg,#312e81,#6366f1)}
+.post-art.alt2{background:linear-gradient(135deg,#1e1e28,#4338ca)}
+.post-body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.post-body h3{font-size:18px;line-height:1.35}
+.post-body p{font-size:14.5px;color:var(--muted);flex:1}
+.post-meta{font-size:13px;color:var(--muted);font-weight:600;display:flex;gap:14px;flex-wrap:wrap}
+/* faq */
+.faq-list{max-width:820px}
+details.faq{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:var(--card)}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--ink);padding:18px 22px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary .chev{flex:none;color:var(--indigo);transition:transform .2s}
+details.faq[open ] summary .chev{transform:rotate(180deg)}
+details.faq .faq-a{padding:0 22px 20px;font-size:15.5px}
+/* forms / misc */
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start;margin-top:34px}
+.notice{border-radius:14px;padding:16px 20px;font-size:15px;margin-top:16px;display:none}
+.notice.show{display:block}
+.notice.ok{background:var(--green-soft);color:var(--ink)}
+.notice.warn{background:var(--amber-soft);color:var(--ink)}
+.wa-preview{background:#0b141a;border-radius:16px;padding:20px;min-height:150px}
+.wa-bubble{background:#005c4b;color:#e7ffdb;border-radius:10px 10px 2px 10px;padding:12px 14px;max-width:85%;margin-left:auto;font-size:14.5px;white-space:pre-wrap;word-break:break-word}
+.wa-link-box{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.wa-link-box input{flex:1;min-width:200px;font-family:"JetBrains Mono",monospace;font-size:13.5px}
+.dropzone{border:2px dashed var(--line2);border-radius:16px;padding:36px 20px;text-align:center;color:var(--muted);transition:border-color .15s,background .15s}
+.dropzone.drag{border-color:var(--indigo);background:var(--indigo-soft)}
+.dropzone h3{margin:12px 0 6px;font-size:17px}
+.img-preview{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:16px;background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0 0/20px 20px}
+.preset-row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+.range-row{display:flex;align-items:center;gap:14px}
+.range-row output{font-weight:800;color:var(--ink);min-width:52px;text-align:right}
+input[type=range]{flex:1;accent-color:var(--indigo);min-height:36px}
+.check-row{display:flex;gap:10px;align-items:center;font-weight:600;color:var(--ink);min-height:44px;cursor:pointer}
+.check-row input{width:20px;height:20px;accent-color:var(--indigo)}
+/* modal */
+.modal-back{position:fixed;inset:0;background:rgba(18,18,26,.62);z-index:150;display:none;place-items:center;padding:18px}
+.modal-back.open{display:grid}
+.modal{background:var(--card);border-radius:20px;max-width:480px;width:100%;padding:30px;box-shadow:var(--shadow-lg);max-height:90vh;overflow:auto}
+.modal h2{font-size:22px;margin-bottom:8px}
+.modal .x{float:right}
+.summary-box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0;font-size:15px}
+.summary-box .row{display:flex;justify-content:space-between;padding:5px 0;gap:16px}
+.summary-box .row b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--charcoal);color:#fff;font-weight:700;font-size:14.5px;padding:13px 22px;border-radius:12px;z-index:180;transition:transform .25s,opacity .25s;box-shadow:var(--shadow-lg);max-width:92vw;text-align:center;opacity:0;pointer-events:none;visibility:hidden}
+body.dark .toast{background:#fff;color:var(--charcoal)}
+.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+/* footer */
+footer.site{background:var(--charcoal);color:#a7a7bd;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px;padding:60px 20px 40px}
+.foot-grid h3{color:#fff;font-size:15px;margin-bottom:16px}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:4px}
+.foot-grid a{color:#a7a7bd;font-size:14.5px;display:inline-flex;min-height:34px;align-items:center}
+.foot-grid a:hover{color:#fff}
+.foot-brand p{font-size:14.5px;max-width:320px;margin-top:14px}
+.foot-brand .logo{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1180px;margin:0 auto}
+.cta-band{background:linear-gradient(120deg,var(--indigo),#6d5df6);border-radius:24px;padding:52px 40px;text-align:center;color:#e0e7ff}
+.cta-band h2{color:#fff;font-size:clamp(26px,3.6vw,36px);margin-bottom:12px}
+.cta-band p{max-width:560px;margin:0 auto 26px}
+.sitemap-list{columns:2;column-gap:40px;list-style:none;padding:0;margin:20px 0}
+.sitemap-list li{break-inside:avoid;margin-bottom:6px}
+.sitemap-list a{display:inline-flex;min-height:36px;align-items:center;font-weight:600}
+.mono{font-family:"JetBrains Mono",monospace;font-size:13.5px}
+@media(max-width:1020px){
+  .tool-grid,.aud-grid,.tool-grid.related{grid-template-columns:repeat(2,1fr)}
+  .hero-in{grid-template-columns:1fr;gap:40px;padding:54px 20px 64px}
+  .price-grid,.blog-grid,.steps{grid-template-columns:1fr}
+  .plan .plan-sub{min-height:0}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:12px 16px 18px;margin:0;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;font-size:16px}
+  .burger{display:grid}
+  .nav-cta{display:none}
+  .tool-layout,.two-col{grid-template-columns:1fr}
+  .results-panel{position:static}
+  section.block{padding:54px 0}
+  .sitemap-list{columns:1}
+}
+@media(max-width:560px){
+  .tool-grid,.aud-grid,.form-grid,.metric-grid,.mini-grid,.tool-grid.related{grid-template-columns:1fr}
+  .form-grid .span2,.metric.hero-metric{grid-column:span 1}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .panel{padding:20px}
+  .cta-band{padding:38px 22px}
+  .hero-cta .btn{flex:1}
+  .dir-controls select{width:100%}
+  table.cmp{min-width:0;font-size:13.5px}
+  table.cmp th,table.cmp td{padding:11px 9px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#/" aria-label="CommerceKit home">
+      <span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg></span>
+      <span>Commerce<em>Kit</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#/tools" data-nav="tools">Tools</a>
+      <a href="#/pricing" data-nav="pricing">Pricing</a>
+      <a href="#/blog" data-nav="blog">Blog</a>
+      <a href="#/faq" data-nav="faq">FAQ</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#/tools">Free tools</a>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="#/"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg></span><span>Commerce<em>Kit</em></span></a>
+      <p>Free eCommerce calculators and utilities for Shopify merchants, entrepreneurs, digital marketers and agencies — everywhere.</p>
+    </div>
+    <nav aria-label="Tools"><h3>Tools</h3><ul id="footTools"></ul></nav>
+    <nav aria-label="Company"><h3>Company</h3><ul>
+      <li><a href="#/pricing">Pricing</a></li><li><a href="#/blog">Blog</a></li>
+      <li><a href="#/faq">FAQ</a></li><li><a href="#/contact">Contact</a></li>
+      <li><a href="#/sitemap">Sitemap</a></li></ul></nav>
+    <nav aria-label="Legal"><h3>Legal</h3><ul>
+      <li><a href="#/privacy">Privacy Policy</a></li><li><a href="#/terms">Terms of Service</a></li>
+      <li><a href="#/faq">Affiliate Disclosure</a></li></ul></nav>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="year"></span> CommerceKit. Calculations run in your browser — your numbers are never uploaded.</span>
+    <span>Not affiliated with Shopify Inc. or Meta Platforms.</span>
+  </div>
+</footer>
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ================= helpers ================= */
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var CURRENCIES=[["USD","$"],["EUR","€"],["GBP","£"],["PKR","Rs"],["INR","₹"],["AED","د.إ"],["SAR","﷼"],["AUD","A$"],["CAD","C$"],["BDT","৳"]];
+function curSymbol(code){for(var i=0;i<CURRENCIES.length;i++)if(CURRENCIES[i][0]===code)return CURRENCIES[i][1];return code}
+function money(n,code){
+  if(!isFinite(n))return "—";
+  try{return new Intl.NumberFormat("en-US",{style:"currency",currency:code||"USD",maximumFractionDigits:2}).format(n)}
+  catch(e){return curSymbol(code)+" "+n.toFixed(2)}
+}
+function num(n,d){if(!isFinite(n))return "—";return n.toLocaleString("en-US",{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})}
+function pct(n,d){return isFinite(n)?num(n,d==null?1:d)+"%":"—"}
+var toastTimer=null;
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},2600)}
+function copyText(text,msg){
+  function done(){toast(msg||"Copied to clipboard")}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()})}
+  else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){toast("Copy failed — select and copy manually")}document.body.removeChild(ta)}
+}
+function openMail(subject,body){
+  var a=document.createElement("a");
+  a.href="mailto:?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  document.body.appendChild(a);a.click();a.remove();
+}
+function download(name,content,type){
+  var blob=content instanceof Blob?content:new Blob([content],{type:type||"text/plain"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400);
+  toast("Downloaded "+name);
+}
+var ICONS={
+  profit:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+  roas:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>',
+  discount:'<path d="M19 5L5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>',
+  cod:'<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/>',
+  shipping:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>',
+  ads:'<path d="M3 11l14-6v14L3 13z"/><path d="M7 13v6a2 2 0 0 0 4 0v-4"/><path d="M20 9a4 4 0 0 1 0 6"/>',
+  whatsapp:'<path d="M21 12a9 9 0 1 1-16.6 4.6L3 21l4.5-1.3A9 9 0 0 1 21 12z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.5-1.5 2.5-3 2.3C10.5 16.3 7.7 13.5 7.2 9c-.2-1.5.8-2.7 2.3-3l1 2.5z"/>',
+  image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
+  check:'<path d="M4 12.5l5 5L20 6.5"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  chev:'<path d="M6 9l6 6 6-6"/>',
+  copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
+  download:'<path d="M12 4v11M7 11l5 5 5-5M4 20h16"/>',
+  store:'<path d="M4 7l1.5-3h13L20 7M4 7h16M4 7v13h16V7M9 20v-6h6v6"/>',
+  rocket:'<path d="M12 15c5-4 7-8 7-12-4 0-8 2-12 7l-3 7 7-3z"/><circle cx="14.5" cy="9.5" r="1.8"/><path d="M5 15c-1.5 1-2 5-2 5s4-.5 5-2"/>',
+  chart:'<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-6 3 3 5-8"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3.5 3.5 0 0 1 0 6.6M21 20c0-2.8-1.9-5.1-4.5-5.8"/>'
+};
+function icon(name,size){return '<svg width="'+(size||22)+'" height="'+(size||22)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[name]||ICONS.check)+'</svg>'}
+var state={ads:true,plan:null,billing:"monthly"};
+
+/* ================= tool definitions ================= */
+/* field: id,label,affix ('$' replaced by currency symbol,'%','kg'...),def,help,min,max,step,type,options,span */
+var TOOLS=[
+{id:"profit-margin",icon:"profit",cat:"Pricing",name:"Profit Margin Calculator",
+ short:"True profit per order after product, shipping, fees and ad spend.",
+ intro:"Selling price minus product cost is not profit. This calculator deducts shipping, payment fees and advertising so you see the real margin on every order — and the break-even price below which you lose money.",
+ fields:[
+  {id:"price",label:"Selling price",affix:"$",def:49.99,min:0.01,help:"Price the customer pays for the product."},
+  {id:"shippingCharged",label:"Shipping charged to customer",affix:"$",def:4.99,min:0,help:"Enter 0 for free shipping."},
+  {id:"productCost",label:"Product cost (landed)",affix:"$",def:14.50,min:0,help:"Unit cost including freight and duties to your warehouse."},
+  {id:"shippingCost",label:"Your shipping cost",affix:"$",def:6.20,min:0,help:"What the carrier charges you per order."},
+  {id:"feePct",label:"Payment / platform fee",affix:"%",def:2.9,min:0,max:100,help:"e.g. Shopify Payments / Stripe percentage."},
+  {id:"feeFixed",label:"Fixed fee per order",affix:"$",def:0.30,min:0},
+  {id:"adCost",label:"Ad cost per order (CPA)",affix:"$",def:9.00,min:0,help:"Total ad spend ÷ orders. Enter 0 for organic."},
+  {id:"otherCost",label:"Packaging & other costs",affix:"$",def:1.10,min:0}
+ ],
+ formula:"Revenue = Price + Shipping charged\nFees = Revenue × Fee% + Fixed fee\nProfit = Revenue − Product − Shipping − Fees − Ads − Other\nMargin % = Profit ÷ Revenue × 100",
+ tips:["Use landed cost, not the supplier's sticker price — freight, duties and QC belong in unit cost.","If margin is under 15% after ads, a small CPC rise or return spike wipes out profit. Aim higher or raise AOV with bundles.","Re-run this whenever a supplier, carrier or ad account changes price."]},
+{id:"break-even-roas",icon:"roas",cat:"Advertising",name:"Break-Even ROAS Calculator",
+ short:"The minimum ROAS your ads must hit before you make a cent.",
+ intro:"Break-even ROAS tells you exactly how much revenue each ad dollar must return to cover product, shipping and fees. Run campaigns below it and you are paying to lose money; the target ROAS adds the profit margin you actually want.",
+ fields:[
+  {id:"aov",label:"Average order value (AOV)",affix:"$",def:65,min:0.01},
+  {id:"cogsPct",label:"Product cost (% of AOV)",affix:"%",def:32,min:0,max:100},
+  {id:"shipping",label:"Shipping cost per order",affix:"$",def:6.50,min:0},
+  {id:"feePct",label:"Payment / platform fees",affix:"%",def:3.2,min:0,max:100,help:"Percentage of order value, including fixed fees averaged in."},
+  {id:"other",label:"Other cost per order",affix:"$",def:1.50,min:0,help:"Packaging, inserts, handling."},
+  {id:"targetMargin",label:"Desired profit margin",affix:"%",def:15,min:0,max:95,help:"Profit you want left after ad spend."}
+ ],
+ formula:"Gross profit / order = AOV − COGS − Shipping − Fees − Other\nMax CPA (break-even) = Gross profit / order\nBreak-even ROAS = AOV ÷ Gross profit\nTarget ROAS = AOV ÷ (Gross profit − AOV × Target margin%)",
+ tips:["Compare break-even ROAS against blended ROAS (total revenue ÷ total ad spend), not just platform-reported ROAS.","Raising AOV with bundles lowers break-even ROAS faster than cutting product cost usually does.","If break-even ROAS is above ~4, paid social will be very hard — fix margins or AOV first."]},
+{id:"discount",icon:"discount",cat:"Pricing",name:"Discount Percentage Calculator",
+ short:"Sale price, savings and margin impact of any discount.",
+ intro:"Work out the real sale price and percentage off for promotions — and check the discount does not quietly erase your margin before you launch a sale.",
+ fields:[
+  {id:"original",label:"Original price",affix:"$",def:79.99,min:0.01},
+  {id:"mode",label:"I want to calculate",type:"select",def:"pct",options:[["pct","Discount % from sale price"],["sale","Sale price from discount %"]],span:1},
+  {id:"sale",label:"Sale price",affix:"$",def:59.99,min:0,help:"Used when calculating discount %."},
+  {id:"discountPct",label:"Discount percentage",affix:"%",def:25,min:0,max:100,help:"Used when calculating sale price."},
+  {id:"cost",label:"Product cost (optional)",affix:"$",def:28,min:0,help:"Add cost to see margin after the discount."}
+ ],
+ formula:"Discount % = (Original − Sale) ÷ Original × 100\nSale price = Original × (1 − Discount% ÷ 100)\nYou save = Original − Sale price",
+ tips:["A 25% discount needs roughly 33% more orders just to keep the same revenue — check volume can actually rise that much.","Stacking a discount code on a sale price compounds: 20% + 10% is 28% off, not 30%.","Show the original price struck through next to the sale price; it lifts conversion more than the percentage alone."]},
+{id:"cod-return-loss",icon:"cod",cat:"Operations",name:"COD Return Loss Calculator",
+ short:"What cash-on-delivery returns and refusals really cost you.",
+ intro:"With cash on delivery, every refused or returned parcel costs you two-way shipping and ties up stock. This calculator shows net profit across all orders, the loss buried in returns, and the return rate at which the model breaks.",
+ fields:[
+  {id:"orders",label:"Orders placed",def:1000,min:1,step:1,help:"Total COD orders in the period."},
+  {id:"aov",label:"Average order value",affix:"$",def:38,min:0.01},
+  {id:"productCost",label:"Product cost per order",affix:"$",def:12,min:0},
+  {id:"deliveryCost",label:"Delivery cost per order",affix:"$",def:4.50,min:0,help:"Outbound courier charge, paid on every order."},
+  {id:"returnCost",label:"Return shipping cost",affix:"$",def:3.50,min:0,help:"Charged when a parcel comes back."},
+  {id:"codFeePct",label:"COD collection fee",affix:"%",def:2,min:0,max:100,help:"Courier's % fee on collected cash."},
+  {id:"returnRate",label:"Return / refusal rate",affix:"%",def:22,min:0,max:100,help:"Share of orders never delivered or refused."},
+  {id:"adCost",label:"Ad cost per placed order",affix:"$",def:5,min:0,help:"Ad spend ÷ orders placed (not just delivered)."}
+ ],
+ formula:"Delivered = Orders × (1 − Return rate)\nRevenue = Delivered × AOV × (1 − COD fee%)\nCosts = Delivered×Product + Orders×Delivery\n        + Returns×Return shipping + Orders×Ad cost\nNet profit = Revenue − Costs",
+ tips:["Confirmation calls or WhatsApp verification before dispatch typically cut refusals sharply — model a lower return rate to see the payoff.","Partial advance payment (even just shipping) filters out non-serious buyers.","Track return rate by city and courier; the average hides routes that lose money on every parcel."]},
+{id:"shipping-cost",icon:"shipping",cat:"Operations",name:"Shipping Cost Calculator",
+ short:"Chargeable weight, volumetric weight and total landed shipping.",
+ intro:"Carriers charge on whichever is greater: actual weight or volumetric (dimensional) weight. Enter parcel size and your carrier rates to get the chargeable weight and a realistic per-parcel cost including fuel surcharge and insurance.",
+ fields:[
+  {id:"weight",label:"Actual weight",affix:"kg",def:1.2,min:0.01,step:0.01},
+  {id:"length",label:"Length",affix:"cm",def:35,min:0.1},
+  {id:"width",label:"Width",affix:"cm",def:25,min:0.1},
+  {id:"height",label:"Height",affix:"cm",def:12,min:0.1},
+  {id:"divisor",label:"Volumetric divisor",type:"select",def:"5000",options:[["5000","5000 (express / air)"],["6000","6000 (standard)"],["4000","4000 (some couriers)"]]},
+  {id:"baseRate",label:"Rate for first kg",affix:"$",def:8.50,min:0},
+  {id:"addRate",label:"Rate per additional kg",affix:"$",def:2.40,min:0},
+  {id:"fuelPct",label:"Fuel surcharge",affix:"%",def:12,min:0,max:200},
+  {id:"packaging",label:"Packaging cost",affix:"$",def:0.80,min:0},
+  {id:"declared",label:"Declared value (insurance)",affix:"$",def:60,min:0},
+  {id:"insurancePct",label:"Insurance rate",affix:"%",def:1,min:0,max:100,help:"Set 0 if you do not insure."}
+ ],
+ formula:"Volumetric kg = L × W × H ÷ Divisor\nChargeable kg = max(Actual, Volumetric), rounded up to 0.5 kg\nFreight = First kg + (Chargeable − 1) × Additional rate\nTotal = Freight × (1 + Fuel%) + Packaging + Insurance",
+ tips:["Shrinking the box often saves more than negotiating the rate — volumetric weight punishes empty space.","Round chargeable weight the way your carrier does; most bill in 0.5 kg steps.","Quote customers from chargeable weight, not scale weight, or bulky orders eat the margin."]},
+{id:"ad-budget",icon:"ads",cat:"Advertising",name:"Ad Budget Calculator",
+ short:"Budget needed for a revenue target — or revenue from a budget.",
+ intro:"Plan paid campaigns from the numbers that matter: conversion rate, click cost and order value. Work backwards from a revenue goal to the budget you need, or forwards from a budget to expected orders, CPA and ROAS.",
+ fields:[
+  {id:"mode",label:"Planning mode",type:"select",def:"target",options:[["target","Budget needed for a revenue target"],["forecast","Forecast from a fixed budget"]],span:2},
+  {id:"targetRevenue",label:"Target revenue",affix:"$",def:20000,min:0,help:"Used in target mode."},
+  {id:"budget",label:"Ad budget",affix:"$",def:4000,min:0,help:"Used in forecast mode."},
+  {id:"aov",label:"Average order value",affix:"$",def:64,min:0.01},
+  {id:"convRate",label:"Conversion rate",affix:"%",def:2.4,min:0.01,max:100,help:"Orders ÷ sessions (or clicks)."},
+  {id:"cpc",label:"Cost per click (CPC)",affix:"$",def:0.85,min:0.001,step:0.01},
+  {id:"days",label:"Campaign length",affix:"days",def:30,min:1,step:1}
+ ],
+ formula:"Orders needed = Target revenue ÷ AOV\nClicks needed = Orders ÷ Conversion rate\nBudget = Clicks × CPC\nCPA = CPC ÷ Conversion rate    ROAS = AOV ÷ CPA",
+ tips:["Use your store's real conversion rate from analytics, not the platform's optimistic default.","A 0.5-point conversion-rate lift cuts required budget more than most CPC negotiations.","Check the resulting CPA against your break-even CPA from the ROAS calculator before spending."]},
+{id:"whatsapp-link",icon:"whatsapp",cat:"Marketing",name:"WhatsApp Link Generator",
+ short:"Click-to-chat wa.me links with a pre-filled message.",
+ intro:"Create a WhatsApp click-to-chat link for your store, ads, Instagram bio or packaging. Customers tap once and land in a chat with your message already typed — no need to save your number first.",
+ custom:"whatsapp"},
+{id:"image-resizer",icon:"image",cat:"Marketing",name:"Image Resizer",
+ short:"Resize product photos to Shopify-ready dimensions in-browser.",
+ intro:"Resize and convert product images to the dimensions marketplaces expect — Shopify recommends up to 2048 × 2048 px. Everything happens on your device; images are never uploaded.",
+ custom:"image"}
+];
+function toolById(id){for(var i=0;i<TOOLS.length;i++)if(TOOLS[i].id===id)return TOOLS[i];return null}
+var CATS=["All","Pricing","Advertising","Operations","Marketing"];
+
+/* ================= calculations ================= */
+/* Each returns {metrics:[{l,v,sub,tone,hero}],rows:[[l,v]],insight,summary} or {error} */
+var CALC={
+"profit-margin":function(v,c){
+  var revenue=v.price+v.shippingCharged;
+  var fees=revenue*v.feePct/100+v.feeFixed;
+  var costs=v.productCost+v.shippingCost+fees+v.adCost+v.otherCost;
+  var profit=revenue-costs, margin=revenue?profit/revenue*100:0;
+  var markup=v.productCost?profit/v.productCost*100:0;
+  var feeRate=v.feePct/100;
+  var bePrice=feeRate<1?((v.productCost+v.shippingCost+v.feeFixed+v.adCost+v.otherCost)/(1-feeRate))-v.shippingCharged:NaN;
+  return{metrics:[
+    {l:"Profit per order",v:money(profit,c),hero:1,tone:profit>=0?"pos":"neg",sub:profit>=0?"You keep this on every order":"You lose this on every order"},
+    {l:"Profit margin",v:pct(margin),tone:margin>=15?"pos":(margin<0?"neg":"")},
+    {l:"Markup on product cost",v:pct(markup,0)},
+    {l:"Break-even price",v:money(Math.max(bePrice,0),c),sub:"Below this price you lose money"}],
+   rows:[["Revenue (price + shipping charged)",money(revenue,c)],["Product cost","− "+money(v.productCost,c)],["Shipping cost","− "+money(v.shippingCost,c)],["Payment / platform fees","− "+money(fees,c)],["Ad cost per order","− "+money(v.adCost,c)],["Packaging & other","− "+money(v.otherCost,c)],["Total costs","− "+money(costs,c)]],
+   insight:profit<0?"At these numbers every order loses "+money(-profit,c)+". Raise the price toward "+money(Math.max(bePrice,0),c)+"+, cut ad CPA, or bundle to lift order value."
+     :margin<15?"Margin is thin at "+pct(margin)+". A small CPC increase or a few returns can erase it — consider a price test or bundle."
+     :"Healthy margin of "+pct(margin)+" after ads. You can afford a CPA up to "+money(v.adCost+profit,c)+" before this product breaks even.",
+   summary:"Profit per order: "+money(profit,c)+" | Margin: "+pct(margin)+" | Break-even price: "+money(Math.max(bePrice,0),c)};
+},
+"break-even-roas":function(v,c){
+  var cogs=v.aov*v.cogsPct/100, fees=v.aov*v.feePct/100;
+  var gross=v.aov-cogs-v.shipping-fees-v.other;
+  if(gross<=0)return{error:"Costs already exceed your AOV — gross profit per order is "+money(gross,c)+". No ad spend can fix that; raise price/AOV or cut costs first."};
+  var beRoas=v.aov/gross;
+  var targetProfit=v.aov*v.targetMargin/100;
+  var maxCpaTarget=gross-targetProfit;
+  var targetRoas=maxCpaTarget>0?v.aov/maxCpaTarget:NaN;
+  return{metrics:[
+    {l:"Break-even ROAS",v:num(beRoas)+"×",hero:1,sub:"Ads must return at least this"},
+    {l:"Max CPA (break-even)",v:money(gross,c),sub:"Most you can pay per order"},
+    {l:"Gross profit / order",v:money(gross,c),sub:pct(gross/v.aov*100)+" of AOV before ads"},
+    {l:"Target ROAS ("+pct(v.targetMargin,0)+" margin)",v:isFinite(targetRoas)?num(targetRoas)+"×":"Not reachable",sub:isFinite(targetRoas)?"Max CPA "+money(maxCpaTarget,c):"Target margin exceeds gross profit"}],
+   rows:[["Average order value",money(v.aov,c)],["Product cost ("+pct(v.cogsPct,0)+")","− "+money(cogs,c)],["Shipping","− "+money(v.shipping,c)],["Fees ("+pct(v.feePct)+")","− "+money(fees,c)],["Other costs","− "+money(v.other,c)],["Gross profit before ads",money(gross,c)]],
+   insight:"Every "+money(1,c)+" of ad spend must bring back at least "+money(beRoas,c)+" in revenue. "+(beRoas>4?"That is a demanding target for cold traffic — improving AOV or margin will help more than tweaking ads.":"That is achievable for many stores with decent creative and landing pages."),
+   summary:"Break-even ROAS: "+num(beRoas)+"x | Max CPA: "+money(gross,c)+" | Target ROAS: "+(isFinite(targetRoas)?num(targetRoas)+"x":"n/a")};
+},
+"discount":function(v,c){
+  var sale,off;
+  if(v.mode==="pct"){sale=v.sale;if(sale>v.original)return{error:"Sale price is higher than the original price — that is a price increase, not a discount."};off=(v.original-sale)/v.original*100}
+  else{off=v.discountPct;sale=v.original*(1-off/100)}
+  var save=v.original-sale;
+  var marginAfter=v.cost>0?(sale-v.cost)/sale*100:NaN;
+  var marginBefore=v.cost>0?(v.original-v.cost)/v.original*100:NaN;
+  var volNeeded=off<100?(100/(100-off)-1)*100:NaN;
+  var metrics=[
+    {l:"Sale price",v:money(sale,c),hero:1,sub:"Customer pays this"},
+    {l:"Discount",v:pct(off),sub:"Off the original price"},
+    {l:"Customer saves",v:money(save,c)},
+    {l:"Extra orders to match revenue",v:isFinite(volNeeded)?"+"+pct(volNeeded,0):"—",sub:"Volume lift needed at this discount"}];
+  var rows=[["Original price",money(v.original,c)],["Discount","− "+money(save,c)+" ("+pct(off)+")"],["Sale price",money(sale,c)]];
+  if(v.cost>0){rows.push(["Margin before discount",pct(marginBefore)]);rows.push(["Margin after discount",pct(marginAfter)]);rows.push(["Profit per unit after discount",money(sale-v.cost,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:v.cost>0&&sale<v.cost?"Warning: the sale price is below your product cost of "+money(v.cost,c)+" — you lose "+money(v.cost-sale,c)+" per unit before shipping and fees."
+     :"At "+pct(off)+" off you need about "+pct(volNeeded,0)+" more orders to bring in the same revenue"+(v.cost>0?", and unit margin moves from "+pct(marginBefore)+" to "+pct(marginAfter):"")+".",
+   summary:"Original: "+money(v.original,c)+" | Sale: "+money(sale,c)+" | Discount: "+pct(off)+" | Saves: "+money(save,c)};
+},
+"cod-return-loss":function(v,c){
+  var returns=v.orders*v.returnRate/100, delivered=v.orders-returns;
+  var grossCollected=delivered*v.aov, codFees=grossCollected*v.codFeePct/100;
+  var revenue=grossCollected-codFees;
+  var productCosts=delivered*v.productCost;
+  var deliveryCosts=v.orders*v.deliveryCost;
+  var returnCosts=returns*v.returnCost;
+  var adCosts=v.orders*v.adCost;
+  var totalCosts=productCosts+deliveryCosts+returnCosts+adCosts;
+  var profit=revenue-totalCosts;
+  var perPlaced=v.orders?profit/v.orders:0, perDelivered=delivered?profit/delivered:0;
+  var lossPerReturn=v.deliveryCost+v.returnCost+v.adCost;
+  /* break-even return rate: solve profit(r)=0 per placed order */
+  var revPerDelivered=v.aov*(1-v.codFeePct/100)-v.productCost;
+  var fixedPerOrder=v.deliveryCost+v.adCost;
+  var denom=revPerDelivered+v.returnCost;
+  var beRate=denom>0?(revPerDelivered-fixedPerOrder)/denom*100:NaN;
+  return{metrics:[
+    {l:"Net profit",v:money(profit,c),hero:1,tone:profit>=0?"pos":"neg",sub:"Across "+num(v.orders,0)+" placed orders"},
+    {l:"Profit per placed order",v:money(perPlaced,c),tone:perPlaced>=0?"pos":"neg"},
+    {l:"Profit per delivered order",v:money(perDelivered,c)},
+    {l:"Break-even return rate",v:isFinite(beRate)?pct(Math.max(beRate,0)):"—",sub:"Above this rate the model loses money"}],
+   rows:[["Delivered orders",num(delivered,0)+" of "+num(v.orders,0)],["Returned / refused",num(returns,0)+" ("+pct(v.returnRate,0)+")"],["Cash collected",money(grossCollected,c)],["COD collection fees","− "+money(codFees,c)],["Product cost (delivered only)","− "+money(productCosts,c)],["Delivery cost (all orders)","− "+money(deliveryCosts,c)],["Return shipping","− "+money(returnCosts,c)],["Ad spend","− "+money(adCosts,c)],["Loss buried in each return",money(lossPerReturn,c)]],
+   insight:profit<0?"This COD model loses "+money(-profit,c)+" overall. Returns cost "+money(lossPerReturn,c)+" each before lost margin — confirmation calls, partial prepayment or a lower return rate are essential."
+     :"Returns burn "+money(returnCosts+returns*(v.deliveryCost+v.adCost),c)+" in shipping and ads. Cutting the return rate by 5 points would add roughly "+money(v.orders*0.05*(revPerDelivered+v.returnCost),c)+" in profit.",
+   summary:"Net profit: "+money(profit,c)+" | Per placed order: "+money(perPlaced,c)+" | Break-even return rate: "+(isFinite(beRate)?pct(Math.max(beRate,0)):"n/a")};
+},
+"shipping-cost":function(v,c){
+  var divisor=parseFloat(v.divisor)||5000;
+  var volumetric=v.length*v.width*v.height/divisor;
+  var chargeableRaw=Math.max(v.weight,volumetric);
+  var chargeable=Math.ceil(chargeableRaw*2)/2;
+  var freight=v.baseRate+Math.max(chargeable-1,0)*v.addRate;
+  var fuel=freight*v.fuelPct/100;
+  var insurance=v.declared*v.insurancePct/100;
+  var total=freight+fuel+v.packaging+insurance;
+  return{metrics:[
+    {l:"Total shipping cost",v:money(total,c),hero:1,sub:"Per parcel, all-in"},
+    {l:"Chargeable weight",v:num(chargeable,1)+" kg",sub:volumetric>v.weight?"Volumetric weight wins":"Actual weight wins"},
+    {l:"Volumetric weight",v:num(volumetric)+" kg"},
+    {l:"Cost per kg",v:money(chargeable?total/chargeable:0,c)}],
+   rows:[["Actual weight",num(v.weight)+" kg"],["Volumetric weight ("+num(v.length,0)+"×"+num(v.width,0)+"×"+num(v.height,0)+" ÷ "+num(divisor,0)+")",num(volumetric)+" kg"],["Chargeable weight (0.5 kg steps)",num(chargeable,1)+" kg"],["Freight",money(freight,c)],["Fuel surcharge ("+pct(v.fuelPct,0)+")",money(fuel,c)],["Packaging",money(v.packaging,c)],["Insurance ("+pct(v.insurancePct)+" of "+money(v.declared,c)+")",money(insurance,c)]],
+   insight:volumetric>v.weight?"You are paying for air: volumetric weight ("+num(volumetric)+" kg) beats actual weight ("+num(v.weight)+" kg). A smaller box could cut this bill directly."
+     :"Actual weight drives the price. Negotiating the per-kg rate or consolidating parcels will help most.",
+   summary:"Total shipping: "+money(total,c)+" | Chargeable weight: "+num(chargeable,1)+" kg | Volumetric: "+num(volumetric)+" kg"};
+},
+"ad-budget":function(v,c){
+  var conv=v.convRate/100;
+  var cpa=v.cpc/conv, roas=v.aov/cpa;
+  var orders,clicks,budget,revenue;
+  if(v.mode==="target"){revenue=v.targetRevenue;orders=revenue/v.aov;clicks=orders/conv;budget=clicks*v.cpc}
+  else{budget=v.budget;clicks=budget/v.cpc;orders=clicks*conv;revenue=orders*v.aov}
+  return{metrics:[
+    {l:v.mode==="target"?"Budget required":"Expected revenue",v:money(v.mode==="target"?budget:revenue,c),hero:1,sub:"Over "+num(v.days,0)+" days ("+money((v.mode==="target"?budget:revenue)/v.days,c)+" / day)"},
+    {l:"Expected orders",v:num(orders,0),sub:num(orders/v.days,1)+" per day"},
+    {l:"Cost per acquisition",v:money(cpa,c),sub:"CPC ÷ conversion rate"},
+    {l:"Expected ROAS",v:num(roas)+"×",sub:"Revenue ÷ ad spend"}],
+   rows:[["Average order value",money(v.aov,c)],["Conversion rate",pct(v.convRate)],["Cost per click",money(v.cpc,c)],["Clicks needed",num(clicks,0)],["Orders",num(orders,0)],["Revenue",money(revenue,c)],["Ad budget",money(budget,c)],["Daily budget",money(budget/v.days,c)]],
+   insight:"At a "+money(cpa,c)+" CPA you need gross profit per order above that figure to profit — cross-check with the Break-Even ROAS calculator (your ROAS here is "+num(roas)+"×).",
+   summary:(v.mode==="target"?"Budget required: "+money(budget,c):"Expected revenue: "+money(revenue,c))+" | Orders: "+num(orders,0)+" | CPA: "+money(cpa,c)+" | ROAS: "+num(roas)+"x"};
+}
+};
+
+/* ================= shared UI pieces ================= */
+function toolCard(t){
+  return '<a class="tool-card" href="#/tools/'+t.id+'"><span class="tool-ic">'+icon(t.icon)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.short)+'</p>'+
+  '<span class="tool-meta"><span class="tag">'+esc(t.cat)+'</span><span class="open-link">Open tool '+icon("arrow",15)+'</span></span></a>';
+}
+function adSlot(){
+  if(!state.ads)return "";
+  return '<aside class="ad-slot" aria-label="Advertisement"><span class="ad-lbl">Advertisement</span>'+
+  '<p>This placement is reserved for a sponsor or ad network unit. It never affects calculator results.</p>'+
+  '<button class="btn btn-ghost btn-sm" type="button" data-hide-ads>Hide ad placements for this session</button></aside>';
+}
+function affiliateBox(){
+  return '<aside class="affiliate"><strong>Affiliate disclosure:</strong> Some links on CommerceKit may be affiliate links. If you sign up through them we may earn a commission at no extra cost to you. Recommendations are based on the tools we would use ourselves, and every calculator stays free either way.</aside>';
+}
+function faqItem(q,a){return '<details class="faq"><summary>'+esc(q)+'<span class="chev">'+icon("chev",19)+'</span></summary><div class="faq-a">'+a+'</div></details>'}
+var FAQS=[
+["Are the CommerceKit tools really free?","Yes. Every calculator and utility on this site is free to use with no sign-up. The optional Pro plan adds saved scenarios, exports and team features for power users — it never locks the core calculations."],
+["Do you store the numbers I enter?","No. All calculations run locally in your browser. Your costs, prices and ad data are never uploaded to a server, which also means results disappear when you close the tab unless you copy or download them."],
+["Which platforms do the tools work for?","The formulas are platform-agnostic and work for Shopify, WooCommerce, Amazon, Etsy and custom stores. Fee fields let you plug in your platform's exact rates."],
+["How accurate are the calculations?","Each tool uses the standard industry formula shown on its page. Accuracy depends on your inputs — use landed product cost, real conversion rates and blended ad spend for decisions you can trust."],
+["What is break-even ROAS and why does it matter?","It is the minimum revenue each ad dollar must return to cover product, shipping and fees. Below it you lose money on every sale; above it you profit. It is the single most useful number for judging ad campaigns."],
+["Can I use CommerceKit for client work?","Yes — agencies use the calculators in audits and proposals. The Agency plan adds white-label exports and shared workspaces. Please do not resell the tools themselves as your own product."],
+["Do you use affiliate links or ads?","Some pages contain clearly labelled advertisement placements and affiliate links, disclosed where they appear. They never influence calculator results or rankings."],
+["How do I report a bug or request a tool?","Use the contact page. Tell us the tool, the inputs you used and what you expected — that is usually enough for us to reproduce and fix it quickly."]
+];
+
+/* ================= blog ================= */
+var POSTS=[
+{slug:"break-even-roas-guide",cat:"Advertising",mins:6,date:"2026-11-18",art:"",ic:"roas",
+ title:"Break-Even ROAS: The Only Ad Number That Matters",
+ excerpt:"Platform ROAS is vanity. Break-even ROAS tells you whether a campaign makes or loses money — here is how to calculate and use it.",
+ body:'<p>Every ad platform reports ROAS, and almost none of them tell you whether you actually made money. A 3× ROAS is profitable for a store with 60% margins and a disaster for one with 25% margins. Break-even ROAS fixes that by anchoring ads to your real costs.</p><h2>The formula</h2><div class="formula">Gross profit / order = AOV − COGS − Shipping − Fees − Other<br>Break-even ROAS = AOV ÷ Gross profit / order</div><p>If your average order is $65 and gross profit before ads is $26, break-even ROAS is 2.5×. Every ad dollar must return $2.50 in revenue before you earn anything.</p><h2>Use blended ROAS, not platform ROAS</h2><p>Platforms over-claim conversions, especially after iOS privacy changes. Compare break-even ROAS against blended ROAS instead: total store revenue divided by total ad spend across all channels. It is harder to game and matches your bank account.</p><h2>Three ways to lower break-even ROAS</h2><ul><li><strong>Raise AOV</strong> with bundles, thresholds for free shipping and post-purchase offers. This is usually the fastest lever.</li><li><strong>Improve gross margin</strong> by renegotiating product cost or shipping rates.</li><li><strong>Cut per-order costs</strong> — packaging, payment fees and app bloat add up.</li></ul><p>Run your own numbers in the <a href="#/tools/break-even-roas">Break-Even ROAS Calculator</a>, then set campaign targets at least 20% above break-even to leave room for returns and refunds.</p>'},
+{slug:"cod-returns-profit",cat:"Operations",mins:7,date:"2026-10-27",art:"alt1",ic:"cod",
+ title:"COD Returns Are Eating Your Profit. Here Is the Math.",
+ excerpt:"A 25% refusal rate does not cost you 25% of profit — it can cost all of it. Work through the real economics of cash on delivery.",
+ body:'<p>Cash on delivery opens markets where card penetration is low, but refused parcels are brutally expensive: you pay outbound delivery, return shipping and the ad cost that generated the order, and earn nothing.</p><h2>What one refusal really costs</h2><p>Add delivery, return shipping and ad cost per placed order. On a typical $38 order that is often $12 or more burned per refusal — before counting damaged stock and cash tied up in transit.</p><h2>Find your break-even return rate</h2><p>Every COD operation has a refusal rate at which profit hits zero. Knowing yours turns arguments into arithmetic: if you are above it, no amount of ad scaling helps. Model it with the <a href="#/tools/cod-return-loss">COD Return Loss Calculator</a>.</p><h2>Levers that actually move the rate</h2><ul><li><strong>Confirmation before dispatch</strong> — a call or WhatsApp message confirming the order and address.</li><li><strong>Partial prepayment</strong> — even collecting shipping upfront filters out non-serious buyers.</li><li><strong>Route-level tracking</strong> — return rates vary wildly by city and courier; stop serving routes that lose money.</li><li><strong>Faster delivery</strong> — every extra day in transit raises refusal odds.</li></ul><p>Cutting refusals from 25% to 18% often adds more profit than a month of ad optimisation.</p>'},
+{slug:"profit-margin-mistakes",cat:"Pricing",mins:5,date:"2026-09-30",art:"alt2",ic:"profit",
+ title:"5 Profit Margin Mistakes Shopify Sellers Keep Making",
+ excerpt:"Price minus product cost is not profit. The five costs sellers forget — and how each one quietly turns winning products into losses.",
+ body:'<p>Most "winning products" that fail were never profitable; the spreadsheet just forgot a few lines. These are the five omissions we see most.</p><h2>1. Using supplier price instead of landed cost</h2><p>Freight, duties, inspection and warehousing belong in unit cost. A $10 product is often a $13 product by the time it reaches your shelf.</p><h2>2. Ignoring payment and platform fees</h2><p>Percentage plus fixed fees take roughly 3% of every order, including the shipping you charge. On thin margins that is the whole profit.</p><h2>3. Treating shipping as the customer\'s problem</h2><p>If you charge $4.99 and pay $6.20, the $1.21 difference comes out of margin on every single order.</p><h2>4. Forgetting ad cost per order</h2><p>Divide total ad spend by orders — including the campaigns that "didn\'t work". Blended CPA is the honest number.</p><h2>5. No allowance for returns</h2><p>Even a 5% return rate with two-way shipping deserves a line in your margin math.</p><p>Put every line into the <a href="#/tools/profit-margin">Profit Margin Calculator</a> and check the break-even price before your next price change or sale.</p>'}
+];
+function postCard(p,i){
+  return '<a class="post-card" href="#/blog/'+p.slug+'"><div class="post-art '+p.art+'">'+icon(p.ic,54)+'</div><div class="post-body">'+
+  '<span class="tag" style="align-self:flex-start">'+esc(p.cat)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p>'+
+  '<span class="post-meta"><span>'+new Date(p.date+"T00:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})+'</span><span>'+p.mins+' min read</span></span></div></a>';
+}
+
+/* ================= views ================= */
+function viewHome(){
+  var cards=TOOLS.map(toolCard).join("");
+  return ''+
+  '<section class="hero"><div class="wrap hero-in">'+
+    '<div><span class="eyebrow">'+icon("chart",15)+' Free tools for online sellers</span>'+
+    '<h1>Know your numbers <span class="grad">before you spend.</span></h1>'+
+    '<p class="lede">CommerceKit gives Shopify merchants, entrepreneurs, marketers and agencies the calculators they actually need — profit, ROAS, COD returns, shipping and ad budgets — free, instant and private.</p>'+
+    '<div class="hero-cta"><a class="btn btn-primary" href="#/tools">Browse all tools '+icon("arrow",17)+'</a><a class="btn btn-white" href="#/pricing">See Pro plans</a></div>'+
+    '<ul class="hero-points"><li>'+icon("check",16)+' No sign-up</li><li>'+icon("check",16)+' Runs in your browser</li><li>'+icon("check",16)+' 8 free tools</li></ul></div>'+
+    '<div class="mini" aria-label="Try the profit margin calculator">'+
+      '<div class="mini-head"><h2>Profit per order</h2><span class="live-dot">Live</span></div>'+
+      '<p class="sub">Try it now — edit the numbers and watch profit update. Includes an estimated payment fee of 2.9% + $0.30 per order.</p>'+
+      '<div class="mini-grid">'+
+        '<div class="field"><label for="m-price">Selling price</label><div class="input-wrap"><span class="affix l">$</span><input id="m-price" class="has-l" type="number" inputmode="decimal" value="49.99" min="0" step="0.01"></div></div>'+
+        '<div class="field"><label for="m-cost">Product cost</label><div class="input-wrap"><span class="affix l">$</span><input id="m-cost" class="has-l" type="number" inputmode="decimal" value="14.50" min="0" step="0.01"></div></div>'+
+        '<div class="field"><label for="m-ship">Shipping cost</label><div class="input-wrap"><span class="affix l">$</span><input id="m-ship" class="has-l" type="number" inputmode="decimal" value="6.20" min="0" step="0.01"></div></div>'+
+        '<div class="field"><label for="m-ads">Ad cost / order</label><div class="input-wrap"><span class="affix l">$</span><input id="m-ads" class="has-l" type="number" inputmode="decimal" value="9.00" min="0" step="0.01"></div></div>'+
+      '</div>'+
+      '<div class="mini-result" aria-live="polite"><div><div class="lbl">Profit / order</div><div class="val" id="m-profit">$0.00</div></div>'+
+      '<div class="margin"><div class="lbl">Margin</div><div class="val" id="m-margin">0%</div></div></div>'+
+      '<p class="sub" id="m-fees" style="margin:12px 0 0"></p>'+
+      '<a class="full-link" href="#/tools/profit-margin">Open the full calculator '+icon("arrow",15)+'</a>'+
+    '</div>'+
+  '</div></section>'+
+
+  '<section class="block"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">The toolkit</span><h2>Every number a store runs on</h2>'+
+    '<p>Eight focused tools, each with the real formula, clear inputs and an answer you can act on in seconds.</p></div>'+
+    '<div class="tool-grid">'+cards+'</div>'+
+  '</div></section>'+
+
+  '<section class="block alt"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">Who it is for</span><h2>Built for people who sell online</h2></div>'+
+    '<div class="aud-grid">'+
+      aud("store","Shopify merchants","Check true margin before a sale, a price change or a new supplier — fees and shipping included.")+
+      aud("rocket","Entrepreneurs","Validate a product idea with break-even price and ROAS before spending on inventory or ads.")+
+      aud("ads","Digital marketers","Set CPA and ROAS targets from real margins, and size budgets from conversion rate, not guesses.")+
+      aud("users","Agencies","Run the same numbers in audits and client proposals, then export clean summaries to share.")+
+    '</div></div></section>'+
+
+  '<section class="block"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">How it works</span><h2>Answers in three steps</h2></div>'+
+    '<div class="steps">'+
+      '<div class="step"><span class="num">01</span><h3>Pick a tool</h3><p>Profit, ROAS, COD, shipping, ads, discounts, WhatsApp links or image resizing.</p></div>'+
+      '<div class="step"><span class="num">02</span><h3>Enter your numbers</h3><p>Example values are pre-filled so you can see the shape of the answer, then replace them with yours.</p></div>'+
+      '<div class="step"><span class="num">03</span><h3>Act on the result</h3><p>Get the headline figure, a full breakdown and a plain-English insight. Copy or download the summary.</p></div>'+
+    '</div>'+
+    adSlot()+
+  '</div></section>'+
+
+  '<section class="block alt"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">From the blog</span><h2>Guides that respect your margin</h2></div>'+
+    '<div class="blog-grid">'+POSTS.map(postCard).join("")+'</div>'+
+  '</div></section>'+
+
+  '<section class="block"><div class="wrap">'+
+    '<div class="sec-head center"><span class="kicker">FAQ</span><h2>Common questions</h2></div>'+
+    '<div class="faq-list" style="margin:0 auto">'+FAQS.slice(0,4).map(function(f){return faqItem(f[0],"<p>"+esc(f[1])+"</p>")}).join("")+'</div>'+
+    '<p style="text-align:center;margin-top:24px"><a class="btn btn-ghost" href="#/faq">Read all FAQs</a></p>'+
+    '<div class="cta-band" style="margin-top:64px"><h2>Start with the number that matters most</h2>'+
+    '<p>Run your best-selling product through the profit calculator and see what you really keep on every order.</p>'+
+    '<a class="btn btn-white" href="#/tools/profit-margin">Calculate my profit '+icon("arrow",17)+'</a></div>'+
+  '</div></section>';
+  function aud(ic,t,d){return '<div class="aud"><span class="tool-ic">'+icon(ic)+'</span><h3>'+t+'</h3><p>'+d+'</p></div>'}
+}
+
+function viewTools(query){
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Tools</span></nav>'+
+  '<h1>Free eCommerce tools</h1><p class="lede">Calculators and utilities for pricing, advertising and operations. Every tool is free, needs no account, and runs entirely in your browser.</p></div>'+
+  '<div class="dir-controls"><div class="search-box">'+icon("roas",18)+
+  '<label class="sr-only" for="toolSearch" style="position:absolute;left:-9999px">Search tools</label>'+
+  '<input id="toolSearch" type="text" placeholder="Search tools — try “ROAS” or “shipping”" value="'+esc(query||"")+'" autocomplete="off"></div>'+
+  '<label style="font-weight:700;color:var(--ink);font-size:14px">Sort <select id="toolSort" style="width:auto;min-height:48px;margin-left:6px"><option value="pop">Most useful</option><option value="az">Name A–Z</option><option value="cat">Category</option></select></label></div>'+
+  '<div class="chips" role="group" aria-label="Filter by category">'+CATS.map(function(c,i){return '<button class="chip" type="button" data-cat="'+c+'" aria-pressed="'+(i===0)+'">'+c+'</button>'}).join("")+'</div>'+
+  '<p id="toolCount" aria-live="polite" style="font-weight:600;color:var(--muted);margin-bottom:16px"></p>'+
+  '<div class="tool-grid" id="toolGrid" style="padding-bottom:20px"></div>'+
+  '<div id="toolEmpty"></div>'+adSlot()+affiliateBox()+
+  '<div style="height:30px"></div></div>';
+}
+function bindTools(){
+  var cat="All";
+  function render(){
+    var q=($("#toolSearch").value||"").toLowerCase().trim();
+    var sort=$("#toolSort").value;
+    var list=TOOLS.filter(function(t){
+      return (cat==="All"||t.cat===cat)&&(!q||(t.name+" "+t.short+" "+t.cat).toLowerCase().indexOf(q)>-1);
+    });
+    if(sort==="az")list=list.slice().sort(function(a,b){return a.name.localeCompare(b.name)});
+    if(sort==="cat")list=list.slice().sort(function(a,b){return a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name)});
+    $("#toolGrid").innerHTML=list.map(toolCard).join("");
+    $("#toolCount").textContent=list.length+" of "+TOOLS.length+" tools";
+    $("#toolEmpty").innerHTML=list.length?"":'<div class="empty"><h3>No tools match that search</h3><p>Try a different keyword or category.</p><p style="margin-top:16px"><button class="btn btn-primary btn-sm" type="button" id="clearSearch">Clear search</button></p></div>';
+    var cb=$("#clearSearch");if(cb)cb.addEventListener("click",function(){$("#toolSearch").value="";cat="All";syncChips();render();$("#toolSearch").focus()});
+  }
+  function syncChips(){$$("[data-cat]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-cat")===cat))})}
+  $("#toolSearch").addEventListener("input",render);
+  $("#toolSort").addEventListener("change",render);
+  $$("[data-cat]").forEach(function(b){b.addEventListener("click",function(){cat=b.getAttribute("data-cat");syncChips();render()})});
+  render();
+}
+
+function fieldHTML(f){
+  var id="f-"+f.id;
+  var inner;
+  if(f.type==="select"){
+    inner='<select id="'+id+'" name="'+f.id+'">'+f.options.map(function(o){
+      return '<option value="'+esc(o[0])+'"'+(String(f.def)===String(o[0])?" selected":"")+'>'+esc(o[1])+'</option>'}).join("")+'</select>';
+  }else{
+    var affix=f.affix?'<span class="affix '+(f.affix==="$"?"l":"r")+'" '+(f.affix==="$"?'data-cur-affix':"")+' aria-hidden="true">'+esc(f.affix)+'</span>':"";
+    inner='<div class="input-wrap">'+affix+'<input id="'+id+'" name="'+f.id+'" type="number" inputmode="decimal" value="'+f.def+'" '+
+      (f.min!=null?'min="'+f.min+'" ':"")+(f.max!=null?'max="'+f.max+'" ':"")+'step="'+(f.step||"any")+'" class="'+(f.affix==="$"?"has-l":f.affix?"has-r":"")+'" aria-describedby="err-'+f.id+(f.help?" help-"+f.id:"")+'"></div>';
+  }
+  return '<div class="field'+(f.span===2?" span2":"")+'"><label for="'+id+'">'+esc(f.label)+'</label>'+inner+
+    (f.help?'<p class="help" id="help-'+f.id+'">'+esc(f.help)+'</p>':"")+
+    '<p class="err" id="err-'+f.id+'" role="alert"></p></div>';
+}
+function viewTool(t){
+  var related=TOOLS.filter(function(x){return x.id!==t.id&&(x.cat===t.cat)}).concat(TOOLS.filter(function(x){return x.id!==t.id&&x.cat!==t.cat})).slice(0,3);
+  var main;
+  if(t.custom==="whatsapp")main=whatsappHTML();
+  else if(t.custom==="image")main=imageHTML();
+  else main=
+  '<div class="tool-layout">'+
+    '<form class="panel" id="calcForm" novalidate><h2>Your numbers</h2>'+
+    '<p class="panel-sub">Example values are pre-filled — replace them with yours. Results update as you type.</p>'+
+    '<div class="field" style="margin-bottom:16px"><label for="currency">Currency</label><select id="currency">'+
+      CURRENCIES.map(function(c){return '<option value="'+c[0]+'">'+c[0]+' ('+c[1]+')</option>'}).join("")+'</select></div>'+
+    '<div class="form-grid">'+t.fields.map(fieldHTML).join("")+'</div>'+
+    '<div class="form-actions"><button class="btn btn-primary" type="submit">Calculate</button>'+
+    '<button class="btn btn-ghost" type="button" id="resetBtn">Reset examples</button></div></form>'+
+    '<section class="panel results-panel" aria-label="Results"><h2>Result</h2>'+
+    '<p class="panel-sub">Calculated instantly in your browser.</p>'+
+    '<div id="resultBox" aria-live="polite"></div>'+
+    '<div class="result-actions"><button class="btn btn-outline-w btn-sm" type="button" id="copyResult">'+icon("copy",15)+' Copy summary</button>'+
+    '<button class="btn btn-outline-w btn-sm" type="button" id="csvResult">'+icon("download",15)+' Download CSV</button></div></section>'+
+  '</div>';
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><a href="#/tools">Tools</a><span aria-hidden="true">/</span><span>'+esc(t.name)+'</span></nav>'+
+  '<h1>'+esc(t.name)+'</h1><p class="lede">'+esc(t.intro)+'</p>'+
+  '<p style="margin-top:14px"><span class="tag">'+esc(t.cat)+'</span> <span class="tag free">Free · No sign-up</span></p></div>'+
+  main+
+  (t.formula?'<div class="prose"><h2>How it is calculated</h2><div class="formula">'+esc(t.formula)+'</div>'+
+    '<h2>Tips for accurate results</h2><ul>'+t.tips.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul></div>':"")+
+  adSlot()+affiliateBox()+
+  '<section style="padding:26px 0 70px"><div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:26px">Related tools</h2></div>'+
+  '<div class="tool-grid related">'+related.map(toolCard).join("")+'</div></section>'+
+  '</div>';
+}
+function readValues(t){
+  var v={},valid=true,firstBad=null;
+  t.fields.forEach(function(f){
+    var el=$("#f-"+f.id),err=$("#err-"+f.id);
+    if(f.type==="select"){v[f.id]=el.value;return}
+    var raw=el.value.trim(),n=parseFloat(raw),msg="";
+    if(raw===""||isNaN(n))msg="Enter a number for "+f.label.toLowerCase()+".";
+    else if(f.min!=null&&n<f.min)msg=f.label+" must be at least "+f.min+".";
+    else if(f.max!=null&&n>f.max)msg=f.label+" cannot exceed "+f.max+".";
+    el.setAttribute("aria-invalid",msg?"true":"false");
+    if(err){err.textContent=msg;err.classList.toggle("show",!!msg)}
+    if(msg){valid=false;if(!firstBad)firstBad=el}
+    v[f.id]=n;
+  });
+  return{values:v,valid:valid,firstBad:firstBad};
+}
+function bindCalculator(t){
+  var lastResult=null,lastValues=null,lastCur="USD";
+  function run(focusBad){
+    var cur=$("#currency").value;lastCur=cur;
+    $$("[data-cur-affix]").forEach(function(s){s.textContent=curSymbol(cur)});
+    var r=readValues(t),box=$("#resultBox");
+    if(!r.valid){
+      box.innerHTML='<div class="insight" style="background:rgba(220,38,38,.18);border-color:rgba(248,113,113,.5);color:#fecaca">Fix the highlighted fields to see your result.</div>';
+      lastResult=null;if(focusBad&&r.firstBad)r.firstBad.focus();return;
+    }
+    lastValues=r.values;
+    var res=CALC[t.id](r.values,cur);
+    if(res.error){box.innerHTML='<div class="insight" style="background:rgba(220,38,38,.18);border-color:rgba(248,113,113,.5);color:#fecaca">'+esc(res.error)+'</div>';lastResult=null;return}
+    lastResult=res;
+    box.innerHTML='<div class="metric-grid">'+res.metrics.map(function(m){
+        return '<div class="metric'+(m.hero?" hero-metric":"")+'"><div class="m-lbl">'+esc(m.l)+'</div><div class="m-val '+(m.tone||"")+'">'+esc(m.v)+'</div>'+(m.sub?'<div class="m-sub">'+esc(m.sub)+'</div>':"")+'</div>'}).join("")+'</div>'+
+      '<div class="breakdown"><table><caption style="position:absolute;left:-9999px">Calculation breakdown</caption><tbody>'+
+      res.rows.map(function(row){return "<tr><td>"+esc(row[0])+"</td><td>"+esc(row[1])+"</td></tr>"}).join("")+'</tbody></table></div>'+
+      '<div class="insight">'+esc(res.insight)+'</div>';
+  }
+  $("#calcForm").addEventListener("submit",function(e){e.preventDefault();run(true)});
+  $("#calcForm").addEventListener("input",function(){run(false)});
+  $("#currency").addEventListener("change",function(){run(false)});
+  $("#resetBtn").addEventListener("click",function(){
+    t.fields.forEach(function(f){$("#f-"+f.id).value=f.def});
+    run(false);toast("Example values restored");
+  });
+  $("#copyResult").addEventListener("click",function(){
+    if(!lastResult){toast("Fix the inputs first — there is no result to copy yet");return}
+    copyText(t.name+" — CommerceKit\n"+lastResult.summary+"\n"+lastResult.rows.map(function(r){return r[0]+": "+r[1]}).join("\n"),"Result summary copied");
+  });
+  $("#csvResult").addEventListener("click",function(){
+    if(!lastResult){toast("Fix the inputs first — there is no result to download yet");return}
+    var csv="CommerceKit,"+t.name+"\nCurrency,"+lastCur+"\n\nInputs\n"+
+      t.fields.map(function(f){return '"'+f.label.replace(/"/g,'""')+'","'+lastValues[f.id]+'"'}).join("\n")+
+      "\n\nResults\n"+lastResult.metrics.map(function(m){return '"'+m.l+'","'+m.v+'"'}).join("\n")+
+      "\n\nBreakdown\n"+lastResult.rows.map(function(r){return '"'+r[0].replace(/"/g,'""')+'","'+r[1]+'"'}).join("\n");
+    download(t.id+"-result.csv",csv,"text/csv");
+  });
+  run(false);
+}
+/* ---------- WhatsApp ---------- */
+function whatsappHTML(){
+  return '<div class="tool-layout">'+
+  '<form class="panel" id="waForm" novalidate><h2>Your WhatsApp number</h2>'+
+  '<p class="panel-sub">Use the full international format. The link updates as you type.</p>'+
+  '<div class="form-grid">'+
+    '<div class="field"><label for="wa-code">Country code</label><div class="input-wrap"><span class="affix l">+</span><input id="wa-code" class="has-l" type="tel" inputmode="numeric" value="1" maxlength="4" aria-describedby="err-wa-code"></div><p class="err" id="err-wa-code" role="alert"></p></div>'+
+    '<div class="field"><label for="wa-number">Phone number</label><input id="wa-number" type="tel" inputmode="tel" placeholder="555 123 4567" autocomplete="tel" aria-describedby="err-wa-number"><p class="err" id="err-wa-number" role="alert"></p></div>'+
+    '<div class="field span2"><label for="wa-msg">Pre-filled message (optional)</label><textarea id="wa-msg" maxlength="500" placeholder="Hi! I saw your store and I have a question about…">Hi! I have a question about a product in your store.</textarea>'+
+    '<p class="help"><span id="wa-count">0</span>/500 characters. Customers can edit it before sending.</p></div>'+
+  '</div>'+
+  '<div class="field" style="margin-top:6px"><label>Quick templates</label><div class="preset-row">'+
+    ["Hi! I want to order this product.","Hi! Is this item in stock?","Hi! I need help with my order.","Hello, I saw your ad and want more details."].map(function(m){
+      return '<button class="chip" type="button" data-wa-template="'+esc(m)+'">'+esc(m.slice(0,34))+'…</button>'}).join("")+
+  '</div></div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="submit">Generate link</button>'+
+  '<button class="btn btn-ghost" type="button" id="wa-clear">Clear</button></div></form>'+
+  '<section class="panel results-panel" aria-label="Your WhatsApp link"><h2>Your link</h2>'+
+  '<p class="panel-sub">Preview of what customers see when they tap it.</p>'+
+  '<div class="wa-preview" aria-live="polite"><div class="wa-bubble" id="wa-preview">Your message preview…</div></div>'+
+  '<div class="wa-link-box"><label for="wa-link" style="position:absolute;left:-9999px">Generated WhatsApp link</label>'+
+  '<input id="wa-link" type="text" readonly placeholder="Enter a valid number to generate your link">'+
+  '<button class="btn btn-primary btn-sm" type="button" id="wa-copy" style="min-height:48px">'+icon("copy",15)+' Copy</button></div>'+
+  '<div class="result-actions"><a class="btn btn-outline-w btn-sm" id="wa-open" href="#" target="_blank" rel="noopener">Test link in WhatsApp</a>'+
+  '<button class="btn btn-outline-w btn-sm" type="button" id="wa-html">'+icon("copy",15)+' Copy HTML button code</button></div>'+
+  '<div class="insight">Tip: add this link to your Instagram bio, product pages, packaging QR codes and ad click destinations. WhatsApp is a trademark of Meta; CommerceKit is not affiliated with Meta.</div>'+
+  '</section></div>'+
+  '<div class="prose"><h2>How it works</h2><p>The generator builds an official <span class="mono">wa.me</span> click-to-chat URL:</p>'+
+  '<div class="formula">https://wa.me/&lt;country code&gt;&lt;number&gt;?text=&lt;url-encoded message&gt;</div>'+
+  '<ul><li>Use digits only — no spaces, dashes or brackets in the final link (we strip them for you).</li>'+
+  '<li>The number must be registered on WhatsApp or WhatsApp Business.</li>'+
+  '<li>Short, specific opening messages get more replies than a blank chat.</li></ul></div>';
+}
+function bindWhatsapp(){
+  var link="";
+  function validate(showErrors){
+    var code=$("#wa-code").value.replace(/\D/g,"");
+    var numRaw=$("#wa-number").value,digits=numRaw.replace(/\D/g,"");
+    if(digits.indexOf("0")===0)digits=digits.replace(/^0+/,"");
+    var msg=$("#wa-msg").value;
+    $("#wa-count").textContent=msg.length;
+    $("#wa-preview").textContent=msg||"(No pre-filled message — customer starts the chat)";
+    var codeErr="",numErr="";
+    if(!code||code.length>4)codeErr="Enter a country code (1–4 digits), e.g. 1, 44, 92, 971.";
+    if(!digits)numErr="Enter your WhatsApp phone number.";
+    else if(digits.length<6||digits.length>15)numErr="That number looks too "+(digits.length<6?"short":"long")+" — check it and try again.";
+    [["#wa-code","#err-wa-code",codeErr],["#wa-number","#err-wa-number",numErr]].forEach(function(x){
+      var el=$(x[0]),err=$(x[1]);
+      el.setAttribute("aria-invalid",showErrors&&x[2]?"true":"false");
+      err.textContent=showErrors?x[2]:"";err.classList.toggle("show",!!(showErrors&&x[2]));
+    });
+    if(codeErr||numErr){link="";$("#wa-link").value="";$("#wa-open").setAttribute("href","#");return false}
+    link="https://wa.me/"+code+digits+(msg.trim()?"?text="+encodeURIComponent(msg.trim()):"");
+    $("#wa-link").value=link;$("#wa-open").setAttribute("href",link);
+    return true;
+  }
+  ["wa-code","wa-number","wa-msg"].forEach(function(id){$("#"+id).addEventListener("input",function(){validate(false)})});
+  $$("[data-wa-template]").forEach(function(b){b.addEventListener("click",function(){$("#wa-msg").value=b.getAttribute("data-wa-template");validate(false);toast("Template applied")})});
+  $("#waForm").addEventListener("submit",function(e){e.preventDefault();if(validate(true))toast("WhatsApp link generated — copy it below");else $("#wa-number").focus()});
+  $("#wa-clear").addEventListener("click",function(){$("#wa-number").value="";$("#wa-msg").value="";validate(false);$("#wa-number").focus()});
+  $("#wa-copy").addEventListener("click",function(){if(!validate(true)){toast("Enter a valid number first");return}copyText(link,"WhatsApp link copied")});
+  $("#wa-html").addEventListener("click",function(){
+    if(!validate(true)){toast("Enter a valid number first");return}
+    copyText('<a href="'+link+'" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-family:sans-serif">Chat on WhatsApp</a>',"HTML button code copied");
+  });
+  $("#wa-open").addEventListener("click",function(e){if(!link){e.preventDefault();validate(true);toast("Enter a valid number first")}});
+  validate(false);
+}
+/* ---------- Image resizer ---------- */
+function imageHTML(){
+  return '<div class="tool-layout">'+
+  '<section class="panel"><h2>1. Choose an image</h2><p class="panel-sub">PNG, JPEG or WebP. Processed on your device — never uploaded.</p>'+
+  '<div class="dropzone" id="dropzone"><span class="tool-ic" style="margin:0 auto">'+icon("image",24)+'</span>'+
+  '<h3>Drag &amp; drop your image here</h3><p>or</p>'+
+  '<p style="margin-top:12px"><button class="btn btn-primary btn-sm" type="button" id="pickBtn">Browse files</button></p>'+
+  '<input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp,image/gif" hidden>'+
+  '<p class="help" id="fileInfo" style="margin-top:12px"></p></div>'+
+  '<img class="img-preview" id="imgPreview" alt="Preview of your uploaded image" hidden>'+
+  '<h2 style="margin-top:28px">2. Resize settings</h2><p class="panel-sub">Presets match common marketplace requirements.</p>'+
+  '<div class="preset-row" role="group" aria-label="Size presets">'+
+    [["2048","2048","Shopify max"],["1080","1080","Instagram"],["1200","628","Ad / OG"],["800","800","Thumbnail"],["1600","1600","Product 1600"]].map(function(p){
+      return '<button class="chip" type="button" data-preset="'+p[0]+'x'+p[1]+'">'+p[2]+' · '+p[0]+'×'+p[1]+'</button>'}).join("")+
+  '</div>'+
+  '<div class="form-grid" style="margin-top:14px">'+
+    '<div class="field"><label for="img-w">Width (px)</label><input id="img-w" type="number" inputmode="numeric" min="1" max="8000" value="2048" aria-describedby="err-img"><p class="err" id="err-img" role="alert"></p></div>'+
+    '<div class="field"><label for="img-h">Height (px)</label><input id="img-h" type="number" inputmode="numeric" min="1" max="8000" value="2048"></div>'+
+    '<div class="field span2"><label class="check-row"><input type="checkbox" id="img-lock" checked> Keep aspect ratio</label></div>'+
+    '<div class="field"><label for="img-format">Output format</label><select id="img-format"><option value="image/jpeg">JPEG (smallest for photos)</option><option value="image/png">PNG (transparency)</option><option value="image/webp">WebP (modern, compact)</option></select></div>'+
+    '<div class="field"><label for="img-quality">Quality</label><div class="range-row"><input type="range" id="img-quality" min="40" max="100" value="88"><output id="qOut" for="img-quality">88%</output></div></div>'+
+  '</div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="button" id="resizeBtn" disabled>'+icon("download",16)+' Resize &amp; download</button>'+
+  '<button class="btn btn-ghost" type="button" id="imgReset">Reset</button></div></section>'+
+  '<section class="panel results-panel" aria-label="Image details"><h2>Image details</h2><p class="panel-sub">Original vs. output at a glance.</p>'+
+  '<div id="imgStats"><div class="insight">Choose an image to see its dimensions and file size here.</div></div>'+
+  '<div class="insight">Shopify recommends product images up to 2048 × 2048 px, square for consistent grids. JPEG at ~85% quality keeps photos sharp without slowing your store.</div>'+
+  '</section></div>'+
+  '<div class="prose"><h2>Good to know</h2><ul>'+
+  '<li>Upscaling beyond the original size cannot add detail — it only adds file weight. Resize down, not up.</li>'+
+  '<li>Keep aspect ratio on to avoid stretched product photos.</li>'+
+  '<li>PNG preserves transparency; JPEG fills transparent areas with white.</li>'+
+  '<li>Everything runs locally with the Canvas API. Your images never leave this tab.</li></ul></div>';
+}
+function bindImage(){
+  var img=null,fileName="image",origSize=0,aspect=1;
+  var dz=$("#dropzone"),fi=$("#fileInput");
+  function fmtBytes(b){if(b<1024)return b+" B";if(b<1048576)return (b/1024).toFixed(1)+" KB";return (b/1048576).toFixed(2)+" MB"}
+  function stats(outText){
+    if(!img)return;
+    var w=parseInt($("#img-w").value,10)||0,h=parseInt($("#img-h").value,10)||0;
+    $("#imgStats").innerHTML='<div class="metric-grid">'+
+      '<div class="metric"><div class="m-lbl">Original</div><div class="m-val" style="font-size:20px">'+img.naturalWidth+" × "+img.naturalHeight+'</div><div class="m-sub">'+fmtBytes(origSize)+'</div></div>'+
+      '<div class="metric"><div class="m-lbl">Output</div><div class="m-val" style="font-size:20px">'+w+" × "+h+'</div><div class="m-sub">'+esc(outText||"Ready to download")+'</div></div></div>';
+  }
+  function loadFile(file){
+    if(!file)return;
+    if(!/^image\/(png|jpeg|webp|gif)$/.test(file.type)){toast("Please choose a PNG, JPEG, WebP or GIF image");return}
+    fileName=file.name.replace(/\.[^.]+$/,"")||"image";origSize=file.size;
+    var url=URL.createObjectURL(file),probe=new Image();
+    probe.onload=function(){
+      img=probe;aspect=probe.naturalWidth/probe.naturalHeight;
+      var prev=$("#imgPreview");prev.src=url;prev.hidden=false;
+      $("#fileInfo").textContent=file.name+" · "+probe.naturalWidth+" × "+probe.naturalHeight+" px · "+fmtBytes(file.size);
+      $("#img-w").value=Math.min(probe.naturalWidth,2048);
+      $("#img-h").value=Math.round(parseInt($("#img-w").value,10)/aspect);
+      $("#resizeBtn").disabled=false;stats();
+      toast("Image loaded — adjust size and download");
+    };
+    probe.onerror=function(){toast("That file could not be read as an image")};
+    probe.src=url;
+  }
+  $("#pickBtn").addEventListener("click",function(){fi.click()});
+  fi.addEventListener("change",function(){loadFile(fi.files[0])});
+  ["dragenter","dragover"].forEach(function(ev){dz.addEventListener(ev,function(e){e.preventDefault();dz.classList.add("drag")})});
+  ["dragleave","drop"].forEach(function(ev){dz.addEventListener(ev,function(e){e.preventDefault();dz.classList.remove("drag")})});
+  dz.addEventListener("drop",function(e){loadFile(e.dataTransfer.files&&e.dataTransfer.files[0])});
+  $$("[data-preset]").forEach(function(b){b.addEventListener("click",function(){
+    var p=b.getAttribute("data-preset").split("x");$("#img-w").value=p[0];$("#img-h").value=p[1];
+    if($("#img-lock").checked&&img){$("#img-h").value=Math.round(parseInt(p[0],10)/aspect)}
+    stats();toast("Preset applied: "+p[0]+" × "+$("#img-h").value);
+  })});
+  $("#img-w").addEventListener("input",function(){if($("#img-lock").checked&&img){var w=parseInt(this.value,10);if(w>0)$("#img-h").value=Math.max(1,Math.round(w/aspect))}stats()});
+  $("#img-h").addEventListener("input",function(){if($("#img-lock").checked&&img){var h=parseInt(this.value,10);if(h>0)$("#img-w").value=Math.max(1,Math.round(h*aspect))}stats()});
+  $("#img-quality").addEventListener("input",function(){$("#qOut").textContent=this.value+"%"});
+  $("#imgReset").addEventListener("click",function(){
+    img=null;fi.value="";$("#imgPreview").hidden=true;$("#fileInfo").textContent="";
+    $("#img-w").value=2048;$("#img-h").value=2048;$("#resizeBtn").disabled=true;
+    $("#imgStats").innerHTML='<div class="insight">Choose an image to see its dimensions and file size here.</div>';
+  });
+  $("#resizeBtn").addEventListener("click",function(){
+    var w=parseInt($("#img-w").value,10),h=parseInt($("#img-h").value,10),err=$("#err-img");
+    if(!img){toast("Choose an image first");return}
+    if(!(w>=1&&w<=8000&&h>=1&&h<=8000)){
+      err.textContent="Width and height must be between 1 and 8000 px.";err.classList.add("show");
+      $("#img-w").setAttribute("aria-invalid","true");return;
+    }
+    err.textContent="";err.classList.remove("show");$("#img-w").setAttribute("aria-invalid","false");
+    var format=$("#img-format").value,quality=parseInt($("#img-quality").value,10)/100;
+    var canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
+    var ctx=canvas.getContext("2d");
+    if(format==="image/jpeg"){ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,h)}
+    ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality="high";
+    ctx.drawImage(img,0,0,w,h);
+    var ext=format==="image/png"?"png":format==="image/webp"?"webp":"jpg";
+    canvas.toBlob(function(blob){
+      if(!blob){toast("Your browser could not create that format — try JPEG or PNG");return}
+      download(fileName+"-"+w+"x"+h+"."+ext,blob);
+      stats(fmtBytes(blob.size)+" · "+ext.toUpperCase());
+    },format,quality);
+  });
+}
+
+/* ================= pricing ================= */
+var PLANS=[
+{name:"Free",sub:"For sellers getting their numbers straight.",monthly:0,yearly:0,cta:"Start free — no sign-up",href:"#/tools",
+ features:[["All 8 calculators & utilities",1],["Unlimited calculations",1],["Copy & CSV export of results",1],["No account required",1],["Saved scenarios",0],["Team workspace",0],["Priority support",0]]},
+{name:"Pro",sub:"For growing stores that run numbers weekly.",monthly:12,yearly:9,featured:1,cta:"Join the Pro waitlist",
+ features:[["Everything in Free",1],["Saved scenarios & history",1],["Branded PDF reports",1],["Multi-currency workspaces",1],["Ad-free experience",1],["Priority support",1],["Team seats",0]]},
+{name:"Agency",sub:"For agencies and multi-store operators.",monthly:29,yearly:23,cta:"Join the Agency waitlist",
+ features:[["Everything in Pro",1],["5 team seats included",1],["White-label client reports",1],["Shared scenario library",1],["API access for calculators",1],["Priority support",1],["Custom tool requests",1]]}
+];
+function viewPricing(){
+  return '<div class="wrap"><div class="page-head" style="text-align:center">'+
+  '<span class="kicker">Pricing</span><h1>Free forever. Pro when you grow.</h1>'+
+  '<p class="lede" style="margin:0 auto">Every calculator is free with no account. Pro and Agency add saved scenarios, branded reports and team features — join the waitlist to be first in when billing opens.</p>'+
+  '<div class="billing-toggle" role="group" aria-label="Billing period">'+
+  '<button type="button" data-billing="monthly" aria-pressed="'+(state.billing==="monthly")+'">Monthly</button>'+
+  '<button type="button" data-billing="yearly" aria-pressed="'+(state.billing==="yearly")+'">Yearly <span class="save-badge">save 25%</span></button></div></div>'+
+  '<div class="price-grid" id="planGrid" style="padding-bottom:10px"></div>'+
+  affiliateBox()+
+  '<section style="padding:40px 0 10px"><div class="sec-head"><h2 style="font-size:28px">Compare plans</h2></div>'+
+  '<div class="table-wrap"><table class="cmp"><thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Agency</th></tr></thead><tbody>'+
+  [["All 8 tools, unlimited use","✓","✓","✓"],["Copy & CSV export","✓","✓","✓"],["Saved scenarios","—","✓","✓"],
+   ["Branded / white-label PDF reports","—","Branded","White-label"],["Ad-free","—","✓","✓"],
+   ["Team seats","—","—","5 included"],["Calculator API","—","—","✓"],["Support","Community","Priority","Priority"]]
+   .map(function(r){return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td></tr>"}).join("")+
+  '</tbody></table></div></section>'+
+  '<section class="prose" style="padding-bottom:20px"><h2>How subscriptions will work</h2>'+
+  '<p>Pro and Agency are subscription plans billed through a secure payment provider (card details never touch CommerceKit servers). Plans renew automatically, can be cancelled anytime from account settings, and keep working until the end of the paid period. Yearly billing is charged once per year at the discounted rate shown.</p>'+
+  '<p>Until billing opens, the waitlist below reserves launch pricing. Joining costs nothing and you can leave with one reply.</p></section>'+
+  '<section style="padding-bottom:70px"><div class="sec-head"><h2 style="font-size:28px">Pricing questions</h2></div>'+
+  '<div class="faq-list">'+
+  faqItem("Will the free tools stay free?","<p>Yes. The calculators are the product's front door and will remain free without an account. Pro adds workflow features around them, not access to them.</p>")+
+  faqItem("When does Pro billing open?","<p>Waitlist members get access first, at the launch prices shown here. Join from any plan card above — we will email you before charging anything, and joining is free.</p>")+
+  faqItem("Can I cancel anytime?","<p>Yes. Subscriptions can be cancelled in account settings and remain active until the end of the current billing period. No cancellation fees.</p>")+
+  faqItem("Do you offer refunds?","<p>If Pro does not work for you, contact us within 14 days of a charge and we will refund it. See the Terms of Service for details.</p>")+
+  '</div></section></div>';
+}
+function renderPlans(){
+  var yearly=state.billing==="yearly";
+  $("#planGrid").innerHTML=PLANS.map(function(p,i){
+    var price=yearly?p.yearly:p.monthly;
+    return '<article class="plan'+(p.featured?" featured":"")+'">'+(p.featured?'<span class="pop">Most popular</span>':"")+
+    '<h3>'+p.name+'</h3><p class="plan-sub">'+p.sub+'</p>'+
+    '<div class="price">$'+price+'<small> / month</small></div>'+
+    '<p class="price-note">'+(price===0?"Free forever, no card required":yearly?"Billed yearly ($"+(price*12)+"/year)":"Billed monthly, cancel anytime")+'</p>'+
+    '<ul>'+p.features.map(function(f){return '<li class="'+(f[1]?"":"off")+'">'+icon(f[1]?"check":"chev",16)+esc(f[0])+'</li>'}).join("")+'</ul>'+
+    (p.href?'<a class="btn btn-ghost" href="'+p.href+'" style="width:100%">'+p.cta+'</a>'
+           :'<button class="btn '+(p.featured?"btn-primary":"btn-dark")+'" type="button" data-plan="'+i+'" style="width:100%">'+p.cta+'</button>')+
+    '</article>';
+  }).join("");
+  $$("[data-plan]").forEach(function(b){b.addEventListener("click",function(){openPlanModal(PLANS[parseInt(b.getAttribute("data-plan"),10)])})});
+}
+function bindPricing(){
+  renderPlans();
+  $$("[data-billing]").forEach(function(b){b.addEventListener("click",function(){
+    state.billing=b.getAttribute("data-billing");
+    $$("[data-billing]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
+    renderPlans();
+  })});
+}
+function openPlanModal(plan){
+  var yearly=state.billing==="yearly",price=yearly?plan.yearly:plan.monthly;
+  var summary="CommerceKit "+plan.name+" plan — $"+price+"/month ("+(yearly?"billed yearly, $"+(price*12)+"/year":"billed monthly")+"). Please add me to the launch waitlist at this price.";
+  openModal('<button class="icon-btn x" type="button" data-close aria-label="Close">✕</button>'+
+  '<h2 id="modalTitle">'+plan.name+' waitlist</h2>'+
+  '<p>Pro billing is not open yet, so there is nothing to pay today. Reserve launch pricing by sending us the summary below — we will email you before any charge.</p>'+
+  '<div class="summary-box"><div class="row"><span>Plan</span><b>'+plan.name+'</b></div>'+
+  '<div class="row"><span>Billing</span><b>'+(yearly?"Yearly":"Monthly")+'</b></div>'+
+  '<div class="row"><span>Price</span><b>$'+price+' / month</b></div>'+
+  '<div class="row"><span>Due today</span><b>$0</b></div></div>'+
+  '<div class="field"><label for="wl-email">Your email</label><input id="wl-email" type="email" placeholder="you@store.com" autocomplete="email" aria-describedby="err-wl"><p class="err" id="err-wl" role="alert"></p></div>'+
+  '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">'+
+  '<button class="btn btn-primary" type="button" id="wl-send" style="flex:1">Reserve my spot</button>'+
+  '<button class="btn btn-ghost" type="button" id="wl-copy">'+icon("copy",15)+' Copy summary</button></div>'+
+  '<p class="help" style="margin-top:14px;font-size:13px;color:var(--muted)">“Reserve my spot” opens your email app with the request pre-written — nothing is sent until you press send there.</p>');
+  $("#wl-copy").addEventListener("click",function(){copyText(summary,"Plan summary copied")});
+  $("#wl-send").addEventListener("click",function(){
+    var email=$("#wl-email").value.trim(),err=$("#err-wl");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      err.textContent="Enter a valid email so we can reach you at launch.";err.classList.add("show");
+      $("#wl-email").setAttribute("aria-invalid","true");$("#wl-email").focus();return;
+    }
+    err.classList.remove("show");
+    openMail("CommerceKit "+plan.name+" waitlist",summary+"\n\nMy email: "+email);
+    toast("Opening your email app — press send to reserve your spot");
+  });
+  setTimeout(function(){var e=$("#wl-email");if(e)e.focus()},60);
+}
+function openModal(html){
+  $("#modalBox").innerHTML=html;$("#modalBack").classList.add("open");
+  $$("[data-close]",$("#modalBox")).forEach(function(b){b.addEventListener("click",closeModal)});
+}
+function closeModal(){$("#modalBack").classList.remove("open");$("#modalBox").innerHTML=""}
+
+/* ================= blog / faq / contact / legal ================= */
+function viewBlog(){
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Blog</span></nav>'+
+  '<h1>The CommerceKit blog</h1><p class="lede">Practical guides on pricing, advertising and operations — written for sellers who would rather keep their margin.</p></div>'+
+  '<div class="blog-grid" style="margin:36px 0 10px">'+POSTS.map(postCard).join("")+'</div>'+
+  adSlot()+affiliateBox()+'<div style="height:40px"></div></div>';
+}
+function viewPost(p){
+  var others=POSTS.filter(function(x){return x.slug!==p.slug});
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><a href="#/blog">Blog</a><span aria-hidden="true">/</span><span>'+esc(p.cat)+'</span></nav>'+
+  '<h1 style="max-width:820px">'+esc(p.title)+'</h1>'+
+  '<p class="post-meta" style="margin-top:6px"><span>'+new Date(p.date+"T00:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+'</span><span>'+p.mins+' min read</span><span>'+esc(p.cat)+'</span></p></div>'+
+  '<article class="prose" style="margin-top:26px">'+p.body+'</article>'+
+  adSlot()+
+  '<section style="padding:10px 0 70px"><div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:26px">Keep reading</h2></div>'+
+  '<div class="blog-grid">'+others.map(postCard).join("")+'</div></section></div>';
+}
+function viewFaq(){
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>FAQ</span></nav>'+
+  '<h1>Frequently asked questions</h1><p class="lede">Everything about the tools, pricing, privacy and disclosures. Still stuck? <a href="#/contact">Contact us</a>.</p></div>'+
+  '<div class="faq-list" style="margin:36px 0 10px">'+FAQS.map(function(f){return faqItem(f[0],"<p>"+esc(f[1])+"</p>")}).join("")+'</div>'+
+  affiliateBox()+'<div style="height:50px"></div></div>';
+}
+function viewContact(){
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>'+
+  '<h1>Contact CommerceKit</h1><p class="lede">Bug reports, tool requests, partnership and press — we read everything. Include the tool name and your inputs for bug reports so we can reproduce the issue.</p></div>'+
+  '<div class="two-col" style="padding-bottom:70px">'+
+  '<form class="panel" id="contactForm" novalidate><h2>Send a message</h2>'+
+  '<p class="panel-sub">This form prepares an email in your own mail app — nothing is sent until you press send there.</p>'+
+  '<div class="form-grid">'+
+    '<div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" autocomplete="name" aria-describedby="err-c-name"><p class="err" id="err-c-name" role="alert"></p></div>'+
+    '<div class="field"><label for="c-email">Your email</label><input id="c-email" type="email" autocomplete="email" aria-describedby="err-c-email"><p class="err" id="err-c-email" role="alert"></p></div>'+
+    '<div class="field span2"><label for="c-topic">Topic</label><select id="c-topic"><option>Bug report</option><option>Tool request</option><option>Pro / Agency plans</option><option>Partnership or advertising</option><option>Other</option></select></div>'+
+    '<div class="field span2"><label for="c-msg">Message</label><textarea id="c-msg" maxlength="3000" placeholder="Tell us what happened, or what you would like to see…" aria-describedby="err-c-msg"></textarea><p class="err" id="err-c-msg" role="alert"></p></div>'+
+  '</div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="submit">Open in email app</button>'+
+  '<button class="btn btn-ghost" type="button" id="c-copy">'+icon("copy",15)+' Copy message</button>'+
+  '<button class="btn btn-ghost" type="button" id="c-download">'+icon("download",15)+' Download .txt</button></div>'+
+  '<div class="notice ok" id="c-notice" role="status"></div></form>'+
+  '<aside><div class="panel"><h2>Before you write</h2><p class="panel-sub" style="margin-bottom:12px">Quick answers live in the FAQ.</p>'+
+  '<p style="margin-bottom:16px">Most questions about accuracy, privacy and pricing are answered there in one line each.</p>'+
+  '<a class="btn btn-ghost" href="#/faq">Read the FAQ</a></div>'+
+  '<div class="panel" style="margin-top:18px"><h2>Response time</h2><p style="margin-top:8px">We aim to reply within two business days. Tool requests with a clear use case jump the queue.</p></div></aside>'+
+  '</div></div>';
+}
+function bindContact(){
+  function collect(){
+    var name=$("#c-name").value.trim(),email=$("#c-email").value.trim(),
+        topic=$("#c-topic").value,msg=$("#c-msg").value.trim(),ok=true,first=null;
+    [["#c-name","#err-c-name",name?"":"Please enter your name."],
+     ["#c-email","#err-c-email",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)?"":"Enter a valid email address."],
+     ["#c-msg","#err-c-msg",msg.length>=10?"":"Please write at least a sentence (10+ characters)."]
+    ].forEach(function(x){
+      $(x[0]).setAttribute("aria-invalid",x[2]?"true":"false");
+      var e=$(x[1]);e.textContent=x[2];e.classList.toggle("show",!!x[2]);
+      if(x[2]){ok=false;if(!first)first=$(x[0])}
+    });
+    if(!ok&&first)first.focus();
+    return{ok:ok,name:name,email:email,topic:topic,msg:msg,
+      text:"Name: "+name+"\nEmail: "+email+"\nTopic: "+topic+"\n\n"+msg};
+  }
+  $("#contactForm").addEventListener("submit",function(e){
+    e.preventDefault();var d=collect();if(!d.ok)return;
+    openMail("[CommerceKit] "+d.topic,d.text);
+    var n=$("#c-notice");n.textContent="Your email app should open with the message ready — press send there to deliver it. If nothing opened, use “Copy message” instead.";
+    n.classList.add("show");
+  });
+  $("#c-copy").addEventListener("click",function(){var d=collect();if(d.ok)copyText(d.text,"Message copied")});
+  $("#c-download").addEventListener("click",function(){var d=collect();if(d.ok)download("commercekit-message.txt",d.text)});
+}
+function legalPage(title,updated,sections){
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>'+esc(title)+'</span></nav>'+
+  '<h1>'+esc(title)+'</h1><p class="lede">Last updated '+updated+'.</p></div>'+
+  '<article class="prose" style="margin:20px 0 70px">'+
+  sections.map(function(s){return "<h2>"+esc(s[0])+"</h2>"+s[1]}).join("")+'</article></div>';
+}
+function viewPrivacy(){
+  return legalPage("Privacy Policy","December 30, 2026",[
+  ["The short version","<p>CommerceKit calculators run entirely in your browser. The numbers, images and messages you enter into tools are processed on your device and are not uploaded to, or stored on, our servers.</p>"],
+  ["What we collect","<p>When you browse the site, standard web server logs may record your IP address, browser type and pages visited, used only for security and aggregate traffic statistics. If you join a waitlist or contact us by email, we keep your email address and message to reply and, for waitlists, to notify you at launch.</p>"],
+  ["Cookies and advertising","<p>We may use cookies for basic analytics and, where advertisement placements are shown, for ad delivery and measurement by our ad partners. You can block cookies in your browser settings; the tools keep working without them. Ad placements are always labelled.</p>"],
+  ["Affiliate links","<p>Some outbound links are affiliate links. If you purchase through them, the merchant may share a commission and basic referral information with us. This never changes the price you pay.</p>"],
+  ["Third-party services","<p>Payment processing for paid plans is handled by a PCI-compliant payment provider; card details never touch CommerceKit. WhatsApp links open WhatsApp, governed by Meta's privacy policy.</p>"],
+  ["Your rights","<p>You may request access to, correction of, or deletion of personal data we hold about you (typically just an email address from a waitlist or message) via the <a href=\"#/contact\">contact page</a>. We respond within 30 days.</p>"],
+  ["Changes","<p>We will update this page when our practices change and revise the date above. Material changes affecting waitlist or account holders will also be emailed.</p>"]]);
+}
+function viewTerms(){
+  return legalPage("Terms of Service","December 30, 2026",[
+  ["Using CommerceKit","<p>CommerceKit provides free calculators and utilities for eCommerce planning. By using the site you agree to these terms. You may use results in your own business and client work; you may not resell or rebrand the tools themselves as your own product.</p>"],
+  ["Estimates, not advice","<p>Calculator outputs are estimates based on the inputs you provide and the formulas shown on each tool page. They are not financial, tax or legal advice. Verify figures against your accounting records before making pricing, inventory or advertising commitments.</p>"],
+  ["Paid plans","<p>Pro and Agency subscriptions renew automatically at the then-current price until cancelled. You can cancel anytime; access continues to the end of the paid period. Refunds are available within 14 days of a charge on request. Waitlist reservations are free and create no payment obligation.</p>"],
+  ["Acceptable use","<p>Do not attempt to disrupt the service, scrape it at abusive rates, or use it for unlawful purposes. We may suspend accounts that abuse the service or the calculator API.</p>"],
+  ["Intellectual property","<p>The CommerceKit name, design and tool implementations are our property. Shopify is a trademark of Shopify Inc.; WhatsApp is a trademark of Meta Platforms, Inc. CommerceKit is not affiliated with or endorsed by either.</p>"],
+  ["Liability","<p>The service is provided “as is” without warranties of any kind. To the maximum extent permitted by law, CommerceKit is not liable for business losses arising from decisions made using calculator estimates.</p>"],
+  ["Changes","<p>We may update these terms; continued use after an update constitutes acceptance. The date above shows the latest revision.</p>"]]);
+}
+/* ================= sitemap ================= */
+function allRoutes(){
+  var r=[["#/","Home"],["#/tools","Tools directory"]];
+  TOOLS.forEach(function(t){r.push(["#/tools/"+t.id,t.name])});
+  r.push(["#/pricing","Pricing"],["#/blog","Blog"]);
+  POSTS.forEach(function(p){r.push(["#/blog/"+p.slug,p.title])});
+  r.push(["#/faq","FAQ"],["#/contact","Contact"],["#/privacy","Privacy Policy"],["#/terms","Terms of Service"],["#/sitemap","Sitemap"]);
+  return r;
+}
+function viewSitemap(){
+  var routes=allRoutes();
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Sitemap</span></nav>'+
+  '<h1>Sitemap</h1><p class="lede">Every page on CommerceKit. Site owners hosting CommerceKit independently can generate a standards-compliant <span class="mono">sitemap.xml</span> and <span class="mono">robots.txt</span> for their domain below.</p></div>'+
+  '<ul class="sitemap-list" style="margin-top:30px">'+routes.map(function(r){
+    return '<li><a href="'+r[0]+'">'+esc(r[1])+'</a> <span class="mono" style="color:var(--muted)">'+esc(r[0])+'</span></li>'}).join("")+'</ul>'+
+  '<section class="panel" style="margin:26px 0 70px"><h2>Generate sitemap.xml &amp; robots.txt</h2>'+
+  '<p class="panel-sub">Enter the domain where this site is hosted. Files are generated locally and downloaded — upload them to your site root.</p>'+
+  '<div class="form-grid"><div class="field span2"><label for="sm-domain">Your domain</label>'+
+  '<input id="sm-domain" type="url" placeholder="https://www.yourstore.com" value="https://www.example.com" aria-describedby="err-sm help-sm">'+
+  '<p class="help" id="help-sm">Include https:// and no trailing path.</p><p class="err" id="err-sm" role="alert"></p></div></div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="button" id="sm-xml">'+icon("download",16)+' Download sitemap.xml</button>'+
+  '<button class="btn btn-ghost" type="button" id="sm-robots">'+icon("download",16)+' Download robots.txt</button>'+
+  '<button class="btn btn-ghost" type="button" id="sm-copy">'+icon("copy",15)+' Copy sitemap XML</button></div>'+
+  '<div class="notice ok" id="sm-notice" role="status"></div></section></div>';
+}
+function bindSitemap(){
+  function base(){
+    var raw=$("#sm-domain").value.trim().replace(/\/+$/,""),err=$("#err-sm");
+    var ok=/^https?:\/\/[^\s/]+\.[^\s/]+$/.test(raw);
+    err.textContent=ok?"":"Enter a valid domain like https://www.yourstore.com";
+    err.classList.toggle("show",!ok);
+    $("#sm-domain").setAttribute("aria-invalid",ok?"false":"true");
+    return ok?raw:null;
+  }
+  function xml(){
+    var b=base();if(!b)return null;
+    var today=new Date().toISOString().slice(0,10);
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
+      allRoutes().map(function(r){
+        var path=r[0]==="#/"?"/":r[0].replace("#","");
+        var pri=r[0]==="#/"?"1.0":r[0].indexOf("#/tools/")===0?"0.9":"0.7";
+        return "  <url>\n    <loc>"+b+path+"</loc>\n    <lastmod>"+today+"</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>"+pri+"</priority>\n  </url>";
+      }).join("\n")+"\n</urlset>\n";
+  }
+  $("#sm-xml").addEventListener("click",function(){var x=xml();if(x)download("sitemap.xml",x,"application/xml")});
+  $("#sm-copy").addEventListener("click",function(){var x=xml();if(x)copyText(x,"Sitemap XML copied")});
+  $("#sm-robots").addEventListener("click",function(){
+    var b=base();if(!b)return;
+    download("robots.txt","User-agent: *\nAllow: /\n\nSitemap: "+b+"/sitemap.xml\n");
+  });
+}
+function view404(){
+  return '<div class="wrap"><div class="page-head" style="text-align:center;padding:90px 0 30px">'+
+  '<span class="kicker">404</span><h1>That page does not exist</h1>'+
+  '<p class="lede" style="margin:0 auto 28px">The link may be old or mistyped. The tools, however, are very much alive.</p>'+
+  '<p><a class="btn btn-primary" href="#/tools">Browse free tools</a> <a class="btn btn-ghost" href="#/">Go home</a></p></div>'+
+  '<div style="height:60px"></div></div>';
+}
+
+/* ================= router ================= */
+function setMeta(title,desc){
+  document.title=title;
+  var m=document.querySelector('meta[name="description"]');
+  if(m&&desc)m.setAttribute("content",desc);
+}
+function bindHome(){
+  function calc(){
+    var price=parseFloat($("#m-price").value)||0,cost=parseFloat($("#m-cost").value)||0,
+        ship=parseFloat($("#m-ship").value)||0,ads=parseFloat($("#m-ads").value)||0;
+    var fees=price*0.029+0.30,profit=price-cost-ship-ads-fees;
+    var el=$("#m-profit");el.textContent=money(profit,"USD");
+    el.classList.toggle("neg",profit<0);
+    $("#m-margin").textContent=price?pct(profit/price*100):"—";
+    $("#m-fees").textContent="After product, shipping, ads and an estimated "+money(fees,"USD")+" payment fee (2.9% + $0.30).";
+  }
+  ["m-price","m-cost","m-ship","m-ads"].forEach(function(id){$("#"+id).addEventListener("input",calc)});
+  calc();
+}
+function route(){
+  var hash=window.location.hash||"#/";
+  var qIndex=hash.indexOf("?");
+  var path=qIndex>-1?hash.slice(0,qIndex):hash;
+  var query=qIndex>-1?hash.slice(qIndex+1):"";
+  var parts=path.replace(/^#\//,"").split("/").filter(Boolean);
+  var main=$("#main"),bind=null,navKey="";
+  closeModal();
+  $("#navLinks").classList.remove("open");
+  $("#burger").setAttribute("aria-expanded","false");
+  $("#burger").setAttribute("aria-label","Open menu");
+  if(parts.length===0){
+    main.innerHTML=viewHome();bind=bindHome;
+    setMeta("CommerceKit — Free eCommerce Tools & Calculators","Free profit margin, break-even ROAS, COD return, shipping and ad budget calculators for Shopify merchants, entrepreneurs, marketers and agencies.");
+  }else if(parts[0]==="tools"&&parts.length===1){
+    navKey="tools";
+    var q="";query.split("&").forEach(function(kv){var p=kv.split("=");if(p[0]==="q")q=decodeURIComponent(p[1]||"")});
+    main.innerHTML=viewTools(q);bind=bindTools;
+    setMeta("Free eCommerce Tools — CommerceKit","Browse free calculators: profit margin, break-even ROAS, discount, COD returns, shipping, ad budget, WhatsApp links and image resizing.");
+  }else if(parts[0]==="tools"&&parts.length===2&&toolById(parts[1])){
+    navKey="tools";var t=toolById(parts[1]);
+    main.innerHTML=viewTool(t);
+    bind=function(){if(t.custom==="whatsapp")bindWhatsapp();else if(t.custom==="image")bindImage();else bindCalculator(t)};
+    setMeta(t.name+" — Free Online Tool | CommerceKit",t.short+" "+t.intro);
+  }else if(parts[0]==="pricing"){
+    navKey="pricing";main.innerHTML=viewPricing();bind=bindPricing;
+    setMeta("Pricing — CommerceKit","Free calculators forever. Pro and Agency plans add saved scenarios, branded reports and team features.");
+  }else if(parts[0]==="blog"&&parts.length===1){
+    navKey="blog";main.innerHTML=viewBlog();
+    setMeta("Blog — CommerceKit","Guides on eCommerce pricing, advertising and operations for online sellers.");
+  }else if(parts[0]==="blog"&&parts.length===2){
+    navKey="blog";
+    var post=null;POSTS.forEach(function(p){if(p.slug===parts[1])post=p});
+    if(post){main.innerHTML=viewPost(post);setMeta(post.title+" — CommerceKit Blog",post.excerpt)}
+    else{main.innerHTML=view404();setMeta("Page not found — CommerceKit","That page does not exist.")}
+  }else if(parts[0]==="faq"){
+    navKey="faq";main.innerHTML=viewFaq();
+    setMeta("FAQ — CommerceKit","Answers about CommerceKit tools, pricing, privacy, affiliate links and advertising.");
+  }else if(parts[0]==="contact"){
+    navKey="contact";main.innerHTML=viewContact();bind=bindContact;
+    setMeta("Contact — CommerceKit","Report a bug, request a tool, or talk partnerships with the CommerceKit team.");
+  }else if(parts[0]==="privacy"){
+    main.innerHTML=viewPrivacy();setMeta("Privacy Policy — CommerceKit","How CommerceKit handles your data. Calculators run in your browser; inputs are never uploaded.");
+  }else if(parts[0]==="terms"){
+    main.innerHTML=viewTerms();setMeta("Terms of Service — CommerceKit","Terms for using CommerceKit free tools and paid plans.");
+  }else if(parts[0]==="sitemap"){
+    main.innerHTML=viewSitemap();bind=bindSitemap;
+    setMeta("Sitemap — CommerceKit","Every CommerceKit page, plus sitemap.xml and robots.txt generation for independent hosting.");
+  }else{
+    main.innerHTML=view404();setMeta("Page not found — CommerceKit","That page does not exist.");
+  }
+  $$("#navLinks a").forEach(function(a){
+    if(a.getAttribute("data-nav")===navKey)a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  });
+  /* ad hide buttons (event delegation would also work; bind fresh each render) */
+  $$("[data-hide-ads]").forEach(function(b){b.addEventListener("click",function(){
+    state.ads=false;route();toast("Ad placements hidden for this session");
+  })});
+  if(bind)bind();
+  window.scrollTo(0,0);
+  main.focus({preventScroll:true});
+}
+/* ================= init ================= */
+$("#year").textContent=new Date().getFullYear();
+$("#footTools").innerHTML=TOOLS.map(function(t){return '<li><a href="#/tools/'+t.id+'">'+esc(t.name)+'</a></li>'}).join("");
+$("#burger").addEventListener("click",function(){
+  var open=$("#navLinks").classList.toggle("open");
+  this.setAttribute("aria-expanded",String(open));
+  this.setAttribute("aria-label",open?"Close menu":"Open menu");
+});
+$("#themeBtn").addEventListener("click",function(){
+  var dark=document.body.classList.toggle("dark");
+  toast(dark?"Dark mode on":"Light mode on");
+});
+if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){
+  document.body.classList.add("dark");
+}
+$("#modalBack").addEventListener("click",function(e){if(e.target===this)closeModal()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
+window.addEventListener("hashchange",route);
+route();
+</script>
+</body>
+</html>
