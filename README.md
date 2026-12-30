@@ -60,3 +60,7 @@ Pricing UI and plan architecture (Free / Pro / Agency) are included. As a static
 ## License
 
 All rights reserved unless a license file is added by the repository owner.
+
+## Phase 1 update (30 December 2026)
+
+CommerceKit now includes 23 tools: the original 8 plus ROAS, Shopify Fee, Product Pricing, Conversion Rate, CPA, CPM/CPC/CTR, Average Order Value, Markup, Customer Lifetime Value, Break-Even Sales, Free Shipping Threshold, VAT/GST, Bundle Pricing, Inventory Turnover and Stock Reorder calculators. The Image Resizer supports exact-size Fit, Fill and Stretch modes with marketplace/social presets. The site includes mega-menu navigation, global search, 9 categories, favorites/recently used, 18 guides, a roadmap page, and honest setup-pending states for forms, analytics, ads and payments until real provider configuration is supplied. Phase 2 and Phase 3 are pending per the Master Build Plan.

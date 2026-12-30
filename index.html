@@ -11,6 +11,11 @@
 <meta property="og:title" content="CommerceKit — Free eCommerce Tools & Calculators">
 <meta property="og:description" content="Know your numbers before you spend. Free profit, ROAS, COD, shipping and ad budget calculators for online sellers.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CommerceKit — Free eCommerce Tools &amp; Calculators">
+<meta name="twitter:description" content="Free profit, ROAS, pricing, inventory and ad calculators for online sellers.">
+<meta property="og:url" content="https://nomi444.github.io/Tool-Site/#/">
+<link rel="canonical" href="https://nomi444.github.io/Tool-Site/#/">
+<meta name="theme-color" content="#16161d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 22V10h3v9h9v3z' fill='white'/%3E%3C/svg%3E">
 <title>CommerceKit — Free eCommerce Tools & Calculators</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -339,10 +344,110 @@ footer.site{background:var(--charcoal);color:#a7a7bd;margin-top:0}
   table.cmp{min-width:0;font-size:13.5px}
   table.cmp th,table.cmp td{padding:11px 9px}
 }
+
+/* ===== Phase 1 additions ===== */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.announce{background:var(--indigo);color:#fff;font-size:14px;font-weight:600}
+.announce-in{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 20px;text-align:center;flex-wrap:wrap}
+.announce a{color:#fff;text-decoration:underline;font-weight:800}
+.announce button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:8px;min-width:32px;min-height:32px;font-weight:800}
+.mega-wrap{position:relative}
+.mega-btn{background:none;border:0;color:var(--body);font-weight:600;font-size:15px;padding:9px 13px;border-radius:9px;min-height:40px;display:inline-flex;align-items:center;gap:5px}
+.mega-btn:hover{background:var(--bg2);color:var(--ink)}
+.mega-btn[aria-current="page"]{color:var(--indigo);background:var(--indigo-soft)}
+.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-38%);width:min(880px,92vw);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);padding:24px;display:none;z-index:120}
+.mega.open{display:block}
+.mega-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 28px}
+.mega h3{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:8px}
+.mega ul{list-style:none;padding:0;margin:0}
+.mega li a{display:flex;padding:6px 8px;border-radius:8px;color:var(--body);font-weight:600;font-size:14.5px;min-height:36px;align-items:center}
+.mega li a:hover{background:var(--indigo-soft);color:var(--indigo);text-decoration:none}
+.mega .soon{color:var(--muted);font-size:13.5px;padding:6px 8px}
+.search-overlay{position:fixed;inset:0;background:rgba(18,18,26,.62);z-index:160;display:none;padding:8vh 18px 18px}
+.search-overlay.open{display:block}
+.search-panel{background:var(--card);border-radius:20px;max-width:640px;margin:0 auto;padding:22px;box-shadow:var(--shadow-lg);max-height:82vh;overflow:auto}
+.search-panel h2{font-size:20px;margin-bottom:14px}
+.search-results{list-style:none;padding:0;margin:14px 0 0}
+.search-results li a{display:flex;justify-content:space-between;gap:14px;padding:13px 14px;border-radius:12px;color:var(--body);font-weight:600;min-height:48px;align-items:center}
+.search-results li a:hover{background:var(--indigo-soft);text-decoration:none;color:var(--ink)}
+.search-results .sr-cat{font-size:12.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.tool-card{position:relative}
+.fav-btn{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;z-index:2}
+.fav-btn[aria-pressed="true"]{color:#d97706;border-color:#f59e0b;background:#fffbeb}
+body.dark .fav-btn[aria-pressed="true"]{background:#3a2c10}
+.tag.new{color:var(--green);background:var(--green-soft)}
+.tag.soon{color:var(--amber);background:var(--amber-soft)}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;color:var(--body);display:flex;flex-direction:column;gap:9px}
+.cat-card:hover{border-color:var(--indigo2);box-shadow:var(--shadow);text-decoration:none}
+.cat-card h3{font-size:17px}.cat-card p{font-size:14.5px;color:var(--muted);flex:1}
+.kit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.kit h3{font-size:18px;margin:12px 0 8px}.kit p{font-size:14.5px;color:var(--muted)}
+.kit ul{list-style:none;padding:0;margin:16px 0 0}
+.kit li a{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line);font-weight:600;font-size:14.5px;min-height:40px;align-items:center}
+.market{background:var(--charcoal);border-radius:24px;padding:44px;color:#b9b9cc;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.market h2{color:#fff;font-size:clamp(24px,3.4vw,34px);margin:12px 0}
+.market .soon-box{border:1.5px dashed rgba(255,255,255,.3);border-radius:16px;padding:24px;text-align:center}
+.news-band{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.news-form{display:flex;gap:10px;flex-wrap:wrap}
+.news-form input{flex:1;min-width:220px}
+.road-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.road{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.road h3{font-size:18px;margin:10px 0 8px}.road ul{padding-left:20px;margin:12px 0 0}.road li{margin-bottom:7px;font-size:14.5px}
+.status-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.status-done{background:var(--green-soft);color:var(--green)}
+.status-pending{background:var(--amber-soft);color:var(--amber)}
+.recent-strip{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.recent-strip a{background:var(--indigo-soft);color:var(--indigo-ink);font-weight:700;font-size:14px;padding:9px 15px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.dir-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.dir-filters select{width:auto;min-height:48px}
+.example-box{background:var(--green-soft);border-radius:14px;padding:18px 20px;margin:20px 0;font-size:15px}
+.example-box strong{color:var(--ink)}
+.setup-note{background:var(--amber-soft);border-radius:14px;padding:16px 20px;margin:18px 0;font-size:14.5px}
+.setup-note strong{color:var(--ink)}
+.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.mode-opt{border:1.5px solid var(--line2);border-radius:14px;padding:16px;cursor:pointer;background:var(--card)}
+.mode-opt:has(input:checked){border-color:var(--indigo);background:var(--indigo-soft)}
+.mode-opt input{width:20px;height:20px;accent-color:var(--indigo)}
+.mode-opt b{color:var(--ink);display:block;margin:6px 0 4px}
+.mode-opt span{font-size:13.5px;color:var(--muted)}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.ba-grid figure{margin:0}.ba-grid figcaption{font-size:13px;font-weight:700;color:var(--muted);margin-top:8px}
+.ba-grid img{width:100%;max-height:320px;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0 0/20px 20px}
+.warn-text{color:var(--amber);font-weight:700;font-size:14px;margin-top:8px}
+.foot-grid{grid-template-columns:1.5fr 1fr 1fr 1fr 1fr}
+@media(max-width:1020px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+@media(max-width:1020px){.cat-grid,.kit-grid,.road-grid{grid-template-columns:1fr 1fr}.market,.news-band{grid-template-columns:1fr}.mega-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .mega{position:static;transform:none;width:auto;box-shadow:none;border:0;padding:6px 6px 14px}
+  .mega-grid{grid-template-columns:1fr}
+  .nav-links{max-height:calc(100vh - 66px);overflow:auto}
+}
+@media(max-width:560px){.cat-grid,.kit-grid,.road-grid,.mode-grid,.ba-grid{grid-template-columns:1fr}.market,.news-band{padding:28px 22px}.announce-in{font-size:13px}}
+@media print{
+  header.site,footer.site,.announce,.ad-slot,.affiliate,.result-actions,.form-actions,.cta-band,.toast,.modal-back,.search-overlay,.fav-btn,.no-print{display:none!important}
+  body{background:#fff;color:#222}
+  .panel,.tool-card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  .results-panel{background:#fff;color:#222;border-color:#ccc}
+  .results-panel h2,.metric .m-val,.breakdown td:last-child{color:#111}
+  .metric{background:#f6f6fb;border-color:#ddd}
+  .metric .m-lbl,.metric .m-sub,.results-panel .panel-sub{color:#555}
+  .insight{background:#eef0ff;color:#222;border-color:#c7d2fe}
+  a{color:#222;text-decoration:none}
+  section.block{padding:24px 0}
+}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
+<div class="announce" id="announce"><div class="wrap announce-in">
+<span><strong>Phase 1 is live:</strong> <span data-tool-count>23</span> free tools, including 15 new commerce calculators.</span>
+<a href="#/tools">Explore tools</a><a href="#/roadmap">See the roadmap</a>
+<button type="button" id="announceClose" aria-label="Dismiss announcement">✕</button>
+</div></div>
 <header class="site">
   <div class="wrap nav">
     <a class="logo" href="#/" aria-label="CommerceKit home">
@@ -350,13 +455,20 @@ footer.site{background:var(--charcoal);color:#a7a7bd;margin-top:0}
       <span>Commerce<em>Kit</em></span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#/tools" data-nav="tools">Tools</a>
+      <span class="mega-wrap">
+        <button class="mega-btn" type="button" id="megaBtn" data-nav="tools" aria-expanded="false" aria-controls="megaMenu">Tools <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <span class="mega" id="megaMenu" role="menu" aria-label="Tools by category"></span>
+      </span>
+      <a href="#/tools" data-nav="tools">All tools</a>
       <a href="#/pricing" data-nav="pricing">Pricing</a>
       <a href="#/blog" data-nav="blog">Blog</a>
       <a href="#/faq" data-nav="faq">FAQ</a>
       <a href="#/contact" data-nav="contact">Contact</a>
     </nav>
     <div class="nav-right">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Search tools" title="Search tools (Ctrl+K)">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
@@ -374,9 +486,11 @@ footer.site{background:var(--charcoal);color:#a7a7bd;margin-top:0}
       <a class="logo" href="#/"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg></span><span>Commerce<em>Kit</em></span></a>
       <p>Free eCommerce calculators and utilities for Shopify merchants, entrepreneurs, digital marketers and agencies — everywhere.</p>
     </div>
-    <nav aria-label="Tools"><h3>Tools</h3><ul id="footTools"></ul></nav>
+    <nav aria-label="Popular tools"><h3>Popular tools</h3><ul id="footTools"></ul></nav>
+    <nav aria-label="Tool categories"><h3>Categories</h3><ul id="footCats"></ul></nav>
     <nav aria-label="Company"><h3>Company</h3><ul>
-      <li><a href="#/pricing">Pricing</a></li><li><a href="#/blog">Blog</a></li>
+      <li><a href="#/tools">All tools</a></li><li><a href="#/pricing">Pricing</a></li>
+      <li><a href="#/blog">Blog &amp; guides</a></li><li><a href="#/roadmap">Roadmap &amp; status</a></li>
       <li><a href="#/faq">FAQ</a></li><li><a href="#/contact">Contact</a></li>
       <li><a href="#/sitemap">Sitemap</a></li></ul></nav>
     <nav aria-label="Legal"><h3>Legal</h3><ul>
@@ -388,6 +502,15 @@ footer.site{background:var(--charcoal);color:#a7a7bd;margin-top:0}
     <span>Not affiliated with Shopify Inc. or Meta Platforms.</span>
   </div>
 </footer>
+<div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+  <div class="search-panel">
+    <h2 id="searchTitle">Search tools</h2>
+    <label class="sr-only" for="globalSearch">Search all CommerceKit tools</label>
+    <input id="globalSearch" type="text" placeholder="Try “ROAS”, “pricing”, “inventory”…" autocomplete="off">
+    <ul class="search-results" id="searchResults"></ul>
+    <p style="margin-top:16px"><button class="btn btn-ghost btn-sm" type="button" id="searchClose">Close (Esc)</button></p>
+  </div>
+</div>
 <div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal" id="modalBox"></div>
 </div>
@@ -443,15 +566,79 @@ var ICONS={
   store:'<path d="M4 7l1.5-3h13L20 7M4 7h16M4 7v13h16V7M9 20v-6h6v6"/>',
   rocket:'<path d="M12 15c5-4 7-8 7-12-4 0-8 2-12 7l-3 7 7-3z"/><circle cx="14.5" cy="9.5" r="1.8"/><path d="M5 15c-1.5 1-2 5-2 5s4-.5 5-2"/>',
   chart:'<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-6 3 3 5-8"/>',
+  star:'<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/>',
+  tag:'<path d="M3 12V4h8l9 9-8 8z"/><circle cx="7.5" cy="8.5" r="1.6"/>',
+  cart:'<path d="M3 4h2l2.4 12h10.4l2-8H7"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/>',
+  box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>',
+  layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
+  wallet:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/>',
+  scale:'<path d="M12 4v16M6 20h12M12 6H5m7 0h7"/><path d="M5 6l-2.5 6a3.5 3.5 0 0 0 5 0zM19 6l-2.5 6a3.5 3.5 0 0 0 5 0z"/>',
+  repeat:'<path d="M17 3l4 4-4 4"/><path d="M21 7H8a5 5 0 0 0-5 5"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13a5 5 0 0 0 5-5"/>',
+  truck:'<path d="M2 7h12v10H2zM14 10h4l4 4v3h-8"/><circle cx="6.5" cy="19" r="1.8"/><circle cx="17.5" cy="19" r="1.8"/>',
   users:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5a3.5 3.5 0 0 1 0 6.6M21 20c0-2.8-1.9-5.1-4.5-5.8"/>'
 };
 function icon(name,size){return '<svg width="'+(size||22)+'" height="'+(size||22)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[name]||ICONS.check)+'</svg>'}
 var state={ads:true,plan:null,billing:"monthly"};
+/* ================= site configuration =================
+   Setup boundary: fill these in when the real services exist.
+   Until then the site must not fake submissions, checkout, ads or analytics.
+   - siteUrl: canonical base for SEO tags + sitemap (no trailing slash needed)
+   - formEndpoint: POST endpoint that accepts JSON {type, fields...}; empty = not connected
+   - contactEmail: verified inbox for mailto fallback; empty = not set
+   - ga4Id / searchConsoleVerification: analytics + verification, empty = off
+   - adPublisherId / adSlots: ad network ids, empty = labelled placeholder only
+   - paymentsEnabled: keep false until a payment provider is verified (waitlist mode) */
+var CONFIG={
+  siteUrl:"https://nomi444.github.io/Tool-Site",
+  formEndpoint:"",
+  contactEmail:"",
+  ga4Id:"",
+  searchConsoleVerification:"",
+  adPublisherId:"",
+  adSlots:{leaderboard:"",inContent:""},
+  paymentsEnabled:false
+};
+function storeGet(key,fallback){
+  try{var v=window.localStorage.getItem("commercekit:"+key);return v?JSON.parse(v):fallback}catch(e){return fallback}
+}
+function storeSet(key,value){
+  try{window.localStorage.setItem("commercekit:"+key,JSON.stringify(value))}catch(e){}
+}
+function getFavs(){var f=storeGet("favorites",[]);return Array.isArray(f)?f:[]}
+function isFav(id){return getFavs().indexOf(id)>-1}
+function toggleFav(id){
+  var f=getFavs(),i=f.indexOf(id);
+  if(i>-1)f.splice(i,1);else f.unshift(id);
+  storeSet("favorites",f.slice(0,50));return i===-1;
+}
+function getRecent(){var r=storeGet("recent",[]);return Array.isArray(r)?r:[]}
+function recordRecent(id){
+  var r=getRecent().filter(function(x){return x!==id});
+  r.unshift(id);storeSet("recent",r.slice(0,8));
+}
+/* Truthful form submission: only reports success after a real endpoint accepts it. */
+function submitFormData(type,data){
+  if(!CONFIG.formEndpoint)return Promise.resolve({ok:false,reason:"not-configured"});
+  return fetch(CONFIG.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(Object.assign({type:type,submittedAt:new Date().toISOString()},data))})
+    .then(function(r){return r.ok?{ok:true}:{ok:false,reason:"rejected",status:r.status}})
+    .catch(function(){return{ok:false,reason:"network"}});
+}
+function formFallbackText(type,data){
+  var lines=["CommerceKit — "+type,""];
+  Object.keys(data).forEach(function(k){lines.push(k+": "+data[k])});
+  return lines.join("\n");
+}
+function setupNoticeHTML(what){
+  return '<div class="setup-note" role="status"><strong>Setup pending — nothing was sent.</strong> '+
+  esc(what)+' is not connected yet (no verified form endpoint or destination email is configured), so CommerceKit will not pretend your message was delivered. '+
+  'Use “Copy” or “Download” below to keep your text, and send it once a contact channel is published.</div>';
+}
 
 /* ================= tool definitions ================= */
 /* field: id,label,affix ('$' replaced by currency symbol,'%','kg'...),def,help,min,max,step,type,options,span */
 var TOOLS=[
-{id:"profit-margin",icon:"profit",cat:"Pricing",name:"Profit Margin Calculator",
+{id:"profit-margin",icon:"profit",cat:"Finance & Profit",name:"Profit Margin Calculator",
  short:"True profit per order after product, shipping, fees and ad spend.",
  intro:"Selling price minus product cost is not profit. This calculator deducts shipping, payment fees and advertising so you see the real margin on every order — and the break-even price below which you lose money.",
  fields:[
@@ -466,7 +653,7 @@ var TOOLS=[
  ],
  formula:"Revenue = Price + Shipping charged\nFees = Revenue × Fee% + Fixed fee\nProfit = Revenue − Product − Shipping − Fees − Ads − Other\nMargin % = Profit ÷ Revenue × 100",
  tips:["Use landed cost, not the supplier's sticker price — freight, duties and QC belong in unit cost.","If margin is under 15% after ads, a small CPC rise or return spike wipes out profit. Aim higher or raise AOV with bundles.","Re-run this whenever a supplier, carrier or ad account changes price."]},
-{id:"break-even-roas",icon:"roas",cat:"Advertising",name:"Break-Even ROAS Calculator",
+{id:"break-even-roas",icon:"roas",cat:"Advertising & Analytics",name:"Break-Even ROAS Calculator",
  short:"The minimum ROAS your ads must hit before you make a cent.",
  intro:"Break-even ROAS tells you exactly how much revenue each ad dollar must return to cover product, shipping and fees. Run campaigns below it and you are paying to lose money; the target ROAS adds the profit margin you actually want.",
  fields:[
@@ -479,7 +666,7 @@ var TOOLS=[
  ],
  formula:"Gross profit / order = AOV − COGS − Shipping − Fees − Other\nMax CPA (break-even) = Gross profit / order\nBreak-even ROAS = AOV ÷ Gross profit\nTarget ROAS = AOV ÷ (Gross profit − AOV × Target margin%)",
  tips:["Compare break-even ROAS against blended ROAS (total revenue ÷ total ad spend), not just platform-reported ROAS.","Raising AOV with bundles lowers break-even ROAS faster than cutting product cost usually does.","If break-even ROAS is above ~4, paid social will be very hard — fix margins or AOV first."]},
-{id:"discount",icon:"discount",cat:"Pricing",name:"Discount Percentage Calculator",
+{id:"discount",icon:"discount",cat:"Finance & Profit",name:"Discount Percentage Calculator",
  short:"Sale price, savings and margin impact of any discount.",
  intro:"Work out the real sale price and percentage off for promotions — and check the discount does not quietly erase your margin before you launch a sale.",
  fields:[
@@ -491,7 +678,7 @@ var TOOLS=[
  ],
  formula:"Discount % = (Original − Sale) ÷ Original × 100\nSale price = Original × (1 − Discount% ÷ 100)\nYou save = Original − Sale price",
  tips:["A 25% discount needs roughly 33% more orders just to keep the same revenue — check volume can actually rise that much.","Stacking a discount code on a sale price compounds: 20% + 10% is 28% off, not 30%.","Show the original price struck through next to the sale price; it lifts conversion more than the percentage alone."]},
-{id:"cod-return-loss",icon:"cod",cat:"Operations",name:"COD Return Loss Calculator",
+{id:"cod-return-loss",icon:"cod",cat:"COD & Shipping",name:"COD Return Loss Calculator",
  short:"What cash-on-delivery returns and refusals really cost you.",
  intro:"With cash on delivery, every refused or returned parcel costs you two-way shipping and ties up stock. This calculator shows net profit across all orders, the loss buried in returns, and the return rate at which the model breaks.",
  fields:[
@@ -506,7 +693,7 @@ var TOOLS=[
  ],
  formula:"Delivered = Orders × (1 − Return rate)\nRevenue = Delivered × AOV × (1 − COD fee%)\nCosts = Delivered×Product + Orders×Delivery\n        + Returns×Return shipping + Orders×Ad cost\nNet profit = Revenue − Costs",
  tips:["Confirmation calls or WhatsApp verification before dispatch typically cut refusals sharply — model a lower return rate to see the payoff.","Partial advance payment (even just shipping) filters out non-serious buyers.","Track return rate by city and courier; the average hides routes that lose money on every parcel."]},
-{id:"shipping-cost",icon:"shipping",cat:"Operations",name:"Shipping Cost Calculator",
+{id:"shipping-cost",icon:"shipping",cat:"COD & Shipping",name:"Shipping Cost Calculator",
  short:"Chargeable weight, volumetric weight and total landed shipping.",
  intro:"Carriers charge on whichever is greater: actual weight or volumetric (dimensional) weight. Enter parcel size and your carrier rates to get the chargeable weight and a realistic per-parcel cost including fuel surcharge and insurance.",
  fields:[
@@ -524,7 +711,7 @@ var TOOLS=[
  ],
  formula:"Volumetric kg = L × W × H ÷ Divisor\nChargeable kg = max(Actual, Volumetric), rounded up to 0.5 kg\nFreight = First kg + (Chargeable − 1) × Additional rate\nTotal = Freight × (1 + Fuel%) + Packaging + Insurance",
  tips:["Shrinking the box often saves more than negotiating the rate — volumetric weight punishes empty space.","Round chargeable weight the way your carrier does; most bill in 0.5 kg steps.","Quote customers from chargeable weight, not scale weight, or bulky orders eat the margin."]},
-{id:"ad-budget",icon:"ads",cat:"Advertising",name:"Ad Budget Calculator",
+{id:"ad-budget",icon:"ads",cat:"Advertising & Analytics",name:"Ad Budget Calculator",
  short:"Budget needed for a revenue target — or revenue from a budget.",
  intro:"Plan paid campaigns from the numbers that matter: conversion rate, click cost and order value. Work backwards from a revenue goal to the budget you need, or forwards from a budget to expected orders, CPA and ROAS.",
  fields:[
@@ -538,17 +725,264 @@ var TOOLS=[
  ],
  formula:"Orders needed = Target revenue ÷ AOV\nClicks needed = Orders ÷ Conversion rate\nBudget = Clicks × CPC\nCPA = CPC ÷ Conversion rate    ROAS = AOV ÷ CPA",
  tips:["Use your store's real conversion rate from analytics, not the platform's optimistic default.","A 0.5-point conversion-rate lift cuts required budget more than most CPC negotiations.","Check the resulting CPA against your break-even CPA from the ROAS calculator before spending."]},
-{id:"whatsapp-link",icon:"whatsapp",cat:"Marketing",name:"WhatsApp Link Generator",
+{id:"whatsapp-link",icon:"whatsapp",cat:"Marketing Utilities",name:"WhatsApp Link Generator",
  short:"Click-to-chat wa.me links with a pre-filled message.",
  intro:"Create a WhatsApp click-to-chat link for your store, ads, Instagram bio or packaging. Customers tap once and land in a chat with your message already typed — no need to save your number first.",
  custom:"whatsapp"},
-{id:"image-resizer",icon:"image",cat:"Marketing",name:"Image Resizer",
+{id:"image-resizer",icon:"image",cat:"Image & Creative Tools",name:"Image Resizer",
  short:"Resize product photos to Shopify-ready dimensions in-browser.",
  intro:"Resize and convert product images to the dimensions marketplaces expect — Shopify recommends up to 2048 × 2048 px. Everything happens on your device; images are never uploaded.",
  custom:"image"}
 ];
+/* ================= Phase 1: 15 new calculators (23 tools total) ================= */
+TOOLS.push(
+{id:"roas",icon:"roas",cat:"Advertising & Analytics",name:"ROAS Calculator",isNew:1,
+ short:"Revenue returned for every unit of ad spend.",
+ intro:"Return on ad spend (ROAS) shows how much attributed revenue each ad dollar brings back. Compare it with your break-even ROAS — above it you profit, below it you pay to lose money.",
+ fields:[
+  {id:"revenue",label:"Attributed revenue",affix:"$",def:1000,min:0,help:"Revenue credited to these ads in the same period."},
+  {id:"adSpend",label:"Ad spend",affix:"$",def:250,min:0.01,help:"Total spend for the same campaigns and period."},
+  {id:"orders",label:"Orders (optional)",def:20,min:0,step:1,help:"Add orders to see cost per acquisition too. 0 hides it."},
+  {id:"grossMarginPct",label:"Gross margin before ads (optional)",affix:"%",def:40,min:0,max:100,help:"Margin after product, shipping and fees. 0 hides profit estimate."}],
+ formula:"ROAS = Attributed revenue ÷ Ad spend\nRevenue per $1 ad spend = ROAS\nCPA = Ad spend ÷ Orders\nEst. profit after ads = Revenue × Gross margin% − Ad spend",
+ example:"Revenue of 1,000 on ad spend of 250 gives ROAS = 1,000 ÷ 250 = 4.00×. Every 1 of ad spend returned 4 in revenue.",
+ tips:["Use the same date range for revenue and spend, and allow for attribution lag.","Platform-reported ROAS usually over-claims. Blended ROAS (total revenue ÷ total ad spend) is the honest check.","ROAS alone is not profit — a high ROAS on thin margins can still lose money."],
+ faqs:[["What is a good ROAS?","There is no universal number. Good means above your break-even ROAS, which depends on your margins. Calculate that first, then judge campaigns against it."],
+       ["ROAS vs ROI — what is the difference?","ROAS compares revenue to ad spend only. ROI compares profit to total cost. A 4× ROAS can still be negative ROI if margins are thin."]]},
+{id:"shopify-fee",icon:"store",cat:"Shopify Tools",name:"Shopify Fee Calculator",isNew:1,
+ short:"Platform, payment and fixed fees per order — with your own rates.",
+ intro:"Enter the fee rates from your own Shopify plan and payment provider — CommerceKit does not invent dated fee presets, because rates change by plan and country. See the fee per order, the effective rate, and what you actually keep.",
+ fields:[
+  {id:"orderValue",label:"Order value",affix:"$",def:100,min:0.01,help:"Amount charged to the customer, including shipping and tax if fees apply to them."},
+  {id:"orders",label:"Orders in period",def:100,min:1,step:1},
+  {id:"platformPct",label:"Platform / transaction fee",affix:"%",def:0,min:0,max:100,help:"Your plan's transaction fee, if any. Enter 0 if none applies."},
+  {id:"paymentPct",label:"Payment processing fee",affix:"%",def:2.9,min:0,max:100,help:"Percentage from your payment provider statement."},
+  {id:"fixedFee",label:"Fixed fee per order",affix:"$",def:0.30,min:0,help:"Fixed per-transaction fee from your provider."},
+  {id:"planCost",label:"Subscription cost in period",affix:"$",def:39,min:0,help:"Plan + paid apps for the same period. Enter 0 to exclude."}],
+ formula:"Fee per order = Order value × (Platform% + Payment%) + Fixed fee\nTotal fees = Fee per order × Orders + Subscription\nEffective rate = Total fees ÷ (Order value × Orders) × 100\nNet kept = Gross revenue − Total fees",
+ example:"A 100 order at 2.9% + 0.30 costs 3.20 in payment fees. Over 100 orders that is 320, plus any subscription cost you enter.",
+ tips:["Copy rates from your actual provider statement — they vary by plan, country and card type.","Fixed fees hurt small orders most: on a 20 order, a 0.30 fixed fee alone is 1.5%.","Include app subscriptions in the period cost to see your true platform overhead."],
+ faqs:[["Why are there no preset Shopify rates?","Shopify and payment fees differ by plan and country and change over time. Entering your own current rates keeps the result accurate instead of relying on a stale preset."],
+       ["Do fees apply to shipping and tax?","Usually the percentage applies to the full amount charged, including shipping and tax. Enter the full charged amount as order value if that matches your statement."]]},
+{id:"product-pricing",icon:"tag",cat:"Finance & Profit",name:"Product Pricing Calculator",isNew:1,
+ short:"Price needed to hit a target margin after percentage fees.",
+ intro:"Work backwards from the margin you want. The calculator grosses up all per-unit costs for percentage fees, so the price it gives still leaves your target margin after fees are taken.",
+ fields:[
+  {id:"unitCost",label:"Product cost (landed)",affix:"$",def:20,min:0,help:"Unit cost including freight and duties."},
+  {id:"shippingCost",label:"Shipping cost per order",affix:"$",def:5,min:0,help:"Net shipping cost you absorb. 0 if fully charged to customer."},
+  {id:"packaging",label:"Packaging & inserts",affix:"$",def:1,min:0},
+  {id:"fixedPerOrder",label:"Other fixed costs per order",affix:"$",def:2,min:0,help:"Fixed transaction fee, handling, returns allowance per order."},
+  {id:"targetMargin",label:"Target profit margin",affix:"%",def:30,min:0,max:95,help:"Profit as a share of the final price, before ad spend."},
+  {id:"pctFees",label:"Percentage fees on price",affix:"%",def:3,min:0,max:95,help:"Payment/platform percentage taken from the price."}],
+ formula:"Eligible cost = Product + Shipping + Packaging + Fixed costs\nPrice = Eligible cost ÷ (1 − Target margin − Percentage fees)\nProfit per unit = Price × Target margin\nAssumption: percentage fees apply to the full price; ad cost is not included — profit per unit is your maximum CPA.",
+ example:"Costs of 28, a 30% target margin and 3% fees: price = 28 ÷ (1 − 0.30 − 0.03) = 28 ÷ 0.67 = 41.79. Profit per unit is 12.54, which is also the most you can pay to acquire an order.",
+ tips:["If margin + fees approach 100%, no price can reach the target — the calculator will say so instead of showing an absurd price.","Round the result to a psychological price point, then re-check margin in the Profit Margin Calculator.","Profit per unit is your ad budget ceiling per order. Keep CPA below it."],
+ faqs:[["Why divide instead of just adding margin on cost?","Margin is a share of the selling price, not of cost. Adding 30% to cost gives a 23% margin. Dividing by (1 − margin − fees) lands the margin you actually asked for."],
+       ["Does this price include advertising?","No. Profit per unit is what remains before ads, so it doubles as your maximum cost per acquisition."]]},
+{id:"conversion-rate",icon:"chart",cat:"Advertising & Analytics",name:"Conversion Rate Calculator",isNew:1,
+ short:"Orders per session, and what each session is worth.",
+ intro:"Conversion rate connects traffic to orders. Small improvements here are often worth more than cheaper clicks, because they multiply the value of every session you already have.",
+ fields:[
+  {id:"sessions",label:"Sessions (or clicks)",def:1000,min:1,step:1,help:"Use one consistent denominator: sessions or ad clicks."},
+  {id:"orders",label:"Orders",def:30,min:0,step:1},
+  {id:"aov",label:"Average order value (optional)",affix:"$",def:60,min:0,help:"Add AOV to see revenue per session. 0 hides it."}],
+ formula:"Conversion rate = Orders ÷ Sessions × 100\nSessions per order = Sessions ÷ Orders\nRevenue per session = Conversion rate × AOV",
+ example:"30 orders from 1,000 sessions is a 3.00% conversion rate. At a 60 AOV, each session is worth 1.80 in revenue.",
+ tips:["Compare like with like: mobile vs desktop, and cold vs returning traffic convert very differently.","A move from 2% to 2.5% is a 25% revenue lift on the same traffic.","Check the denominator — sessions, users and clicks give different rates."],
+ faqs:[["What is a good conversion rate?","It depends on category, price and traffic source. Judge yours against your own history and traffic mix, not a universal benchmark."],
+       ["Why does revenue per session matter?","It caps what a click can cost. If a session is worth 1.80 in revenue, paying more than that per click loses money before product costs."]]},
+{id:"cpa",icon:"ads",cat:"Advertising & Analytics",name:"CPA Calculator",isNew:1,
+ short:"What each customer or order costs you to acquire.",
+ intro:"Cost per acquisition (CPA) is ad spend divided by the results it produced. Compare it with gross profit per order: CPA below that figure means profitable growth.",
+ fields:[
+  {id:"adSpend",label:"Ad spend",affix:"$",def:1000,min:0,help:"Total spend in the period."},
+  {id:"acquisitions",label:"Acquisitions (orders / customers)",def:40,min:1,step:1},
+  {id:"revenuePer",label:"Revenue per acquisition (optional)",affix:"$",def:65,min:0,help:"Add to see implied ROAS. 0 hides it."},
+  {id:"grossProfitPer",label:"Gross profit per acquisition (optional)",affix:"$",def:30,min:0,help:"Profit before ad spend. 0 hides profit check."}],
+ formula:"CPA = Ad spend ÷ Acquisitions\nImplied ROAS = Revenue per acquisition ÷ CPA\nProfit per acquisition = Gross profit − CPA",
+ example:"Ad spend of 1,000 producing 40 orders is a CPA of 25.00 per order. If gross profit per order is 30, each order keeps 5 after ads.",
+ tips:["Use blended CPA (all ad spend ÷ all orders) for business decisions; platform CPA flatters each channel.","New-customer CPA and repeat-order CPA are different numbers — separate them if you can.","A rising CPA with stable conversion usually means auction competition or creative fatigue."],
+ faqs:[["CPA vs CPC — which should I watch?","CPC prices traffic; CPA prices results. CPA already includes your conversion rate, so it is the number to compare against profit per order."],
+       ["What CPA can I afford?","Up to your gross profit per order for break-even, and less than that by the margin you want to keep."]]},
+{id:"cpm-cpc-ctr",icon:"ads",cat:"Advertising & Analytics",name:"CPM, CPC & CTR Calculator",isNew:1,
+ short:"Cost per thousand impressions, per click, and click-through rate.",
+ intro:"The three basic ad auction metrics in one place. Together they show whether a campaign problem is reach cost (CPM), click cost (CPC) or creative appeal (CTR).",
+ fields:[
+  {id:"spend",label:"Ad spend",affix:"$",def:500,min:0},
+  {id:"impressions",label:"Impressions",def:100000,min:1,step:1},
+  {id:"clicks",label:"Clicks",def:2000,min:0,step:1},
+  {id:"conversions",label:"Conversions (optional)",def:50,min:0,step:1,help:"Add to see conversion rate and CPA. 0 hides them."}],
+ formula:"CPM = Spend ÷ Impressions × 1,000\nCPC = Spend ÷ Clicks\nCTR = Clicks ÷ Impressions × 100\nConversion rate = Conversions ÷ Clicks × 100",
+ example:"Spend of 500, 100,000 impressions and 2,000 clicks: CPM = 5.00, CPC = 0.25, CTR = 2.00%.",
+ tips:["High CPM + healthy CTR points to an expensive audience; low CTR points to creative or targeting.","CPC = CPM ÷ (CTR × 10). Improving CTR is often the cheapest way to cut CPC.","Compare metrics within the same placement and objective — feeds and search behave differently."],
+ faqs:[["Why is my CPC rising while CPM is flat?","Falling CTR. Fewer people click each thousand impressions, so each click carries more of the same impression cost. Refresh creative or tighten targeting."],
+       ["Is a higher CTR always better?","Not if clicks do not convert. Clickbait creative can raise CTR while lowering conversion rate and raising CPA."]]},
+{id:"average-order-value",icon:"cart",cat:"Finance & Profit",name:"Average Order Value Calculator",isNew:1,
+ short:"Net revenue per order — the lever behind cheaper growth.",
+ intro:"Average order value (AOV) decides how much ad spend and shipping each order can carry. Raising AOV is usually the fastest way to make paid ads profitable.",
+ fields:[
+  {id:"netRevenue",label:"Net revenue",affix:"$",def:12500,min:0,help:"Revenue after discounts and refunds, before costs. Exclude tax if you report that way — be consistent."},
+  {id:"orders",label:"Orders",def:200,min:1,step:1},
+  {id:"units",label:"Units sold (optional)",def:340,min:0,step:1,help:"Add to see units per order and revenue per unit. 0 hides them."}],
+ formula:"AOV = Net revenue ÷ Orders\nUnits per order = Units ÷ Orders\nRevenue per unit = Net revenue ÷ Units",
+ example:"Net revenue of 12,500 across 200 orders is an AOV of 62.50.",
+ tips:["Use net revenue after refunds — gross AOV overstates what orders are worth.","Bundles, free-shipping thresholds and post-purchase offers are the standard AOV levers.","Track AOV by channel; paid social often brings smaller first orders than email."],
+ faqs:[["Should AOV include shipping charged?","Pick one definition and keep it. Most stores use product revenue after discounts; including shipping inflates AOV when shipping is charged separately."],
+       ["How does AOV affect break-even ROAS?","Higher AOV spreads fixed per-order costs over more revenue, lowering the ROAS your ads must hit."]]},
+{id:"markup",icon:"tag",cat:"Finance & Profit",name:"Markup Calculator",isNew:1,
+ short:"Markup on cost — and how it differs from margin.",
+ intro:"Markup measures profit as a share of cost; margin measures it as a share of price. Mixing them up is one of the most common pricing errors, so this calculator shows both side by side.",
+ fields:[
+  {id:"cost",label:"Cost per unit",affix:"$",def:40,min:0.01,help:"Landed cost of one unit."},
+  {id:"price",label:"Selling price",affix:"$",def:100,min:0,help:"Price before percentage fees."},
+  {id:"targetMarkup",label:"Target markup (optional)",affix:"%",def:150,min:0,max:10000,help:"See the price this markup requires."}],
+ formula:"Markup % = (Price − Cost) ÷ Cost × 100\nMargin % = (Price − Cost) ÷ Price × 100\nPrice at target markup = Cost × (1 + Markup ÷ 100)",
+ example:"Cost 40, price 100: profit is 60. Markup = 60 ÷ 40 = 150%, while margin = 60 ÷ 100 = 60%. Same profit, different denominator.",
+ tips:["A 100% markup is a 50% margin. A 50% markup is only a 33% margin.","Suppliers often quote markup; your P&L runs on margin. Convert before comparing.","Fees and shipping come out of margin, so price with the Product Pricing Calculator for a target margin."],
+ faqs:[["Markup or margin — which should I price with?","Margin, because fees, discounts and ad costs are all shares of price. Use markup mainly when talking to suppliers."],
+       ["Can markup exceed 100% while margin cannot?","Yes. Markup divides by cost, so it has no ceiling. Margin divides by price and stays below 100%."]]},
+{id:"customer-lifetime-value",icon:"users",cat:"Finance & Profit",name:"Customer Lifetime Value Calculator",isNew:1,
+ short:"Revenue and profit one customer brings over their lifetime.",
+ intro:"Lifetime value (CLV) tells you what a customer is worth beyond the first order — and therefore what you can afford to pay to acquire one. Add gross margin to see contribution CLV, the figure that should cap your CPA.",
+ fields:[
+  {id:"aov",label:"Average order value",affix:"$",def:60,min:0.01},
+  {id:"frequency",label:"Purchases per year",def:3,min:0.01,step:0.1,help:"Average orders per customer per year."},
+  {id:"lifespan",label:"Customer lifespan (years)",def:2.5,min:0.01,step:0.1,help:"How long a typical customer keeps buying."},
+  {id:"grossMarginPct",label:"Gross margin (optional)",affix:"%",def:45,min:0,max:100,help:"Margin before acquisition cost. 0 hides contribution CLV."}],
+ formula:"Revenue CLV = AOV × Purchases per year × Lifespan (years)\nContribution CLV = Revenue CLV × Gross margin%\nMax CPA at 3:1 = Contribution CLV ÷ 3",
+ example:"AOV 60 × 3 purchases a year × 2.5 years = 450 revenue CLV. At 45% gross margin, contribution CLV is 202.50.",
+ tips:["Use cohort data if you have it; averages hide that repeat buyers behave very differently from one-time buyers.","Contribution CLV, not revenue CLV, is the ceiling for acquisition spend.","Small retention gains compound: one extra purchase a year can beat a large ad discount."],
+ faqs:[["What CLV to CPA ratio should I target?","A common rule of thumb is contribution CLV at least 3× CPA, leaving room for overhead and profit. Cash-flow needs may demand a stricter ratio."],
+       ["Does CLV include discounting future revenue?","This simple model does not discount. For long lifespans, treat the result as an upper bound."]]},
+{id:"break-even-sales",icon:"scale",cat:"Finance & Profit",name:"Break-Even Sales Calculator",isNew:1,
+ short:"Units and revenue needed to cover fixed costs.",
+ intro:"How many units must you sell before fixed costs are covered? This calculator divides fixed costs by contribution per unit and rounds units up — you cannot sell a fraction of an order.",
+ fields:[
+  {id:"fixedCosts",label:"Fixed costs in period",affix:"$",def:5000,min:0,help:"Rent, salaries, subscriptions, base ad spend — costs that do not vary per unit."},
+  {id:"price",label:"Selling price per unit",affix:"$",def:50,min:0.01},
+  {id:"variableCost",label:"Variable cost per unit",affix:"$",def:30,min:0,help:"Product, shipping, fees and packaging per unit."},
+  {id:"days",label:"Days in period (optional)",def:30,min:1,step:1,help:"Add to see units needed per day."}],
+ formula:"Contribution per unit = Price − Variable cost\nBreak-even units = Fixed costs ÷ Contribution (rounded up)\nBreak-even revenue = Break-even units × Price",
+ example:"Fixed costs of 5,000 and contribution of 20 per unit (price 50 − cost 30) need 250 units, or 12,500 in revenue, to break even.",
+ tips:["If contribution is zero or negative, no volume breaks even — fix price or variable cost first.","Include a realistic returns allowance in variable cost.","Re-run monthly: fixed costs creep up through subscriptions and tools."],
+ faqs:[["What counts as a fixed cost?","Costs that stay the same whether you sell 10 or 1,000 units in the period: rent, salaries, software, insurance. Per-unit costs belong in variable cost."],
+       ["Why round units up?","Rounding down would leave part of the fixed costs uncovered. The rounded-up figure is the first whole unit count that covers them."]]},
+{id:"free-shipping-threshold",icon:"truck",cat:"Shopify Tools",name:"Free Shipping Threshold Calculator",isNew:1,
+ short:"Threshold where extra basket profit pays for free shipping.",
+ intro:"Free shipping works when the extra items customers add earn enough gross profit to cover the shipping you absorb. This calculator finds that break-even threshold from your current AOV, shipping cost and margin.",
+ fields:[
+  {id:"currentAov",label:"Current average order value",affix:"$",def:45,min:0.01},
+  {id:"shippingCost",label:"Shipping cost you absorb",affix:"$",def:6,min:0,help:"Your carrier cost per order at the threshold basket size."},
+  {id:"grossMarginPct",label:"Gross margin on extra items",affix:"%",def:50,min:0.01,max:100,help:"Margin earned on the additional spend."},
+  {id:"proposedThreshold",label:"Proposed threshold (optional)",affix:"$",def:60,min:0,help:"Test your own threshold. 0 hides the check."},
+  {id:"ordersPerMonth",label:"Orders per month (optional)",def:400,min:0,step:1,help:"Add to estimate monthly shipping absorbed. 0 hides it."}],
+ formula:"Extra spend needed = Shipping cost ÷ Gross margin%\nBreak-even threshold = Current AOV + Extra spend needed\nAssumption: customers at the threshold add the extra spend at your average margin, and shipping cost does not rise with basket size.",
+ example:"AOV 45, shipping 6 and 50% margin: extra spend needed is 6 ÷ 0.50 = 12, so the break-even threshold is 57. A 60 threshold leaves a small cushion.",
+ tips:["Set the threshold slightly above break-even (for example 59 or 60) to allow for returns and heavier parcels.","Too high a threshold kills conversion; test in steps and watch AOV and conversion together.","Exclude heavy or low-margin products from free shipping if they break the math."],
+ faqs:[["Will every customer spend up to the threshold?","No — some already qualify, some will not stretch. Treat the threshold as a basket-building nudge and measure AOV and conversion after launch."],
+       ["What if shipping cost rises with bigger baskets?","Use the carrier cost at the threshold basket weight, not your current average, to avoid underestimating."]]},
+{id:"vat-gst",icon:"wallet",cat:"Finance & Profit",name:"VAT / GST Calculator",isNew:1,
+ short:"Add tax to a net price, or extract it from a gross price.",
+ intro:"Enter your own VAT or GST rate — rates differ by country and product, so nothing is preset. Add tax on top of a tax-exclusive price, or extract the tax already included in a tax-inclusive price.",
+ fields:[
+  {id:"mode",label:"Calculation mode",type:"select",def:"exclusive",options:[["exclusive","Add tax (price excludes tax)"],["inclusive","Extract tax (price includes tax)"]],span:2},
+  {id:"amount",label:"Amount",affix:"$",def:100,min:0,help:"Net amount in add mode; gross amount in extract mode."},
+  {id:"rate",label:"VAT / GST rate",affix:"%",def:20,min:0,max:100,help:"Your local rate for this product."}],
+ formula:"Add tax: Tax = Net × Rate%   Gross = Net + Tax\nExtract tax: Net = Gross ÷ (1 + Rate%)   Tax = Gross − Net",
+ example:"At 20%: adding tax to 100 gives tax of 20 and a gross of 120. Extracting tax from 120 gives a net of 100 and tax of 20 — not 24, which is the common mistake.",
+ tips:["Never extract tax by taking the rate percentage of the gross amount; divide by (1 + rate) instead.","Confirm which rate applies to your product and customer location before invoicing.","This is an arithmetic aid, not tax advice."],
+ faqs:[["Why is extracted tax less than rate × gross?","Because the gross already contains tax on the net amount. Dividing by (1 + rate) reverses that correctly."],
+       ["Which mode should I use for shelf prices?","If your displayed price already includes tax, use extract mode to find the net you keep. If you add tax at checkout, use add mode."]]},
+{id:"bundle-pricing",icon:"layers",cat:"Shopify Tools",name:"Bundle Pricing Calculator",isNew:1,
+ short:"Bundle discount, saving and profit per bundle.",
+ intro:"Bundles raise AOV, but the discount must leave margin after product cost and shipping. Check the saving customers see and the profit you keep before launching the offer.",
+ fields:[
+  {id:"itemPrice",label:"Single item price",affix:"$",def:30,min:0.01},
+  {id:"quantity",label:"Items in bundle",def:3,min:1,step:1},
+  {id:"bundlePrice",label:"Bundle price",affix:"$",def:75,min:0},
+  {id:"costPerItem",label:"Cost per item",affix:"$",def:10,min:0,help:"Landed cost of one item."},
+  {id:"shippingCost",label:"Shipping cost per bundle",affix:"$",def:6,min:0},
+  {id:"feePct",label:"Percentage fees",affix:"%",def:3,min:0,max:100}],
+ formula:"Regular total = Item price × Quantity\nDiscount % = (Regular total − Bundle price) ÷ Regular total × 100\nProfit = Bundle price − (Cost × Quantity) − Shipping − Fees",
+ example:"Three 30 items sold as a 75 bundle: regular total 90, customer saves 15 (16.7% off), price per item is 25.",
+ tips:["Compare bundle profit with single-item profit, not just revenue — cannibalising full-price sales can hurt.","One parcel for three items usually ships cheaper per item; use the real bundle shipping cost.","Show the per-item price in the offer; customers do that math anyway."],
+ faqs:[["How big should a bundle discount be?","Big enough to change behaviour, small enough to keep margin. Test discount depth against take-rate rather than guessing."],
+       ["Do bundles always raise profit?","Only if they add items customers would not otherwise buy, or cut shipping and acquisition cost per item."]]},
+{id:"inventory-turnover",icon:"repeat",cat:"Inventory Management",name:"Inventory Turnover Calculator",isNew:1,
+ short:"How often stock sells through in a period.",
+ intro:"Inventory turnover shows how efficiently cash tied up in stock turns into sales. Low turnover means dead stock and storage cost; very high turnover can mean stockouts.",
+ fields:[
+  {id:"cogs",label:"Cost of goods sold (period)",affix:"$",def:120000,min:0,help:"COGS for the same period as the inventory values."},
+  {id:"beginInventory",label:"Beginning inventory value",affix:"$",def:18000,min:0,help:"At cost, start of period."},
+  {id:"endInventory",label:"Ending inventory value",affix:"$",def:22000,min:0,help:"At cost, end of period."},
+  {id:"periodDays",label:"Days in period",def:365,min:1,step:1,help:"365 for a year, 90 for a quarter, 30 for a month."}],
+ formula:"Average inventory = (Beginning + Ending) ÷ 2\nTurnover = COGS ÷ Average inventory\nDays of inventory = Days in period ÷ Turnover",
+ example:"COGS of 120,000 and average inventory of 20,000 gives turnover of 6.0× a year — about 61 days of stock on hand.",
+ tips:["Value inventory at cost, matching COGS, or turnover will be understated.","Seasonal businesses should compare the same period year over year.","Break turnover down by SKU; averages hide dead stock behind fast sellers."],
+ faqs:[["What is a good turnover rate?","It varies by category — fresh food turns weekly, furniture slowly. Compare against your category and your own trend."],
+       ["Turnover vs sell-through — same thing?","No. Sell-through is units sold divided by units received for a batch. Turnover is a period ratio using COGS and average inventory value."]]},
+{id:"stock-reorder",icon:"box",cat:"Inventory Management",name:"Stock Reorder Calculator",isNew:1,
+ short:"Reorder point from daily demand, lead time and safety stock.",
+ intro:"Order too late and you stock out; too early and cash sits on shelves. The reorder point is the stock level at which a new order must be placed so it arrives before you run out. Keep demand and lead time in the same unit — this calculator uses days.",
+ fields:[
+  {id:"dailyDemand",label:"Average demand per day (units)",def:20,min:0.01,step:0.1,help:"Units sold per day, averaged over a representative period."},
+  {id:"leadTimeDays",label:"Supplier lead time (days)",def:7,min:0,step:0.5,help:"Days from placing the order to stock being sellable."},
+  {id:"safetyStock",label:"Safety stock (units)",def:50,min:0,step:1,help:"Buffer for demand spikes and supplier delays."},
+  {id:"currentStock",label:"Current stock (optional)",def:300,min:0,step:1,help:"Add to see days of cover and whether to order now."},
+  {id:"targetDays",label:"Target cover after delivery (days)",def:30,min:1,step:1,help:"Days of stock you want the order to provide."}],
+ formula:"Reorder point = Average daily demand × Lead time (days) + Safety stock\nDays of cover = Current stock ÷ Daily demand\nSuggested order qty = Daily demand × Target cover days",
+ example:"Demand of 20 a day, 7-day lead time and 50 safety stock: reorder point = 20 × 7 + 50 = 190 units. Order when stock falls to 190.",
+ tips:["Measure lead time to sellable stock, including receiving and QC, not just shipping.","Raise safety stock for bestsellers and unreliable suppliers; lower it for slow movers.","Recalculate demand after promotions — a viral week distorts the average."],
+ faqs:[["How much safety stock do I need?","Start with a few days of demand for stable products, more when demand or lead time varies. Stockout cost versus holding cost decides."],
+       ["What if demand is weekly, not daily?","Divide weekly demand by 7 to get daily demand, and keep lead time in days so units align."]]}
+);
+/* Editorial selection for "Popular" — labelled as such on the homepage; no usage stats are claimed. */
+var POPULAR_IDS=["profit-margin","break-even-roas","roas","discount","cod-return-loss","product-pricing","whatsapp-link","image-resizer"];
+var CATEGORIES=[
+ {name:"Finance & Profit",desc:"Margins, pricing, tax and lifetime value."},
+ {name:"Advertising & Analytics",desc:"ROAS, CPA, CPM, CPC, CTR and conversion."},
+ {name:"Shopify Tools",desc:"Fees, bundles and free-shipping thresholds."},
+ {name:"SEO Tools",desc:"Planned for a later phase — no tools published yet."},
+ {name:"Image & Creative Tools",desc:"Resize product and social images to exact sizes."},
+ {name:"Marketing Utilities",desc:"WhatsApp links and everyday marketing helpers."},
+ {name:"Inventory Management",desc:"Turnover, reorder points and stock cover."},
+ {name:"COD & Shipping",desc:"COD returns, chargeable weight and delivery cost."},
+ {name:"AI Tools",desc:"Planned for a later phase — nothing is live yet."}
+];
+/* Worked examples + FAQs for the original 8 tools */
+var TOOL_EXTRA={
+"profit-margin":{example:"Revenue of 100 with total costs of 70 leaves profit of 30 and a margin of 30%. Try it: price 100, shipping charged 0, product cost 70, everything else 0.",
+ faqs:[["Margin or markup — which is this?","Margin: profit as a share of revenue. Markup divides profit by cost instead and always looks bigger. The Markup Calculator shows both."],
+       ["What margin should I aim for?","Enough to absorb returns, refunds and ad volatility. Many stores want at least 15–20% after ads; your category and repeat rate decide."]]},
+"break-even-roas":{example:"AOV of 100 with 40 of gross profit per order gives break-even ROAS = 100 ÷ 40 = 2.50×, and a maximum CPA of 40.",
+ faqs:[["Why is target ROAS higher than break-even?","Break-even leaves zero profit. Target ROAS reserves your desired margin first, so ads must work harder."],
+       ["My target margin is unreachable — why?","Your desired profit per order exceeds gross profit before ads. Lower the target, raise AOV, or cut costs."]]},
+"discount":{example:"Original price 100, sale price 75: discount = (100 − 75) ÷ 100 = 25% off, saving 25.",
+ faqs:[["Do stacked discounts add up?","No, they compound. 20% then 10% is 28% off in total, not 30%."],
+       ["How much extra volume does a discount need?","The calculator shows it: at 25% off you need about 33% more orders just to match revenue."]]},
+"cod-return-loss":{example:"100 orders with a 20% failure rate means 80 delivered and 20 returned. Set orders to 100 and return rate to 20 to see it.",
+ faqs:[["Why do returns cost more than the delivery fee?","You pay outbound delivery, return shipping and the ad cost that created the order, and collect nothing."],
+       ["What cuts refusal rates fastest?","Order confirmation before dispatch and partial prepayment, then dropping routes and couriers with extreme return rates."]]},
+"shipping-cost":{example:"A 35 × 25 × 12 cm parcel at divisor 5000 has volumetric weight of 2.1 kg. If it weighs 1.2 kg on the scale, you are billed for 2.5 kg after 0.5 kg rounding.",
+ faqs:[["Which divisor should I use?","The one in your carrier contract — commonly 5000 for express/air and 6000 for standard services."],
+       ["Why round up to 0.5 kg?","Most carriers bill in 0.5 kg steps. Check your contract; if yours differs, treat the total as an estimate."]]},
+"ad-budget":{example:"At a 64 AOV, 2.4% conversion and 0.85 CPC, CPA is 35.42 and ROAS is about 1.81×. Revenue targets divide by AOV to get orders, then by conversion rate to get clicks.",
+ faqs:[["Which conversion rate should I use?","Your store's real rate for the same traffic type. Cold prospecting converts far below returning visitors."],
+       ["Budget mode or forecast mode?","Target mode sizes spend for a revenue goal. Forecast mode shows what a fixed budget should return."]]},
+"whatsapp-link":{example:"Country code 92 and number 300 1234567 with the message “Hi! Is this in stock?” produces https://wa.me/923001234567?text=Hi!%20Is%20this%20in%20stock%3F",
+ faqs:[["Does the customer need to save my number?","No. wa.me links open a chat directly; saving the contact is optional."],
+       ["Can I use a landline?","Only if that number is registered on WhatsApp or WhatsApp Business."]]},
+"image-resizer":{example:"A 3000 × 2000 photo exported with the Shopify square preset in Fit mode becomes exactly 2048 × 2048, padded rather than cropped or stretched.",
+ faqs:[["Fit, Fill or Stretch — which should I use?","Fit keeps the whole image with padding. Fill fills the frame and crops edges. Stretch forces exact size but distorts — avoid it for products."],
+       ["Are my images uploaded?","No. Resizing runs locally in your browser with the Canvas API."]]}
+};
+TOOLS.forEach(function(t){
+  t.plan="free";
+  if(TOOL_EXTRA[t.id]){t.example=TOOL_EXTRA[t.id].example;t.faqs=TOOL_EXTRA[t.id].faqs}
+});
+
 function toolById(id){for(var i=0;i<TOOLS.length;i++)if(TOOLS[i].id===id)return TOOLS[i];return null}
-var CATS=["All","Pricing","Advertising","Operations","Marketing"];
+var CATS=["All"].concat(CATEGORIES.map(function(c){return c.name}));
 
 /* ================= calculations ================= */
 /* Each returns {metrics:[{l,v,sub,tone,hero}],rows:[[l,v]],insight,summary} or {error} */
@@ -558,19 +992,19 @@ var CALC={
   var fees=revenue*v.feePct/100+v.feeFixed;
   var costs=v.productCost+v.shippingCost+fees+v.adCost+v.otherCost;
   var profit=revenue-costs, margin=revenue?profit/revenue*100:0;
-  var markup=v.productCost?profit/v.productCost*100:0;
+  var markup=v.productCost>0?profit/v.productCost*100:NaN;
   var feeRate=v.feePct/100;
   var bePrice=feeRate<1?((v.productCost+v.shippingCost+v.feeFixed+v.adCost+v.otherCost)/(1-feeRate))-v.shippingCharged:NaN;
   return{metrics:[
     {l:"Profit per order",v:money(profit,c),hero:1,tone:profit>=0?"pos":"neg",sub:profit>=0?"You keep this on every order":"You lose this on every order"},
     {l:"Profit margin",v:pct(margin),tone:margin>=15?"pos":(margin<0?"neg":"")},
-    {l:"Markup on product cost",v:pct(markup,0)},
-    {l:"Break-even price",v:money(Math.max(bePrice,0),c),sub:"Below this price you lose money"}],
+    {l:"Profit as % of product cost",v:isFinite(markup)?pct(markup,0):"—",sub:"Not margin — see Markup Calculator"},
+    {l:"Break-even price",v:isFinite(bePrice)?money(Math.max(bePrice,0),c):"Not reachable",sub:isFinite(bePrice)?"Below this price you lose money":"Fees consume the whole price"}],
    rows:[["Revenue (price + shipping charged)",money(revenue,c)],["Product cost","− "+money(v.productCost,c)],["Shipping cost","− "+money(v.shippingCost,c)],["Payment / platform fees","− "+money(fees,c)],["Ad cost per order","− "+money(v.adCost,c)],["Packaging & other","− "+money(v.otherCost,c)],["Total costs","− "+money(costs,c)]],
    insight:profit<0?"At these numbers every order loses "+money(-profit,c)+". Raise the price toward "+money(Math.max(bePrice,0),c)+"+, cut ad CPA, or bundle to lift order value."
      :margin<15?"Margin is thin at "+pct(margin)+". A small CPC increase or a few returns can erase it — consider a price test or bundle."
      :"Healthy margin of "+pct(margin)+" after ads. You can afford a CPA up to "+money(v.adCost+profit,c)+" before this product breaks even.",
-   summary:"Profit per order: "+money(profit,c)+" | Margin: "+pct(margin)+" | Break-even price: "+money(Math.max(bePrice,0),c)};
+   summary:"Profit per order: "+money(profit,c)+" | Margin: "+pct(margin)+" | Break-even price: "+(isFinite(bePrice)?money(Math.max(bePrice,0),c):"not reachable")};
 },
 "break-even-roas":function(v,c){
   var cogs=v.aov*v.cogsPct/100, fees=v.aov*v.feePct/100;
@@ -594,7 +1028,7 @@ var CALC={
   if(v.mode==="pct"){sale=v.sale;if(sale>v.original)return{error:"Sale price is higher than the original price — that is a price increase, not a discount."};off=(v.original-sale)/v.original*100}
   else{off=v.discountPct;sale=v.original*(1-off/100)}
   var save=v.original-sale;
-  var marginAfter=v.cost>0?(sale-v.cost)/sale*100:NaN;
+  var marginAfter=(v.cost>0&&sale>0)?(sale-v.cost)/sale*100:NaN;
   var marginBefore=v.cost>0?(v.original-v.cost)/v.original*100:NaN;
   var volNeeded=off<100?(100/(100-off)-1)*100:NaN;
   var metrics=[
@@ -603,10 +1037,10 @@ var CALC={
     {l:"Customer saves",v:money(save,c)},
     {l:"Extra orders to match revenue",v:isFinite(volNeeded)?"+"+pct(volNeeded,0):"—",sub:"Volume lift needed at this discount"}];
   var rows=[["Original price",money(v.original,c)],["Discount","− "+money(save,c)+" ("+pct(off)+")"],["Sale price",money(sale,c)]];
-  if(v.cost>0){rows.push(["Margin before discount",pct(marginBefore)]);rows.push(["Margin after discount",pct(marginAfter)]);rows.push(["Profit per unit after discount",money(sale-v.cost,c)])}
+  if(v.cost>0){rows.push(["Margin before discount",pct(marginBefore)]);rows.push(["Margin after discount",isFinite(marginAfter)?pct(marginAfter):"— (sale price is zero)"]);rows.push(["Profit per unit after discount",money(sale-v.cost,c)])}
   return{metrics:metrics,rows:rows,
    insight:v.cost>0&&sale<v.cost?"Warning: the sale price is below your product cost of "+money(v.cost,c)+" — you lose "+money(v.cost-sale,c)+" per unit before shipping and fees."
-     :"At "+pct(off)+" off you need about "+pct(volNeeded,0)+" more orders to bring in the same revenue"+(v.cost>0?", and unit margin moves from "+pct(marginBefore)+" to "+pct(marginAfter):"")+".",
+     :"At "+pct(off)+" off you need about "+pct(volNeeded,0)+" more orders to bring in the same revenue"+(v.cost>0?", and unit margin moves from "+pct(marginBefore)+" to "+(isFinite(marginAfter)?pct(marginAfter):"below zero"):"")+".",
    summary:"Original: "+money(v.original,c)+" | Sale: "+money(sale,c)+" | Discount: "+pct(off)+" | Saves: "+money(save,c)};
 },
 "cod-return-loss":function(v,c){
@@ -619,7 +1053,7 @@ var CALC={
   var adCosts=v.orders*v.adCost;
   var totalCosts=productCosts+deliveryCosts+returnCosts+adCosts;
   var profit=revenue-totalCosts;
-  var perPlaced=v.orders?profit/v.orders:0, perDelivered=delivered?profit/delivered:0;
+  var perPlaced=v.orders?profit/v.orders:0, perDelivered=delivered>0?profit/delivered:NaN;
   var lossPerReturn=v.deliveryCost+v.returnCost+v.adCost;
   /* break-even return rate: solve profit(r)=0 per placed order */
   var revPerDelivered=v.aov*(1-v.codFeePct/100)-v.productCost;
@@ -629,7 +1063,7 @@ var CALC={
   return{metrics:[
     {l:"Net profit",v:money(profit,c),hero:1,tone:profit>=0?"pos":"neg",sub:"Across "+num(v.orders,0)+" placed orders"},
     {l:"Profit per placed order",v:money(perPlaced,c),tone:perPlaced>=0?"pos":"neg"},
-    {l:"Profit per delivered order",v:money(perDelivered,c)},
+    {l:"Profit per delivered order",v:isFinite(perDelivered)?money(perDelivered,c):"—",sub:delivered>0?"":"No delivered orders"},
     {l:"Break-even return rate",v:isFinite(beRate)?pct(Math.max(beRate,0)):"—",sub:"Above this rate the model loses money"}],
    rows:[["Delivered orders",num(delivered,0)+" of "+num(v.orders,0)],["Returned / refused",num(returns,0)+" ("+pct(v.returnRate,0)+")"],["Cash collected",money(grossCollected,c)],["COD collection fees","− "+money(codFees,c)],["Product cost (delivered only)","− "+money(productCosts,c)],["Delivery cost (all orders)","− "+money(deliveryCosts,c)],["Return shipping","− "+money(returnCosts,c)],["Ad spend","− "+money(adCosts,c)],["Loss buried in each return",money(lossPerReturn,c)]],
    insight:profit<0?"This COD model loses "+money(-profit,c)+" overall. Returns cost "+money(lossPerReturn,c)+" each before lost margin — confirmation calls, partial prepayment or a lower return rate are essential."
@@ -637,6 +1071,7 @@ var CALC={
    summary:"Net profit: "+money(profit,c)+" | Per placed order: "+money(perPlaced,c)+" | Break-even return rate: "+(isFinite(beRate)?pct(Math.max(beRate,0)):"n/a")};
 },
 "shipping-cost":function(v,c){
+  if(!(v.weight>0)||!(v.length>0)||!(v.width>0)||!(v.height>0))return{error:"Weight and all three dimensions must be above zero."};
   var divisor=parseFloat(v.divisor)||5000;
   var volumetric=v.length*v.width*v.height/divisor;
   var chargeableRaw=Math.max(v.weight,volumetric);
@@ -656,6 +1091,11 @@ var CALC={
    summary:"Total shipping: "+money(total,c)+" | Chargeable weight: "+num(chargeable,1)+" kg | Volumetric: "+num(volumetric)+" kg"};
 },
 "ad-budget":function(v,c){
+  if(!(v.aov>0))return{error:"Average order value must be above zero."};
+  if(!(v.convRate>0))return{error:"Conversion rate must be above zero — at 0% no budget produces orders."};
+  if(!(v.cpc>0))return{error:"Cost per click must be above zero."};
+  if(v.mode==="target"&&!(v.targetRevenue>0))return{error:"Enter a revenue target above zero, or switch to forecast mode."};
+  if(v.mode!=="target"&&!(v.budget>0))return{error:"Enter a budget above zero, or switch to target mode."};
   var conv=v.convRate/100;
   var cpa=v.cpc/conv, roas=v.aov/cpa;
   var orders,clicks,budget,revenue;
@@ -672,15 +1112,276 @@ var CALC={
 }
 };
 
+/* ================= Phase 1 calculations ================= */
+Object.assign(CALC,{
+"roas":function(v,c){
+  if(!(v.adSpend>0))return{error:"Ad spend must be above zero — ROAS divides revenue by ad spend."};
+  var roas=v.revenue/v.adSpend;
+  var metrics=[{l:"ROAS",v:num(roas)+"×",hero:1,sub:"Revenue per "+money(1,c)+" of ad spend"},
+    {l:"Revenue",v:money(v.revenue,c)},{l:"Ad spend",v:money(v.adSpend,c)}];
+  var rows=[["Attributed revenue",money(v.revenue,c)],["Ad spend",money(v.adSpend,c)],["ROAS",num(roas)+"×"]];
+  if(v.orders>0){metrics.push({l:"Cost per acquisition",v:money(v.adSpend/v.orders,c),sub:num(v.orders,0)+" orders"});rows.push(["Orders",num(v.orders,0)]);rows.push(["CPA",money(v.adSpend/v.orders,c)])}
+  var profit=null;
+  if(v.grossMarginPct>0){profit=v.revenue*v.grossMarginPct/100-v.adSpend;
+    metrics.push({l:"Est. profit after ads",v:money(profit,c),tone:profit>=0?"pos":"neg",sub:"At "+pct(v.grossMarginPct,0)+" gross margin"});
+    rows.push(["Gross profit before ads",money(v.revenue*v.grossMarginPct/100,c)]);rows.push(["Est. profit after ads",money(profit,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:profit===null?"ROAS of "+num(roas)+"× only means profit if it beats your break-even ROAS. Add gross margin above, or check the Break-Even ROAS Calculator."
+     :profit>=0?"At "+pct(v.grossMarginPct,0)+" gross margin this spend keeps an estimated "+money(profit,c)+" after ads. You could scale while ROAS stays above break-even."
+     :"Despite a "+num(roas)+"× ROAS, estimated profit after ads is "+money(profit,c)+" at "+pct(v.grossMarginPct,0)+" margin. Margin or AOV must improve before scaling.",
+   summary:"ROAS: "+num(roas)+"x | Revenue: "+money(v.revenue,c)+" | Ad spend: "+money(v.adSpend,c)+(profit===null?"":" | Est. profit after ads: "+money(profit,c))};
+},
+"shopify-fee":function(v,c){
+  var pctTotal=v.platformPct+v.paymentPct;
+  var feePer=v.orderValue*pctTotal/100+v.fixedFee;
+  var gross=v.orderValue*v.orders;
+  var totalFees=feePer*v.orders+v.planCost;
+  var effective=gross?totalFees/gross*100:0;
+  var net=gross-totalFees;
+  return{metrics:[
+    {l:"Fee per order",v:money(feePer,c),hero:1,sub:pct(pctTotal)+" + "+money(v.fixedFee,c)+" fixed"},
+    {l:"Total fees ("+num(v.orders,0)+" orders)",v:money(totalFees,c)},
+    {l:"Effective fee rate",v:pct(effective),sub:"Including subscription cost"},
+    {l:"Net kept",v:money(net,c),sub:"From "+money(gross,c)+" gross"}],
+   rows:[["Order value",money(v.orderValue,c)],["Platform fee ("+pct(v.platformPct)+")",money(v.orderValue*v.platformPct/100,c)],["Payment fee ("+pct(v.paymentPct)+")",money(v.orderValue*v.paymentPct/100,c)],["Fixed fee per order",money(v.fixedFee,c)],["Subscription in period",money(v.planCost,c)],["Gross revenue",money(gross,c)],["Total fees","− "+money(totalFees,c)],["Net kept",money(net,c)]],
+   insight:"Fees take "+pct(effective)+" of gross revenue at this order value. "+(v.orderValue<30?"Fixed fees bite hardest on small orders — raising AOV dilutes them.":"Larger orders dilute the fixed fee and subscription cost."),
+   summary:"Fee per order: "+money(feePer,c)+" | Total fees: "+money(totalFees,c)+" | Effective rate: "+pct(effective)+" | Net kept: "+money(net,c)};
+},
+"product-pricing":function(v,c){
+  var eligible=v.unitCost+v.shippingCost+v.packaging+v.fixedPerOrder;
+  var denom=1-v.targetMargin/100-v.pctFees/100;
+  if(denom<=0)return{error:"Target margin ("+pct(v.targetMargin,0)+") plus percentage fees ("+pct(v.pctFees,0)+") reach 100% or more — no price can leave that margin. Lower the target or the fees."};
+  if(eligible<=0)return{error:"Total per-unit cost is zero, so any price is pure margin. Enter your real product and shipping costs."};
+  var price=eligible/denom;
+  var fees=price*v.pctFees/100;
+  var profit=price-eligible-fees;
+  var markup=v.unitCost>0?(price-v.unitCost)/v.unitCost*100:NaN;
+  return{metrics:[
+    {l:"Recommended price",v:money(price,c),hero:1,sub:"Before rounding to a price point"},
+    {l:"Profit per unit",v:money(profit,c),sub:pct(price?profit/price*100:0)+" margin, before ads"},
+    {l:"Maximum CPA",v:money(profit,c),sub:"Most you can pay per acquired order"},
+    {l:"Markup on product cost",v:isFinite(markup)?pct(markup,0):"—"}],
+   rows:[["Product cost",money(v.unitCost,c)],["Shipping cost",money(v.shippingCost,c)],["Packaging",money(v.packaging,c)],["Other fixed costs",money(v.fixedPerOrder,c)],["Eligible cost",money(eligible,c)],["Percentage fees ("+pct(v.pctFees,0)+" of price)",money(fees,c)],["Price",money(price,c)],["Profit per unit",money(profit,c)]],
+   insight:"Assumptions: percentage fees apply to the full price, shipping is the net cost you absorb, and ad spend is not included. Profit per unit of "+money(profit,c)+" is your ceiling for cost per acquisition.",
+   summary:"Price: "+money(price,c)+" | Profit per unit: "+money(profit,c)+" | Margin: "+pct(v.targetMargin,0)+" | Max CPA: "+money(profit,c)};
+},
+"conversion-rate":function(v,c){
+  if(v.orders>v.sessions)return{error:"Orders ("+num(v.orders,0)+") exceed sessions ("+num(v.sessions,0)+"), which would be over 100%. Check that both figures cover the same period and denominator."};
+  var rate=v.sessions?v.orders/v.sessions*100:0;
+  var metrics=[{l:"Conversion rate",v:pct(rate),hero:1,sub:num(v.orders,0)+" orders from "+num(v.sessions,0)+" sessions"},
+    {l:"Orders per 1,000 sessions",v:num(rate*10,1)},
+    {l:"Sessions per order",v:v.orders?num(v.sessions/v.orders,1):"—",sub:v.orders?"":"No orders yet"}];
+  var rows=[["Sessions",num(v.sessions,0)],["Orders",num(v.orders,0)],["Conversion rate",pct(rate)]];
+  if(v.aov>0){var rps=rate/100*v.aov;metrics.push({l:"Revenue per session",v:money(rps,c),sub:"At "+money(v.aov,c)+" AOV"});rows.push(["Average order value",money(v.aov,c)]);rows.push(["Revenue per session",money(rps,c)]);rows.push(["Revenue from these sessions",money(v.orders*v.aov,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:v.orders===0?"No orders yet, so conversion is 0%. Check tracking first — a broken checkout or tag looks exactly like zero demand."
+     :"Lifting conversion from "+pct(rate)+" to "+pct(rate*1.25)+" (+25% relative) would add about "+num(v.orders*0.25,0)+" orders from the same traffic.",
+   summary:"Conversion rate: "+pct(rate)+" | Orders: "+num(v.orders,0)+" | Sessions: "+num(v.sessions,0)};
+},
+"cpa":function(v,c){
+  if(!(v.acquisitions>0))return{error:"Acquisitions must be above zero — CPA divides ad spend by acquisitions."};
+  var cpa=v.adSpend/v.acquisitions;
+  var metrics=[{l:"Cost per acquisition",v:money(cpa,c),hero:1,sub:num(v.acquisitions,0)+" acquisitions"},
+    {l:"Ad spend",v:money(v.adSpend,c)}];
+  var rows=[["Ad spend",money(v.adSpend,c)],["Acquisitions",num(v.acquisitions,0)],["CPA",money(cpa,c)]];
+  if(v.revenuePer>0){var roas=cpa?v.revenuePer/cpa:NaN;metrics.push({l:"Implied ROAS",v:isFinite(roas)?num(roas)+"×":"—"});rows.push(["Revenue per acquisition",money(v.revenuePer,c)]);rows.push(["Implied ROAS",isFinite(roas)?num(roas)+"×":"—"])}
+  var profit=null;
+  if(v.grossProfitPer>0){profit=v.grossProfitPer-cpa;metrics.push({l:"Profit per acquisition",v:money(profit,c),tone:profit>=0?"pos":"neg",sub:"After ad spend"});rows.push(["Gross profit per acquisition",money(v.grossProfitPer,c)]);rows.push(["Profit after CPA",money(profit,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:profit===null?"Compare this "+money(cpa,c)+" CPA with gross profit per order. Below it you profit; above it each order loses money. Add gross profit above to see the verdict."
+     :profit>=0?"CPA sits "+money(profit,c)+" below gross profit per acquisition, so growth at this CPA is profitable before overheads."
+     :"CPA exceeds gross profit by "+money(-profit,c)+" per acquisition. Improve conversion, AOV or margin before spending more.",
+   summary:"CPA: "+money(cpa,c)+" | Ad spend: "+money(v.adSpend,c)+" | Acquisitions: "+num(v.acquisitions,0)};
+},
+"cpm-cpc-ctr":function(v,c){
+  if(v.clicks>v.impressions)return{error:"Clicks ("+num(v.clicks,0)+") exceed impressions ("+num(v.impressions,0)+"). Check the figures — CTR cannot pass 100%."};
+  if(v.conversions>v.clicks&&v.clicks>0)return{error:"Conversions exceed clicks. Check whether conversions are counted per click or per view."};
+  var cpm=v.impressions?v.spend/v.impressions*1000:0;
+  var cpc=v.clicks?v.spend/v.clicks:NaN;
+  var ctr=v.impressions?v.clicks/v.impressions*100:0;
+  var metrics=[{l:"CPM",v:money(cpm,c),hero:1,sub:"Cost per 1,000 impressions"},
+    {l:"CPC",v:isFinite(cpc)?money(cpc,c):"—",sub:v.clicks?"Cost per click":"No clicks yet"},
+    {l:"CTR",v:pct(ctr),sub:num(v.clicks,0)+" clicks"}];
+  var rows=[["Ad spend",money(v.spend,c)],["Impressions",num(v.impressions,0)],["Clicks",num(v.clicks,0)],["CPM",money(cpm,c)],["CPC",isFinite(cpc)?money(cpc,c):"—"],["CTR",pct(ctr)]];
+  if(v.conversions>0&&v.clicks>0){var cvr=v.conversions/v.clicks*100;metrics.push({l:"Conversion rate",v:pct(cvr),sub:"CPA "+money(v.spend/v.conversions,c)});rows.push(["Conversions",num(v.conversions,0)]);rows.push(["Conversion rate",pct(cvr)]);rows.push(["CPA",money(v.spend/v.conversions,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:v.clicks===0?"No clicks recorded, so CPC is undefined rather than zero. Check tracking and whether the ad is actually serving."
+     :"CPC follows from CPM and CTR: at this CPM, doubling CTR to "+pct(ctr*2)+" would roughly halve CPC to "+money(cpc/2,c)+".",
+   summary:"CPM: "+money(cpm,c)+" | CPC: "+(isFinite(cpc)?money(cpc,c):"n/a")+" | CTR: "+pct(ctr)};
+},
+"average-order-value":function(v,c){
+  if(!(v.orders>0))return{error:"Orders must be above zero — AOV divides revenue by orders."};
+  var aov=v.netRevenue/v.orders;
+  var metrics=[{l:"Average order value",v:money(aov,c),hero:1,sub:num(v.orders,0)+" orders"},
+    {l:"Net revenue",v:money(v.netRevenue,c)}];
+  var rows=[["Net revenue",money(v.netRevenue,c)],["Orders",num(v.orders,0)],["AOV",money(aov,c)]];
+  if(v.units>0){metrics.push({l:"Units per order",v:num(v.units/v.orders)});metrics.push({l:"Revenue per unit",v:money(v.netRevenue/v.units,c)});rows.push(["Units sold",num(v.units,0)]);rows.push(["Units per order",num(v.units/v.orders)]);rows.push(["Revenue per unit",money(v.netRevenue/v.units,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:"Each order carries "+money(aov,c)+" of revenue. Raising AOV by 10% to "+money(aov*1.1,c)+" adds "+money(v.netRevenue*0.1,c)+" on the same order count — before any extra traffic.",
+   summary:"AOV: "+money(aov,c)+" | Net revenue: "+money(v.netRevenue,c)+" | Orders: "+num(v.orders,0)};
+},
+"markup":function(v,c){
+  if(!(v.cost>0))return{error:"Cost must be above zero — markup divides profit by cost."};
+  var profit=v.price-v.cost;
+  var markup=profit/v.cost*100;
+  var margin=v.price?profit/v.price*100:NaN;
+  var targetPrice=v.cost*(1+v.targetMarkup/100);
+  return{metrics:[
+    {l:"Markup",v:pct(markup,1),hero:1,sub:"Profit as a share of cost"},
+    {l:"Margin",v:isFinite(margin)?pct(margin,1):"—",sub:"Profit as a share of price"},
+    {l:"Profit per unit",v:money(profit,c),tone:profit>=0?"pos":"neg"},
+    {l:"Price at "+pct(v.targetMarkup,0)+" markup",v:money(targetPrice,c)}],
+   rows:[["Cost per unit",money(v.cost,c)],["Selling price",money(v.price,c)],["Profit per unit",money(profit,c)],["Markup (÷ cost)",pct(markup,1)],["Margin (÷ price)",isFinite(margin)?pct(margin,1):"—"],["Price at target markup",money(targetPrice,c)]],
+   insight:profit<0?"Price is below cost, so both markup and margin are negative. Raise price above "+money(v.cost,c)+" before anything else."
+     :"Same "+money(profit,c)+" profit, two percentages: "+pct(markup,0)+" markup on cost, "+pct(margin,0)+" margin on price. Fees and discounts come out of the margin figure.",
+   summary:"Markup: "+pct(markup,1)+" | Margin: "+(isFinite(margin)?pct(margin,1):"n/a")+" | Profit: "+money(profit,c)};
+},
+"customer-lifetime-value":function(v,c){
+  var revenueClv=v.aov*v.frequency*v.lifespan;
+  var annual=v.aov*v.frequency;
+  var metrics=[{l:"Revenue CLV",v:money(revenueClv,c),hero:1,sub:"Over "+num(v.lifespan,1)+" years"},
+    {l:"Revenue per year",v:money(annual,c)},
+    {l:"Orders over lifetime",v:num(v.frequency*v.lifespan,1)}];
+  var rows=[["Average order value",money(v.aov,c)],["Purchases per year",num(v.frequency,1)],["Lifespan (years)",num(v.lifespan,1)],["Revenue CLV",money(revenueClv,c)]];
+  var contribution=null;
+  if(v.grossMarginPct>0){contribution=revenueClv*v.grossMarginPct/100;
+    metrics.push({l:"Contribution CLV",v:money(contribution,c),sub:"At "+pct(v.grossMarginPct,0)+" gross margin"});
+    metrics.push({l:"Max CPA at 3:1",v:money(contribution/3,c),sub:"Contribution CLV ÷ 3"});
+    rows.push(["Gross margin",pct(v.grossMarginPct,0)]);rows.push(["Contribution CLV",money(contribution,c)]);rows.push(["Max CPA at 3:1",money(contribution/3,c)])}
+  return{metrics:metrics,rows:rows,
+   insight:contribution===null?"Revenue CLV overstates what you can spend on acquisition. Add gross margin to see contribution CLV, the real ceiling."
+     :"A customer is worth an estimated "+money(contribution,c)+" in gross profit over "+num(v.lifespan,1)+" years. Keeping CPA near or below "+money(contribution/3,c)+" leaves a healthy 3:1 ratio.",
+   summary:"Revenue CLV: "+money(revenueClv,c)+(contribution===null?"":" | Contribution CLV: "+money(contribution,c)+" | Max CPA (3:1): "+money(contribution/3,c))};
+},
+"break-even-sales":function(v,c){
+  var contribution=v.price-v.variableCost;
+  if(contribution<=0)return{error:"Contribution per unit is "+money(contribution,c)+" (price minus variable cost). At zero or negative contribution, selling more can never cover fixed costs — raise price or cut variable cost first."};
+  var unitsExact=v.fixedCosts/contribution;
+  var units=Math.ceil(unitsExact);
+  var revenue=units*v.price;
+  var marginPct=v.price?contribution/v.price*100:0;
+  return{metrics:[
+    {l:"Break-even units",v:num(units,0),hero:1,sub:"Rounded up to whole units"},
+    {l:"Break-even revenue",v:money(revenue,c)},
+    {l:"Contribution per unit",v:money(contribution,c),sub:pct(marginPct)+" of price"},
+    {l:"Units per day",v:num(units/v.days,1),sub:"Over "+num(v.days,0)+" days"}],
+   rows:[["Fixed costs",money(v.fixedCosts,c)],["Price per unit",money(v.price,c)],["Variable cost per unit",money(v.variableCost,c)],["Contribution per unit",money(contribution,c)],["Exact break-even units",num(unitsExact,1)],["Break-even units (rounded up)",num(units,0)],["Break-even revenue",money(revenue,c)]],
+   insight:"The first "+num(units,0)+" units cover fixed costs; every unit after that adds "+money(contribution,c)+" of profit before tax. That is about "+num(units/v.days,1)+" units a day over "+num(v.days,0)+" days.",
+   summary:"Break-even units: "+num(units,0)+" | Revenue: "+money(revenue,c)+" | Contribution: "+money(contribution,c)+"/unit"};
+},
+"free-shipping-threshold":function(v,c){
+  if(!(v.grossMarginPct>0))return{error:"Gross margin must be above zero — extra spend needed divides shipping cost by margin."};
+  var extra=v.shippingCost/(v.grossMarginPct/100);
+  var threshold=v.currentAov+extra;
+  var suggested=Math.ceil(threshold)-0.01;
+  if(suggested<threshold)suggested=Math.ceil(threshold+0.01)-0.01;
+  var metrics=[{l:"Break-even threshold",v:money(threshold,c),hero:1,sub:"Suggested shelf threshold "+money(suggested,c)},
+    {l:"Extra spend needed",v:money(extra,c),sub:"Above current AOV"},
+    {l:"Current AOV",v:money(v.currentAov,c)}];
+  var rows=[["Current AOV",money(v.currentAov,c)],["Shipping absorbed",money(v.shippingCost,c)],["Gross margin",pct(v.grossMarginPct,0)],["Extra spend needed",money(extra,c)],["Break-even threshold",money(threshold,c)],["Suggested threshold",money(suggested,c)]];
+  if(v.proposedThreshold>0){
+    var cushion=(v.proposedThreshold-v.currentAov)*v.grossMarginPct/100-v.shippingCost;
+    metrics.push({l:"Your "+money(v.proposedThreshold,c)+" threshold",v:(cushion>=0?"+":"")+money(cushion,c),tone:cushion>=0?"pos":"neg",sub:cushion>=0?"Cushion per qualifying order":"Shortfall per qualifying order"});
+    rows.push(["Proposed threshold",money(v.proposedThreshold,c)]);rows.push(["Cushion / shortfall per order",money(cushion,c)]);
+  }
+  if(v.ordersPerMonth>0){rows.push(["Orders per month",num(v.ordersPerMonth,0)]);rows.push(["Shipping absorbed if all qualify",money(v.ordersPerMonth*v.shippingCost,c)+"/month"])}
+  return{metrics:metrics,rows:rows,
+   insight:"Assumptions: customers reaching the threshold add the extra spend at "+pct(v.grossMarginPct,0)+" margin and shipping cost stays at "+money(v.shippingCost,c)+". Set the shelf threshold a little above break-even — around "+money(suggested,c)+" — then watch AOV and conversion together.",
+   summary:"Break-even threshold: "+money(threshold,c)+" | Suggested: "+money(suggested,c)+" | Extra spend needed: "+money(extra,c)};
+},
+"vat-gst":function(v,c){
+  var net,tax,gross;
+  if(v.mode==="inclusive"){gross=v.amount;net=gross/(1+v.rate/100);tax=gross-net}
+  else{net=v.amount;tax=net*v.rate/100;gross=net+tax}
+  return{metrics:[
+    {l:v.mode==="inclusive"?"Net (excluding tax)":"Gross (including tax)",v:money(v.mode==="inclusive"?net:gross,c),hero:1,sub:"At "+pct(v.rate)+" VAT / GST"},
+    {l:"Tax amount",v:money(tax,c)},
+    {l:"Net amount",v:money(net,c)},
+    {l:"Gross amount",v:money(gross,c)}],
+   rows:[["Mode",v.mode==="inclusive"?"Extract tax from gross":"Add tax to net"],["Rate",pct(v.rate)],["Net (excluding tax)",money(net,c)],["VAT / GST",money(tax,c)],["Gross (including tax)",money(gross,c)]],
+   insight:v.mode==="inclusive"?"Tax inside "+money(gross,c)+" at "+pct(v.rate)+" is "+money(tax,c)+", found by dividing by "+num(1+v.rate/100)+" — not by taking "+pct(v.rate)+" of the gross."
+     :"Adding "+pct(v.rate)+" tax to "+money(net,c)+" gives "+money(tax,c)+" of tax and a gross of "+money(gross,c)+".",
+   summary:"Net: "+money(net,c)+" | Tax ("+pct(v.rate)+"): "+money(tax,c)+" | Gross: "+money(gross,c)};
+},
+"bundle-pricing":function(v,c){
+  var regular=v.itemPrice*v.quantity;
+  if(v.bundlePrice>regular)return{error:"Bundle price ("+money(v.bundlePrice,c)+") is above buying separately ("+money(regular,c)+"). Customers will not pay a premium for the bundle."};
+  var saving=regular-v.bundlePrice;
+  var discount=regular?saving/regular*100:0;
+  var fees=v.bundlePrice*v.feePct/100;
+  var profit=v.bundlePrice-v.costPerItem*v.quantity-v.shippingCost-fees;
+  var margin=v.bundlePrice?profit/v.bundlePrice*100:NaN;
+  var singleProfit=v.itemPrice-v.costPerItem;
+  return{metrics:[
+    {l:"Bundle price",v:money(v.bundlePrice,c),hero:1,sub:money(v.bundlePrice/v.quantity,c)+" per item"},
+    {l:"Customer saving",v:money(saving,c),sub:pct(discount)+" off regular total"},
+    {l:"Profit per bundle",v:money(profit,c),tone:profit>=0?"pos":"neg",sub:isFinite(margin)?pct(margin)+" margin":""},
+    {l:"Regular total",v:money(regular,c),sub:num(v.quantity,0)+" × "+money(v.itemPrice,c)}],
+   rows:[["Regular total",money(regular,c)],["Bundle price",money(v.bundlePrice,c)],["Saving",money(saving,c)+" ("+pct(discount)+")"],["Product cost ("+num(v.quantity,0)+" items)","− "+money(v.costPerItem*v.quantity,c)],["Shipping","− "+money(v.shippingCost,c)],["Fees ("+pct(v.feePct)+")","− "+money(fees,c)],["Profit per bundle",money(profit,c)],["Profit per single item (before shipping/fees)",money(singleProfit,c)]],
+   insight:profit<0?"This bundle loses "+money(-profit,c)+" per order after cost, shipping and fees. Raise the bundle price or reduce the discount."
+     :"Customers save "+pct(discount)+" while you keep "+money(profit,c)+" per bundle. It pays if the bundle adds items rather than discounting orders that would have happened anyway.",
+   summary:"Bundle: "+money(v.bundlePrice,c)+" | Saving: "+money(saving,c)+" ("+pct(discount)+") | Profit: "+money(profit,c)};
+},
+"inventory-turnover":function(v,c){
+  var avg=(v.beginInventory+v.endInventory)/2;
+  if(!(avg>0))return{error:"Average inventory is zero, so turnover cannot be calculated. Enter beginning and ending inventory values at cost."};
+  var turnover=v.cogs/avg;
+  var days=turnover>0?v.periodDays/turnover:NaN;
+  return{metrics:[
+    {l:"Inventory turnover",v:num(turnover)+"×",hero:1,sub:"Per "+num(v.periodDays,0)+" days"},
+    {l:"Average inventory",v:money(avg,c)},
+    {l:"Days of inventory",v:isFinite(days)?num(days,0)+" days":"—",sub:"Stock cover at current sales rate"},
+    {l:"Weeks of inventory",v:isFinite(days)?num(days/7,1)+" weeks":"—"}],
+   rows:[["Cost of goods sold",money(v.cogs,c)],["Beginning inventory",money(v.beginInventory,c)],["Ending inventory",money(v.endInventory,c)],["Average inventory",money(avg,c)],["Turnover",num(turnover)+"×"],["Days of inventory",isFinite(days)?num(days,0):"—"]],
+   insight:turnover===0?"No COGS recorded, so stock is not turning at all in this period. Check the figures, then look for dead stock."
+     :"Stock turns "+num(turnover)+" times per period, holding about "+num(days,0)+" days of cover. Compare with your category and last period before judging it.",
+   summary:"Turnover: "+num(turnover)+"x | Average inventory: "+money(avg,c)+" | Days of stock: "+(isFinite(days)?num(days,0):"n/a")};
+},
+"stock-reorder":function(v,c){
+  var reorder=Math.ceil(v.dailyDemand*v.leadTimeDays+v.safetyStock);
+  var cover=v.currentStock>0?v.currentStock/v.dailyDemand:NaN;
+  var orderQty=Math.ceil(v.dailyDemand*v.targetDays);
+  var orderNow=v.currentStock>0&&v.currentStock<=reorder;
+  var metrics=[{l:"Reorder point",v:num(reorder,0)+" units",hero:1,sub:"Order when stock falls to this level"},
+    {l:"Demand during lead time",v:num(v.dailyDemand*v.leadTimeDays,0)+" units",sub:num(v.leadTimeDays,1)+" days × "+num(v.dailyDemand,1)+"/day"},
+    {l:"Suggested order quantity",v:num(orderQty,0)+" units",sub:num(v.targetDays,0)+" days of cover"}];
+  var rows=[["Average daily demand",num(v.dailyDemand,1)+" units"],["Lead time",num(v.leadTimeDays,1)+" days"],["Demand during lead time",num(v.dailyDemand*v.leadTimeDays,0)+" units"],["Safety stock",num(v.safetyStock,0)+" units"],["Reorder point",num(reorder,0)+" units"]];
+  if(v.currentStock>0){metrics.push({l:"Days of cover now",v:num(cover,1)+" days",tone:orderNow?"neg":"pos",sub:orderNow?"At or below reorder point — order now":"Above reorder point"});rows.push(["Current stock",num(v.currentStock,0)+" units"]);rows.push(["Days of cover",num(cover,1)])}
+  rows.push(["Suggested order quantity",num(orderQty,0)+" units"]);
+  return{metrics:metrics,rows:rows,
+   insight:orderNow?"Current stock is at or below the reorder point. Order about "+num(orderQty,0)+" units now to cover lead time plus "+num(v.targetDays,0)+" days of sales."
+     :"Units are aligned in days: demand per day × lead time in days, plus safety stock. Reorder at "+num(reorder,0)+" units to avoid a stockout while the supplier delivers.",
+   summary:"Reorder point: "+num(reorder,0)+" units | Suggested order: "+num(orderQty,0)+" units"+(isFinite(cover)?" | Cover now: "+num(cover,1)+" days":"")};
+}
+});
+
 /* ================= shared UI pieces ================= */
 function toolCard(t){
-  return '<a class="tool-card" href="#/tools/'+t.id+'"><span class="tool-ic">'+icon(t.icon)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.short)+'</p>'+
-  '<span class="tool-meta"><span class="tag">'+esc(t.cat)+'</span><span class="open-link">Open tool '+icon("arrow",15)+'</span></span></a>';
+  var fav=isFav(t.id);
+  return '<article class="tool-card">'+
+  '<button class="fav-btn" type="button" data-fav="'+t.id+'" aria-pressed="'+fav+'" aria-label="'+(fav?"Remove ":"Save ")+esc(t.name)+(fav?" from":" to")+' favorites" title="Save to favorites">'+icon("star",18)+'</button>'+
+  '<a href="#/tools/'+t.id+'" style="color:inherit;display:flex;flex-direction:column;gap:10px;flex:1"><span class="tool-ic">'+icon(t.icon)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.short)+'</p>'+
+  '<span class="tool-meta"><span><span class="tag">'+esc(t.cat)+'</span>'+(t.isNew?' <span class="tag new">New</span>':"")+' <span class="tag free">Free</span></span><span class="open-link">Open '+icon("arrow",15)+'</span></span></a></article>';
+}
+function bindFavButtons(root){
+  $$("[data-fav]",root||document).forEach(function(b){
+    if(b.getAttribute("data-fav-bound"))return;b.setAttribute("data-fav-bound","1");
+    b.addEventListener("click",function(e){
+      e.preventDefault();e.stopPropagation();
+      var on=toggleFav(b.getAttribute("data-fav"));
+      b.setAttribute("aria-pressed",String(on));
+      toast(on?"Saved to favorites":"Removed from favorites");
+      if(window.__refreshDirectory)window.__refreshDirectory();
+    });
+  });
 }
 function adSlot(){
   if(!state.ads)return "";
+  var configured=!!(CONFIG.adPublisherId&&CONFIG.adSlots.inContent);
   return '<aside class="ad-slot" aria-label="Advertisement"><span class="ad-lbl">Advertisement</span>'+
-  '<p>This placement is reserved for a sponsor or ad network unit. It never affects calculator results.</p>'+
+  (configured
+    ? '<p>Sponsored placement. Ads never affect calculator results.</p><div data-ad-slot="'+esc(CONFIG.adSlots.inContent)+'"></div>'
+    : '<p>This placement is reserved for a future sponsor or ad network unit. No ad network is connected yet, so nothing is being served here. It never affects calculator results.</p>')+
   '<button class="btn btn-ghost btn-sm" type="button" data-hide-ads>Hide ad placements for this session</button></aside>';
 }
 function affiliateBox(){
@@ -688,7 +1389,7 @@ function affiliateBox(){
 }
 function faqItem(q,a){return '<details class="faq"><summary>'+esc(q)+'<span class="chev">'+icon("chev",19)+'</span></summary><div class="faq-a">'+a+'</div></details>'}
 var FAQS=[
-["Are the CommerceKit tools really free?","Yes. Every calculator and utility on this site is free to use with no sign-up. The optional Pro plan adds saved scenarios, exports and team features for power users — it never locks the core calculations."],
+["Are the CommerceKit tools really free?","Yes. Every calculator and utility on this site — currently "+TOOLS.length+" tools — is free to use with no sign-up. The optional Pro plan adds saved scenarios, exports and team features for power users — it never locks the core calculations."],
 ["Do you store the numbers I enter?","No. All calculations run locally in your browser. Your costs, prices and ad data are never uploaded to a server, which also means results disappear when you close the tab unless you copy or download them."],
 ["Which platforms do the tools work for?","The formulas are platform-agnostic and work for Shopify, WooCommerce, Amazon, Etsy and custom stores. Fee fields let you plug in your platform's exact rates."],
 ["How accurate are the calculations?","Each tool uses the standard industry formula shown on its page. Accuracy depends on your inputs — use landed product cost, real conversion rates and blended ad spend for decisions you can trust."],
@@ -713,6 +1414,78 @@ var POSTS=[
  excerpt:"Price minus product cost is not profit. The five costs sellers forget — and how each one quietly turns winning products into losses.",
  body:'<p>Most "winning products" that fail were never profitable; the spreadsheet just forgot a few lines. These are the five omissions we see most.</p><h2>1. Using supplier price instead of landed cost</h2><p>Freight, duties, inspection and warehousing belong in unit cost. A $10 product is often a $13 product by the time it reaches your shelf.</p><h2>2. Ignoring payment and platform fees</h2><p>Percentage plus fixed fees take roughly 3% of every order, including the shipping you charge. On thin margins that is the whole profit.</p><h2>3. Treating shipping as the customer\'s problem</h2><p>If you charge $4.99 and pay $6.20, the $1.21 difference comes out of margin on every single order.</p><h2>4. Forgetting ad cost per order</h2><p>Divide total ad spend by orders — including the campaigns that "didn\'t work". Blended CPA is the honest number.</p><h2>5. No allowance for returns</h2><p>Even a 5% return rate with two-way shipping deserves a line in your margin math.</p><p>Put every line into the <a href="#/tools/profit-margin">Profit Margin Calculator</a> and check the break-even price before your next price change or sale.</p>'}
 ];
+/* Phase 1 guides — one practical guide per new calculator, published 30 December 2026. */
+var GUIDES=[
+["roas-guide","roas","Advertising","ROAS Explained: Revenue per Ad Dollar","How to calculate ROAS, why 4× can still lose money, and how to judge it against break-even.",
+ "ROAS divides attributed revenue by ad spend. It answers one narrow question: how much revenue came back per unit of spend? It says nothing about profit until you compare it with your margins.",
+ "Revenue 1,000 on spend of 250 is 4.00× ROAS. At 40% gross margin, gross profit is 400 and profit after ads is 150. At 20% margin, gross profit is 200 and the same 4× ROAS loses 50.",
+ "Judging ROAS without margin, and trusting platform attribution without a blended check (total revenue ÷ total ad spend)."],
+["shopify-fees-guide","shopify-fee","Shopify","Shopify Fees: What Each Order Really Costs","Platform, payment and fixed fees with your own rates — and why fixed fees punish small orders.",
+ "Fees come in three parts: a platform or transaction percentage, a payment percentage, and a fixed amount per order, plus your subscription. Rates vary by plan and country, so always copy yours from your statement rather than a blog post.",
+ "A 100 order at 2.9% + 0.30 costs 3.20. The same rate on a 20 order costs 0.88 — an effective 4.4%, because the fixed fee is spread over less revenue.",
+ "Forgetting app subscriptions in period overhead, and pricing as if fees apply only to product price when they usually apply to the full amount charged."],
+["product-pricing-guide","product-pricing","Pricing","Pricing for a Target Margin (Without the Markup Trap)","Divide by (1 − margin − fees) to land the margin you actually want.",
+ "Margin is a share of price, so adding a percentage to cost undershoots. Correct target-margin pricing grosses cost up: price = eligible cost ÷ (1 − target margin − percentage fees).",
+ "Costs of 28, target margin 30%, fees 3%: price = 28 ÷ 0.67 = 41.79. Profit is 12.54 per unit, which is also the most you can pay to acquire an order.",
+ "Adding 30% to cost and calling it a 30% margin (it is 23%), and forgetting shipping and fixed per-order costs in eligible cost."],
+["conversion-rate-guide","conversion-rate","Advertising","Conversion Rate: The Multiplier Behind Every Click","Orders per session, revenue per session, and why small lifts compound.",
+ "Conversion rate is orders divided by sessions. Because it multiplies all traffic, a relative lift of 25% (2% to 2.5%) adds 25% more orders from the same spend.",
+ "30 orders from 1,000 sessions is 3.00%. At a 60 AOV each session is worth 1.80 in revenue, which caps sensible click costs.",
+ "Mixing denominators (sessions vs clicks vs users) and comparing cold prospecting with returning-visitor traffic."],
+["cpa-guide","cpa","Advertising","CPA: What a Customer Costs You","Ad spend per acquisition, and the gross-profit ceiling it must stay under.",
+ "CPA is ad spend divided by acquisitions. Unlike CPC it already includes conversion rate, so it compares directly with gross profit per order.",
+ "Spend of 1,000 for 40 orders is a 25.00 CPA. With 30 gross profit per order, each order keeps 5 after ads; with 20 gross profit, each loses 5.",
+ "Watching platform CPA per channel instead of blended CPA, and scaling spend while CPA sits above gross profit."],
+["cpm-cpc-ctr-guide","cpm-cpc-ctr","Advertising","CPM, CPC and CTR: Diagnosing Ad Campaigns","Three metrics that tell you whether the problem is audience cost, creative, or both.",
+ "CPM prices reach, CTR measures creative appeal, and CPC is the result: CPC = CPM ÷ (CTR × 10). Reading them together points at the fix.",
+ "Spend 500, 100,000 impressions, 2,000 clicks: CPM 5.00, CTR 2.00%, CPC 0.25. Doubling CTR at the same CPM would roughly halve CPC.",
+ "Chasing CTR with clickbait that does not convert, and comparing metrics across placements with different behaviour."],
+["aov-guide","average-order-value","Pricing","Average Order Value: The Cheapest Growth Lever","Net revenue per order, and how raising it makes ads and shipping easier to carry.",
+ "AOV is net revenue divided by orders. Higher AOV spreads shipping, fees and acquisition cost over more revenue, lowering break-even ROAS.",
+ "Net revenue 12,500 over 200 orders is a 62.50 AOV. A 10% lift adds 1,250 on the same order count before any extra traffic.",
+ "Using gross revenue before refunds, and changing the definition (with or without shipping) between reports."],
+["markup-vs-margin-guide","markup","Pricing","Markup vs Margin: Same Profit, Different Denominator","Why 150% markup is 60% margin — and which one to price with.",
+ "Markup divides profit by cost; margin divides profit by price. Suppliers quote markup, your profit and loss runs on margin, and fees come out of margin.",
+ "Cost 40, price 100, profit 60: markup is 150%, margin is 60%. A 100% markup is only a 50% margin, and a 50% markup is a 33% margin.",
+ "Negotiating a '50% margin' with a supplier who means 50% markup, then wondering where the profit went."],
+["clv-guide","customer-lifetime-value","Pricing","Customer Lifetime Value and What You Can Pay for a Customer","Revenue CLV, contribution CLV, and a sane CPA ceiling.",
+ "CLV multiplies AOV by purchase frequency and lifespan. Revenue CLV flatters; contribution CLV (after gross margin) is the figure that should cap acquisition spend.",
+ "AOV 60 × 3 purchases a year × 2.5 years = 450 revenue CLV. At 45% margin, contribution CLV is 202.50, and a 3:1 rule caps CPA near 67.50.",
+ "Spending against revenue CLV, and using one average for customers who behave nothing alike."],
+["break-even-sales-guide","break-even-sales","Pricing","Break-Even Sales: Units That Cover Your Fixed Costs","Fixed costs divided by contribution per unit, rounded up.",
+ "Each unit contributes price minus variable cost toward fixed costs. Break-even units are fixed costs divided by that contribution, rounded up to whole units.",
+ "Fixed costs 5,000, price 50, variable cost 30: contribution is 20, so break-even is 250 units or 12,500 in revenue — about 8.3 units a day over 30 days.",
+ "Leaving returns allowance out of variable cost, and forgetting subscription creep in fixed costs."],
+["free-shipping-threshold-guide","free-shipping-threshold","Shopify","Free Shipping Thresholds That Pay for Themselves","Set the threshold where extra basket profit covers the shipping you absorb.",
+ "Customers must add enough spend that its gross profit covers your shipping cost: extra spend = shipping ÷ margin. Threshold = current AOV + extra spend.",
+ "AOV 45, shipping 6, margin 50%: extra spend needed is 12, so break-even threshold is 57. A shelf threshold of 59 or 60 leaves a cushion for returns and heavier parcels.",
+ "Copying a competitor's threshold without your AOV and margin, and ignoring that bigger baskets can cost more to ship."],
+["vat-gst-guide","vat-gst","Pricing","VAT and GST: Adding Tax vs Extracting It","Why tax inside a gross price is never rate × gross.",
+ "Adding tax multiplies the net by the rate. Extracting tax divides the gross by (1 + rate). The two operations are inverses, and mixing them overstates tax.",
+ "At 20%, net 100 becomes gross 120. Extracting from 120 gives net 100 and tax 20 — not 24, which is 20% of the gross and the classic error.",
+ "Using one rate for every product and country, and treating a calculator as tax advice."],
+["bundle-pricing-guide","bundle-pricing","Shopify","Bundle Pricing: Discounts That Still Leave Margin","Customer saving, per-item price and profit per bundle before you launch.",
+ "Bundles raise AOV by trading a discount for more items per order and one parcel. The test is profit per bundle after product cost, shipping and fees — not revenue.",
+ "Three 30 items as a 75 bundle save the customer 15 (16.7% off) at 25 per item. Whether you profit depends on item cost and the single-parcel shipping saving.",
+ "Discounting orders that would have happened anyway, and forgetting fees on the bundle price."],
+["inventory-turnover-guide","inventory-turnover","Operations","Inventory Turnover and Days of Stock","How often stock sells through, and what slow turnover costs.",
+ "Turnover is COGS divided by average inventory value. Days of inventory is the period length divided by turnover — how long stock sits before selling.",
+ "COGS 120,000 with average inventory 20,000 turns 6.0× a year, about 61 days of stock. Cash in slow stock cannot fund ads or new products.",
+ "Valuing inventory at retail instead of cost, and letting fast sellers hide dead stock in the average."],
+["stock-reorder-guide","stock-reorder","Operations","Reorder Points: Order Before You Run Out","Daily demand × lead time + safety stock, with units aligned.",
+ "The reorder point is the stock level that triggers a new order so it arrives before you run out. Demand and lead time must share a unit — days work well.",
+ "Demand 20 a day, lead time 7 days, safety stock 50: reorder at 190 units. Ordering 30 days of cover means about 600 units per order.",
+ "Measuring lead time to shipment instead of sellable stock, and letting a promotion week distort average demand."]
+];
+GUIDES.forEach(function(g){
+  var tool=toolById(g[1]);
+  POSTS.push({slug:g[0],toolId:g[1],cat:g[2],mins:4,date:"2026-12-30",art:"alt1",ic:tool?tool.icon:"chart",
+    title:g[3],excerpt:g[4],
+    body:'<p>'+esc(g[5])+'</p><h2>Worked example</h2><div class="example-box"><strong>Example:</strong> '+esc(g[6])+'</div>'+
+    '<h2>Common mistakes</h2><p>'+esc(g[7])+'</p>'+
+    '<p>Run your own numbers in the <a href="#/tools/'+g[1]+'">'+esc(tool?tool.name:"calculator")+'</a>, then check the related tools linked from that page before making a pricing, advertising or inventory decision.</p>'});
+});
+
 function postCard(p,i){
   return '<a class="post-card" href="#/blog/'+p.slug+'"><div class="post-art '+p.art+'">'+icon(p.ic,54)+'</div><div class="post-body">'+
   '<span class="tag" style="align-self:flex-start">'+esc(p.cat)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p>'+
@@ -720,15 +1493,71 @@ function postCard(p,i){
 }
 
 /* ================= views ================= */
+function newsletterHTML(prefix){
+  return '<div class="news-band"><div><span class="kicker">Newsletter</span>'+
+  '<h2 style="font-size:clamp(24px,3.2vw,32px);margin:10px 0">One practical eCommerce number, occasionally</h2>'+
+  '<p>New tool announcements and margin guides. No spam, unsubscribe anytime.</p></div>'+
+  '<div><form class="news-form" id="'+prefix+'-form" novalidate>'+
+  '<label class="sr-only" for="'+prefix+'-email">Email address</label>'+
+  '<input id="'+prefix+'-email" type="email" placeholder="you@store.com" autocomplete="email" aria-describedby="err-'+prefix+'">'+
+  '<button class="btn btn-primary" type="submit">Subscribe</button></form>'+
+  '<p class="err" id="err-'+prefix+'" role="alert"></p><div id="'+prefix+'-notice"></div></div></div>';
+}
+function bindNewsletter(prefix){
+  var form=$("#"+prefix+"-form");if(!form)return;
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var email=$("#"+prefix+"-email").value.trim(),err=$("#err-"+prefix),box=$("#"+prefix+"-notice");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      err.textContent="Enter a valid email address.";err.classList.add("show");
+      $("#"+prefix+"-email").setAttribute("aria-invalid","true");$("#"+prefix+"-email").focus();return;
+    }
+    err.classList.remove("show");$("#"+prefix+"-email").setAttribute("aria-invalid","false");
+    submitFormData("newsletter",{email:email}).then(function(r){
+      if(r.ok){box.innerHTML='<div class="notice ok show" role="status">Subscribed — please check your inbox to confirm.</div>';form.reset()}
+      else{
+        box.innerHTML=setupNoticeHTML("The newsletter")+
+        '<p style="margin-top:12px"><button class="btn btn-ghost btn-sm" type="button" id="'+prefix+'-copy">'+icon("copy",15)+' Copy my signup details</button></p>';
+        var b=$("#"+prefix+"-copy");
+        if(b)b.addEventListener("click",function(){copyText(formFallbackText("Newsletter signup",{email:email}),"Signup details copied")});
+      }
+    });
+  });
+}
+function categoryCardsHTML(){
+  return '<div class="cat-grid">'+CATEGORIES.map(function(c){
+    var n=TOOLS.filter(function(t){return t.cat===c.name}).length;
+    return '<a class="cat-card" href="#/tools?cat='+encodeURIComponent(c.name)+'"><span class="tool-ic">'+icon("layers")+'</span>'+
+    '<h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p>'+
+    '<span class="tool-meta"><span class="tag'+(n?"":" soon")+'">'+(n?n+(n===1?" tool":" tools"):"Coming in a later phase")+'</span>'+
+    '<span class="open-link">'+(n?"Browse":"See roadmap")+' '+icon("arrow",15)+'</span></span></a>';
+  }).join("")+'</div>';
+}
+function toolkitHTML(){
+  var kits=[
+   ["store","Shopify merchant toolkit","Price products, check fees and set free-shipping thresholds that pay for themselves.",
+    ["product-pricing","shopify-fee","free-shipping-threshold","bundle-pricing","image-resizer"]],
+   ["ads","Digital marketer toolkit","Judge campaigns by break-even ROAS, CPA and conversion — not platform vanity metrics.",
+    ["break-even-roas","roas","cpa","cpm-cpc-ctr","conversion-rate","ad-budget"]],
+   ["users","Agency toolkit","Run client audits with margin, lifetime value and inventory numbers you can defend.",
+    ["profit-margin","customer-lifetime-value","average-order-value","inventory-turnover","stock-reorder","vat-gst"]]
+  ];
+  return '<div class="kit-grid">'+kits.map(function(k){
+    return '<article class="kit"><span class="tool-ic">'+icon(k[0])+'</span><h3>'+k[1]+'</h3><p>'+k[2]+'</p><ul>'+
+    k[3].map(function(id){var t=toolById(id);return t?'<li><a href="#/tools/'+t.id+'">'+esc(t.name)+' '+icon("arrow",14)+'</a></li>':""}).join("")+
+    '</ul></article>';
+  }).join("")+'</div>';
+}
 function viewHome(){
-  var cards=TOOLS.map(toolCard).join("");
+  var cards=POPULAR_IDS.map(function(id){return toolById(id)}).filter(Boolean).map(toolCard).join("");
+  var recentCards=TOOLS.filter(function(t){return t.isNew}).slice(0,8).map(toolCard).join("");
   return ''+
   '<section class="hero"><div class="wrap hero-in">'+
     '<div><span class="eyebrow">'+icon("chart",15)+' Free tools for online sellers</span>'+
     '<h1>Know your numbers <span class="grad">before you spend.</span></h1>'+
     '<p class="lede">CommerceKit gives Shopify merchants, entrepreneurs, marketers and agencies the calculators they actually need — profit, ROAS, COD returns, shipping and ad budgets — free, instant and private.</p>'+
     '<div class="hero-cta"><a class="btn btn-primary" href="#/tools">Browse all tools '+icon("arrow",17)+'</a><a class="btn btn-white" href="#/pricing">See Pro plans</a></div>'+
-    '<ul class="hero-points"><li>'+icon("check",16)+' No sign-up</li><li>'+icon("check",16)+' Runs in your browser</li><li>'+icon("check",16)+' 8 free tools</li></ul></div>'+
+    '<ul class="hero-points"><li>'+icon("check",16)+' No sign-up</li><li>'+icon("check",16)+' Runs in your browser</li><li>'+icon("check",16)+' '+TOOLS.length+' free tools</li></ul></div>'+
     '<div class="mini" aria-label="Try the profit margin calculator">'+
       '<div class="mini-head"><h2>Profit per order</h2><span class="live-dot">Live</span></div>'+
       '<p class="sub">Try it now — edit the numbers and watch profit update. Includes an estimated payment fee of 2.9% + $0.30 per order.</p>'+
@@ -746,12 +1575,30 @@ function viewHome(){
   '</div></section>'+
 
   '<section class="block"><div class="wrap">'+
-    '<div class="sec-head"><span class="kicker">The toolkit</span><h2>Every number a store runs on</h2>'+
-    '<p>Eight focused tools, each with the real formula, clear inputs and an answer you can act on in seconds.</p></div>'+
+    '<div class="sec-head"><span class="kicker">Popular tools · editorial selection</span><h2>Every number a store runs on</h2>'+
+    '<p>'+TOOLS.length+' focused tools, each with the real formula, clear inputs and an answer you can act on in seconds. Popular below is an editorial selection by the CommerceKit team — not usage statistics.</p></div>'+
     '<div class="tool-grid">'+cards+'</div>'+
   '</div></section>'+
 
   '<section class="block alt"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">Recently added · Phase 1</span><h2>15 new commerce calculators</h2>'+
+    '<p>ROAS, pricing, fees, conversion, lifetime value, inventory and more — added 30 December 2026.</p></div>'+
+    '<div class="tool-grid">'+recentCards+'</div>'+
+    '<p style="margin-top:26px"><a class="btn btn-primary" href="#/tools">Browse all '+TOOLS.length+' tools '+icon("arrow",16)+'</a></p>'+
+  '</div></section>'+
+
+  '<section class="block"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">Tool categories</span><h2>Find tools by job</h2>'+
+    '<p>Counts come from the live tool registry. SEO and AI categories are planned for later phases and honestly show no tools yet.</p></div>'+
+    categoryCardsHTML()+
+  '</div></section>'+
+
+  '<section class="block alt"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">Toolkits</span><h2>Start with your role</h2></div>'+
+    toolkitHTML()+
+  '</div></section>'+
+
+  '<section class="block"><div class="wrap">'+
     '<div class="sec-head"><span class="kicker">Who it is for</span><h2>Built for people who sell online</h2></div>'+
     '<div class="aud-grid">'+
       aud("store","Shopify merchants","Check true margin before a sale, a price change or a new supplier — fees and shipping included.")+
@@ -763,19 +1610,47 @@ function viewHome(){
   '<section class="block"><div class="wrap">'+
     '<div class="sec-head"><span class="kicker">How it works</span><h2>Answers in three steps</h2></div>'+
     '<div class="steps">'+
-      '<div class="step"><span class="num">01</span><h3>Pick a tool</h3><p>Profit, ROAS, COD, shipping, ads, discounts, WhatsApp links or image resizing.</p></div>'+
+      '<div class="step"><span class="num">01</span><h3>Pick a tool</h3><p>Profit, pricing, fees, ROAS, tax, lifetime value, inventory, COD, shipping, WhatsApp links or image resizing.</p></div>'+
       '<div class="step"><span class="num">02</span><h3>Enter your numbers</h3><p>Example values are pre-filled so you can see the shape of the answer, then replace them with yours.</p></div>'+
       '<div class="step"><span class="num">03</span><h3>Act on the result</h3><p>Get the headline figure, a full breakdown and a plain-English insight. Copy or download the summary.</p></div>'+
     '</div>'+
     adSlot()+
   '</div></section>'+
 
+  '<section class="block"><div class="wrap">'+
+    '<div class="market"><div><span class="tag soon">Coming soon</span><h2>CommerceKit Marketplace</h2>'+
+    '<p>A curated shelf of themes, apps and services for online sellers is planned for a later phase. Nothing is listed yet — no products, prices or reviews are shown until real partners are verified.</p>'+
+    '<p style="margin-top:18px"><a class="btn btn-white" href="#/contact">Register partnership interest</a></p></div>'+
+    '<div class="soon-box"><h3 style="color:#fff;margin-bottom:8px">Not live yet</h3><p>Marketplace listings will appear here only when they are real and reviewable.</p></div></div>'+
+  '</div></section>'+
+
   '<section class="block alt"><div class="wrap">'+
-    '<div class="sec-head"><span class="kicker">From the blog</span><h2>Guides that respect your margin</h2></div>'+
-    '<div class="blog-grid">'+POSTS.map(postCard).join("")+'</div>'+
+    '<div class="sec-head"><span class="kicker">From the blog</span><h2>Guides that respect your margin</h2>'+
+    '<p>'+POSTS.length+' guides, including a worked-example guide for every Phase 1 calculator.</p></div>'+
+    '<div class="blog-grid">'+POSTS.slice(0,3).map(postCard).join("")+'</div><p style="margin-top:24px"><a class="btn btn-ghost" href="#/blog">Read all guides</a></p>'+
   '</div></section>'+
 
   '<section class="block"><div class="wrap">'+
+    '<div class="sec-head"><span class="kicker">Pricing</span><h2>Free forever. Pro when you grow.</h2>'+
+    '<p>All '+TOOLS.length+' tools are free. Paid plans are in waitlist mode until payments are verified — nothing is charged today.</p></div>'+
+    '<div class="table-wrap"><table class="cmp"><thead><tr><th scope="col">Plan</th><th scope="col">Monthly</th><th scope="col">Yearly</th><th scope="col">Best for</th></tr></thead><tbody>'+
+    '<tr><td><strong>Free</strong></td><td>$0</td><td>$0</td><td>Every calculator, no account</td></tr>'+
+    '<tr><td><strong>Pro</strong></td><td>$12/month</td><td>$108/year ($9/month)</td><td>Growing stores — saved scenarios &amp; reports</td></tr>'+
+    '<tr><td><strong>Agency</strong></td><td>$29/month</td><td>$276/year ($23/month)</td><td>Teams &amp; client work</td></tr>'+
+    '</tbody></table></div>'+
+    '<p><a class="btn btn-ghost" href="#/pricing">Compare plans &amp; join the waitlist</a></p>'+
+    '<div style="height:44px"></div>'+newsletterHTML("home-news")+
+    '<div style="height:44px"></div>'+
+    '<div class="sec-head"><span class="kicker">Implementation status</span><h2>Built step by step, in the open</h2>'+
+    '<p>Phase 1 is complete. Later phases stay pending until their blockers — verified services, payments and prioritised tool lists — are resolved.</p></div>'+
+    '<div class="road-grid">'+
+      '<article class="road"><span class="status-pill status-done">Phase 1 · Done</span><h3>'+TOOLS.length+' working tools</h3><p>Original 8 audited and fixed, 15 finance calculators added, directory, guides, forms with honest setup states.</p></article>'+
+      '<article class="road"><span class="status-pill status-pending">Phase 2 · Pending</span><h3>More categories</h3><p>SEO and AI tool categories plus marketplace listings. Blocked on prioritised scope and verified partners.</p></article>'+
+      '<article class="road"><span class="status-pill status-pending">Phase 3 · Pending</span><h3>Accounts &amp; payments</h3><p>Pro/Agency billing, saved scenarios and analytics. Blocked on payment provider, form endpoint and analytics IDs.</p></article>'+
+    '</div><p style="margin-top:22px"><a class="btn btn-ghost" href="#/roadmap">Full roadmap &amp; blockers</a></p>'+
+  '</div></section>'+
+
+  '<section class="block alt"><div class="wrap">'+
     '<div class="sec-head center"><span class="kicker">FAQ</span><h2>Common questions</h2></div>'+
     '<div class="faq-list" style="margin:0 auto">'+FAQS.slice(0,4).map(function(f){return faqItem(f[0],"<p>"+esc(f[1])+"</p>")}).join("")+'</div>'+
     '<p style="text-align:center;margin-top:24px"><a class="btn btn-ghost" href="#/faq">Read all FAQs</a></p>'+
@@ -786,40 +1661,80 @@ function viewHome(){
   function aud(ic,t,d){return '<div class="aud"><span class="tool-ic">'+icon(ic)+'</span><h3>'+t+'</h3><p>'+d+'</p></div>'}
 }
 
-function viewTools(query){
+function viewTools(query,catParam){
+  var recent=getRecent().map(function(id){return toolById(id)}).filter(Boolean);
+  var favs=getFavs().map(function(id){return toolById(id)}).filter(Boolean);
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Tools</span></nav>'+
-  '<h1>Free eCommerce tools</h1><p class="lede">Calculators and utilities for pricing, advertising and operations. Every tool is free, needs no account, and runs entirely in your browser.</p></div>'+
+  '<h1>Free eCommerce tools</h1><p class="lede">'+TOOLS.length+' calculators and utilities for pricing, advertising, inventory and operations. Every tool is free, needs no account, and runs entirely in your browser.</p></div>'+
+  (recent.length?'<h2 style="font-size:18px;margin:28px 0 12px">Recently used</h2><div class="recent-strip">'+
+    recent.map(function(t){return '<a href="#/tools/'+t.id+'">'+esc(t.name)+'</a>'}).join("")+'</div>':"")+
+  (favs.length?'<h2 style="font-size:18px;margin:8px 0 12px">Your favorites</h2><div class="recent-strip">'+
+    favs.map(function(t){return '<a href="#/tools/'+t.id+'">★ '+esc(t.name)+'</a>'}).join("")+'</div>':"")+
   '<div class="dir-controls"><div class="search-box">'+icon("roas",18)+
-  '<label class="sr-only" for="toolSearch" style="position:absolute;left:-9999px">Search tools</label>'+
-  '<input id="toolSearch" type="text" placeholder="Search tools — try “ROAS” or “shipping”" value="'+esc(query||"")+'" autocomplete="off"></div>'+
-  '<label style="font-weight:700;color:var(--ink);font-size:14px">Sort <select id="toolSort" style="width:auto;min-height:48px;margin-left:6px"><option value="pop">Most useful</option><option value="az">Name A–Z</option><option value="cat">Category</option></select></label></div>'+
-  '<div class="chips" role="group" aria-label="Filter by category">'+CATS.map(function(c,i){return '<button class="chip" type="button" data-cat="'+c+'" aria-pressed="'+(i===0)+'">'+c+'</button>'}).join("")+'</div>'+
+  '<label class="sr-only" for="toolSearch">Search tools</label>'+
+  '<input id="toolSearch" type="text" placeholder="Search tools — try “ROAS”, “pricing” or “inventory”" value="'+esc(query||"")+'" autocomplete="off"></div>'+
+  '<div class="dir-filters">'+
+  '<label style="font-weight:700;color:var(--ink);font-size:14px">Sort <select id="toolSort"><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="cat">Category</option><option value="new">Recently added</option><option value="pop">Editorial picks first</option></select></label>'+
+  '<label style="font-weight:700;color:var(--ink);font-size:14px">Plan <select id="toolPlan"><option value="all">Free &amp; Pro</option><option value="free">Free tools</option><option value="pro">Pro tools</option></select></label>'+
+  '<button class="chip" type="button" id="favOnly" aria-pressed="false">★ Favorites only</button>'+
+  '</div></div>'+
+  '<div class="chips" role="group" aria-label="Filter by category">'+CATS.map(function(c){
+    var n=c==="All"?TOOLS.length:TOOLS.filter(function(t){return t.cat===c}).length;
+    return '<button class="chip" type="button" data-cat="'+esc(c)+'" aria-pressed="'+String((catParam||"All")===c)+'">'+esc(c)+' ('+n+')</button>'}).join("")+'</div>'+
   '<p id="toolCount" aria-live="polite" style="font-weight:600;color:var(--muted);margin-bottom:16px"></p>'+
   '<div class="tool-grid" id="toolGrid" style="padding-bottom:20px"></div>'+
   '<div id="toolEmpty"></div>'+adSlot()+affiliateBox()+
   '<div style="height:30px"></div></div>';
 }
-function bindTools(){
-  var cat="All";
+function bindTools(initialCat){
+  var cat=initialCat&&CATS.indexOf(initialCat)>-1?initialCat:"All";
+  var favOnly=false;
   function render(){
     var q=($("#toolSearch").value||"").toLowerCase().trim();
-    var sort=$("#toolSort").value;
+    var sort=$("#toolSort").value,plan=$("#toolPlan").value;
     var list=TOOLS.filter(function(t){
-      return (cat==="All"||t.cat===cat)&&(!q||(t.name+" "+t.short+" "+t.cat).toLowerCase().indexOf(q)>-1);
+      return (cat==="All"||t.cat===cat)
+        &&(plan==="all"||t.plan===plan)
+        &&(!favOnly||isFav(t.id))
+        &&(!q||(t.name+" "+t.short+" "+t.cat).toLowerCase().indexOf(q)>-1);
     });
-    if(sort==="az")list=list.slice().sort(function(a,b){return a.name.localeCompare(b.name)});
-    if(sort==="cat")list=list.slice().sort(function(a,b){return a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name)});
+    list=list.slice();
+    if(sort==="az")list.sort(function(a,b){return a.name.localeCompare(b.name)});
+    else if(sort==="za")list.sort(function(a,b){return b.name.localeCompare(a.name)});
+    else if(sort==="cat")list.sort(function(a,b){return a.cat.localeCompare(b.cat)||a.name.localeCompare(b.name)});
+    else if(sort==="new")list.sort(function(a,b){return (b.isNew?1:0)-(a.isNew?1:0)||a.name.localeCompare(b.name)});
+    else if(sort==="pop")list.sort(function(a,b){
+      var ai=POPULAR_IDS.indexOf(a.id),bi=POPULAR_IDS.indexOf(b.id);
+      return (ai===-1?99:ai)-(bi===-1?99:bi)||a.name.localeCompare(b.name)});
     $("#toolGrid").innerHTML=list.map(toolCard).join("");
-    $("#toolCount").textContent=list.length+" of "+TOOLS.length+" tools";
-    $("#toolEmpty").innerHTML=list.length?"":'<div class="empty"><h3>No tools match that search</h3><p>Try a different keyword or category.</p><p style="margin-top:16px"><button class="btn btn-primary btn-sm" type="button" id="clearSearch">Clear search</button></p></div>';
-    var cb=$("#clearSearch");if(cb)cb.addEventListener("click",function(){$("#toolSearch").value="";cat="All";syncChips();render();$("#toolSearch").focus()});
+    bindFavButtons($("#toolGrid"));
+    $("#toolCount").textContent=list.length+" of "+TOOLS.length+" tools"+(cat!=="All"?" in "+cat:"");
+    var empty="";
+    if(!list.length){
+      if(plan==="pro")empty='<div class="empty"><h3>No Pro-only tools</h3><p>All '+TOOLS.length+' tools are free. Pro adds workflow features (saved scenarios, reports), not locked calculators. See <a href="#/pricing">pricing</a>.</p></div>';
+      else if(cat==="SEO Tools"||cat==="AI Tools")empty='<div class="empty"><h3>'+esc(cat)+' — coming in a later phase</h3><p>No tools are published in this category yet, and we will not list placeholders as if they work. See the <a href="#/roadmap">roadmap</a> for status and blockers.</p></div>';
+      else if(favOnly)empty='<div class="empty"><h3>No favorites yet</h3><p>Tap the star on any tool card to save it here. Favorites are stored only in this browser.</p></div>';
+      else empty='<div class="empty"><h3>No tools match that search</h3><p>Try a different keyword or category.</p><p style="margin-top:16px"><button class="btn btn-primary btn-sm" type="button" id="clearSearch">Clear search &amp; filters</button></p></div>';
+    }
+    $("#toolEmpty").innerHTML=empty;
+    var cb=$("#clearSearch");
+    if(cb)cb.addEventListener("click",function(){
+      $("#toolSearch").value="";cat="All";favOnly=false;
+      $("#favOnly").setAttribute("aria-pressed","false");$("#toolPlan").value="all";
+      syncChips();render();$("#toolSearch").focus();
+    });
   }
   function syncChips(){$$("[data-cat]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-cat")===cat))})}
+  window.__refreshDirectory=render;
   $("#toolSearch").addEventListener("input",render);
   $("#toolSort").addEventListener("change",render);
+  $("#toolPlan").addEventListener("change",render);
+  $("#favOnly").addEventListener("click",function(){
+    favOnly=!favOnly;this.setAttribute("aria-pressed",String(favOnly));render();
+  });
   $$("[data-cat]").forEach(function(b){b.addEventListener("click",function(){cat=b.getAttribute("data-cat");syncChips();render()})});
-  render();
+  syncChips();render();
 }
 
 function fieldHTML(f){
@@ -837,6 +1752,12 @@ function fieldHTML(f){
     (f.help?'<p class="help" id="help-'+f.id+'">'+esc(f.help)+'</p>':"")+
     '<p class="err" id="err-'+f.id+'" role="alert"></p></div>';
 }
+function guideLinksHTML(t){
+  var guides=POSTS.filter(function(p){return p.toolId===t.id});
+  if(!guides.length)return "";
+  return '<h2>Related guide</h2><ul>'+guides.map(function(p){
+    return '<li><a href="#/blog/'+p.slug+'">'+esc(p.title)+'</a> — '+esc(p.excerpt)+'</li>'}).join("")+'</ul>';
+}
 function viewTool(t){
   var related=TOOLS.filter(function(x){return x.id!==t.id&&(x.cat===t.cat)}).concat(TOOLS.filter(function(x){return x.id!==t.id&&x.cat!==t.cat})).slice(0,3);
   var main;
@@ -845,7 +1766,7 @@ function viewTool(t){
   else main=
   '<div class="tool-layout">'+
     '<form class="panel" id="calcForm" novalidate><h2>Your numbers</h2>'+
-    '<p class="panel-sub">Example values are pre-filled — replace them with yours. Results update as you type.</p>'+
+    '<p class="panel-sub">Example values are pre-filled — replace them with yours. Results update as you type. Currency only changes denomination and formatting; no exchange-rate conversion is applied.</p>'+
     '<div class="field" style="margin-bottom:16px"><label for="currency">Currency</label><select id="currency">'+
       CURRENCIES.map(function(c){return '<option value="'+c[0]+'">'+c[0]+' ('+c[1]+')</option>'}).join("")+'</select></div>'+
     '<div class="form-grid">'+t.fields.map(fieldHTML).join("")+'</div>'+
@@ -854,16 +1775,23 @@ function viewTool(t){
     '<section class="panel results-panel" aria-label="Results"><h2>Result</h2>'+
     '<p class="panel-sub">Calculated instantly in your browser.</p>'+
     '<div id="resultBox" aria-live="polite"></div>'+
-    '<div class="result-actions"><button class="btn btn-outline-w btn-sm" type="button" id="copyResult">'+icon("copy",15)+' Copy summary</button>'+
-    '<button class="btn btn-outline-w btn-sm" type="button" id="csvResult">'+icon("download",15)+' Download CSV</button></div></section>'+
+    '<div class="result-actions"><button class="btn btn-outline-w btn-sm" type="button" id="copyResult">'+icon("copy",15)+' Copy result</button>'+
+    '<button class="btn btn-outline-w btn-sm" type="button" id="csvResult">'+icon("download",15)+' Download CSV</button>'+
+    '<button class="btn btn-outline-w btn-sm" type="button" id="printResult">Print result</button></div></section>'+
   '</div>';
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><a href="#/tools">Tools</a><span aria-hidden="true">/</span><span>'+esc(t.name)+'</span></nav>'+
   '<h1>'+esc(t.name)+'</h1><p class="lede">'+esc(t.intro)+'</p>'+
-  '<p style="margin-top:14px"><span class="tag">'+esc(t.cat)+'</span> <span class="tag free">Free · No sign-up</span></p></div>'+
+  '<p style="margin-top:14px"><span class="tag">'+esc(t.cat)+'</span> <span class="tag free">Free · No sign-up</span>'+(t.isNew?' <span class="tag new">New in Phase 1</span>':"")+
+  ' <button class="chip" type="button" data-fav="'+t.id+'" aria-pressed="'+isFav(t.id)+'" style="margin-left:8px">'+icon("star",15)+' '+(isFav(t.id)?"Saved":"Save to favorites")+'</button></p></div>'+
   main+
-  (t.formula?'<div class="prose"><h2>How it is calculated</h2><div class="formula">'+esc(t.formula)+'</div>'+
-    '<h2>Tips for accurate results</h2><ul>'+t.tips.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul></div>':"")+
+  '<div class="prose">'+
+  (t.formula?'<h2>Formula</h2><div class="formula">'+esc(t.formula)+'</div>':"")+
+  (t.example?'<h2>Worked example</h2><div class="example-box"><strong>Example:</strong> '+esc(t.example)+'</div>':"")+
+  (t.tips?'<h2>Tips for accurate results</h2><ul>'+t.tips.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>':"")+
+  guideLinksHTML(t)+
+  (t.faqs&&t.faqs.length?'<h2>'+esc(t.name)+' FAQs</h2><div class="faq-list">'+t.faqs.map(function(f){return faqItem(f[0],"<p>"+esc(f[1])+"</p>")}).join("")+'</div>':"")+
+  '</div>'+
   adSlot()+affiliateBox()+
   '<section style="padding:26px 0 70px"><div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:26px">Related tools</h2></div>'+
   '<div class="tool-grid related">'+related.map(toolCard).join("")+'</div></section>'+
@@ -874,8 +1802,10 @@ function readValues(t){
   t.fields.forEach(function(f){
     var el=$("#f-"+f.id),err=$("#err-"+f.id);
     if(f.type==="select"){v[f.id]=el.value;return}
-    var raw=el.value.trim(),n=parseFloat(raw),msg="";
-    if(raw===""||isNaN(n))msg="Enter a number for "+f.label.toLowerCase()+".";
+    var raw=el.value.trim(),n=Number(raw),msg="";
+    if(raw===""||!isFinite(n))msg="Enter a valid number for "+f.label.toLowerCase()+".";
+    else if(Math.abs(n)>1e12)msg=f.label+" is too large — check for extra zeros (maximum 1,000,000,000,000).";
+    else if(f.step===1&&Math.floor(n)!==n)msg=f.label+" must be a whole number.";
     else if(f.min!=null&&n<f.min)msg=f.label+" must be at least "+f.min+".";
     else if(f.max!=null&&n>f.max)msg=f.label+" cannot exceed "+f.max+".";
     el.setAttribute("aria-invalid",msg?"true":"false");
@@ -915,6 +1845,11 @@ function bindCalculator(t){
   $("#copyResult").addEventListener("click",function(){
     if(!lastResult){toast("Fix the inputs first — there is no result to copy yet");return}
     copyText(t.name+" — CommerceKit\n"+lastResult.summary+"\n"+lastResult.rows.map(function(r){return r[0]+": "+r[1]}).join("\n"),"Result summary copied");
+  });
+  var printBtn=$("#printResult");
+  if(printBtn)printBtn.addEventListener("click",function(){
+    if(!lastResult){toast("Fix the inputs first — there is no result to print yet");return}
+    toast("Use your browser or device print option — this page is print-friendly");
   });
   $("#csvResult").addEventListener("click",function(){
     if(!lastResult){toast("Fix the inputs first — there is no result to download yet");return}
@@ -969,9 +1904,11 @@ function bindWhatsapp(){
     $("#wa-count").textContent=msg.length;
     $("#wa-preview").textContent=msg||"(No pre-filled message — customer starts the chat)";
     var codeErr="",numErr="";
-    if(!code||code.length>4)codeErr="Enter a country code (1–4 digits), e.g. 1, 44, 92, 971.";
+    if(code&&!/^\d+$/.test($("#wa-code").value.trim().replace(/^\+/,"")))codeErr="Country code must be digits only.";
+    else if(!code||code.length>4)codeErr="Enter a country code (1–4 digits), e.g. 1, 44, 92, 971.";
     if(!digits)numErr="Enter your WhatsApp phone number.";
-    else if(digits.length<6||digits.length>15)numErr="That number looks too "+(digits.length<6?"short":"long")+" — check it and try again.";
+    else if(digits.length<6||digits.length>15)numErr="That number looks too "+(digits.length<6?"short":"long")+" — international numbers are 6–15 digits after the country code.";
+    if(msg.length>500)numErr="Message is too long (500 characters maximum).";
     [["#wa-code","#err-wa-code",codeErr],["#wa-number","#err-wa-number",numErr]].forEach(function(x){
       var el=$(x[0]),err=$(x[1]);
       el.setAttribute("aria-invalid",showErrors&&x[2]?"true":"false");
@@ -994,66 +1931,142 @@ function bindWhatsapp(){
   $("#wa-open").addEventListener("click",function(e){if(!link){e.preventDefault();validate(true);toast("Enter a valid number first")}});
   validate(false);
 }
-/* ---------- Image resizer ---------- */
+/* ---------- Image resizer (exact-size Fit / Fill / Stretch) ---------- */
+var IMAGE_PRESETS=[
+ ["Shopify square",2048,2048],["Fashion",1200,1800],["Luxury fashion",1600,2400],
+ ["Instagram square",1080,1080],["Instagram portrait",1080,1350],["Story / Reel",1080,1920],
+ ["Blog feature",1400,656],["Social sharing",1200,630]
+];
 function imageHTML(){
   return '<div class="tool-layout">'+
-  '<section class="panel"><h2>1. Choose an image</h2><p class="panel-sub">PNG, JPEG or WebP. Processed on your device — never uploaded.</p>'+
+  '<section class="panel"><h2>1. Choose an image</h2><p class="panel-sub">PNG, JPEG or WebP, up to 25 MB. Processed on your device — never uploaded.</p>'+
   '<div class="dropzone" id="dropzone"><span class="tool-ic" style="margin:0 auto">'+icon("image",24)+'</span>'+
   '<h3>Drag &amp; drop your image here</h3><p>or</p>'+
   '<p style="margin-top:12px"><button class="btn btn-primary btn-sm" type="button" id="pickBtn">Browse files</button></p>'+
-  '<input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp,image/gif" hidden>'+
-  '<p class="help" id="fileInfo" style="margin-top:12px"></p></div>'+
-  '<img class="img-preview" id="imgPreview" alt="Preview of your uploaded image" hidden>'+
-  '<h2 style="margin-top:28px">2. Resize settings</h2><p class="panel-sub">Presets match common marketplace requirements.</p>'+
+  '<input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden>'+
+  '<p class="help" id="fileInfo" style="margin-top:12px"></p><p class="err" id="err-file" role="alert"></p></div>'+
+  '<div class="ba-grid" id="baGrid" hidden>'+
+    '<figure><img id="imgBefore" alt="Original image before resizing"><figcaption id="beforeCap">Before</figcaption></figure>'+
+    '<figure><img id="imgAfter" alt="Resized image preview at exact output size"><figcaption id="afterCap">After</figcaption></figure>'+
+  '</div>'+
+  '<h2 style="margin-top:28px">2. Exact output size</h2><p class="panel-sub">The downloaded file will match these dimensions exactly.</p>'+
   '<div class="preset-row" role="group" aria-label="Size presets">'+
-    [["2048","2048","Shopify max"],["1080","1080","Instagram"],["1200","628","Ad / OG"],["800","800","Thumbnail"],["1600","1600","Product 1600"]].map(function(p){
-      return '<button class="chip" type="button" data-preset="'+p[0]+'x'+p[1]+'">'+p[2]+' · '+p[0]+'×'+p[1]+'</button>'}).join("")+
+    IMAGE_PRESETS.map(function(p){
+      return '<button class="chip" type="button" data-preset="'+p[1]+'x'+p[2]+'" aria-pressed="false">'+p[0]+' · '+p[1]+'×'+p[2]+'</button>'}).join("")+
+    '<button class="chip" type="button" data-preset="custom" aria-pressed="false">Custom size</button>'+
   '</div>'+
   '<div class="form-grid" style="margin-top:14px">'+
-    '<div class="field"><label for="img-w">Width (px)</label><input id="img-w" type="number" inputmode="numeric" min="1" max="8000" value="2048" aria-describedby="err-img"><p class="err" id="err-img" role="alert"></p></div>'+
-    '<div class="field"><label for="img-h">Height (px)</label><input id="img-h" type="number" inputmode="numeric" min="1" max="8000" value="2048"></div>'+
-    '<div class="field span2"><label class="check-row"><input type="checkbox" id="img-lock" checked> Keep aspect ratio</label></div>'+
-    '<div class="field"><label for="img-format">Output format</label><select id="img-format"><option value="image/jpeg">JPEG (smallest for photos)</option><option value="image/png">PNG (transparency)</option><option value="image/webp">WebP (modern, compact)</option></select></div>'+
-    '<div class="field"><label for="img-quality">Quality</label><div class="range-row"><input type="range" id="img-quality" min="40" max="100" value="88"><output id="qOut" for="img-quality">88%</output></div></div>'+
+    '<div class="field"><label for="img-w">Width (px)</label><input id="img-w" type="number" inputmode="numeric" min="1" max="8000" step="1" value="2048" aria-describedby="err-img"><p class="err" id="err-img" role="alert"></p></div>'+
+    '<div class="field"><label for="img-h">Height (px)</label><input id="img-h" type="number" inputmode="numeric" min="1" max="8000" step="1" value="2048" aria-describedby="err-img-h"><p class="err" id="err-img-h" role="alert"></p></div>'+
   '</div>'+
-  '<div class="form-actions"><button class="btn btn-primary" type="button" id="resizeBtn" disabled>'+icon("download",16)+' Resize &amp; download</button>'+
+  '<h2 style="margin-top:24px">3. How to fit the frame</h2>'+
+  '<div class="mode-grid" role="radiogroup" aria-label="Resize mode">'+
+    '<label class="mode-opt"><input type="radio" name="img-mode" value="fit" checked><b>Fit — with padding</b><span>Whole image visible, padded to exact size. Best for product photos.</span></label>'+
+    '<label class="mode-opt"><input type="radio" name="img-mode" value="fill"><b>Fill — with cropping</b><span>Fills the frame, centre-crops overflow. Best for banners and social.</span></label>'+
+    '<label class="mode-opt"><input type="radio" name="img-mode" value="stretch"><b>Stretch — distortion</b><span>Forces exact size and distorts proportions. Use with care.</span></label>'+
+  '</div>'+
+  '<p class="warn-text" id="stretchWarn" hidden>Warning: Stretch distorts the image whenever the output aspect ratio differs from the original. Products will look squashed or elongated.</p>'+
+  '<div class="form-grid" style="margin-top:14px">'+
+    '<div class="field"><label for="img-bg">Padding colour (Fit mode)</label><input id="img-bg" type="color" value="#ffffff" style="min-height:48px;padding:6px"></div>'+
+    '<div class="field"><label for="img-format">Output format</label><select id="img-format"><option value="image/jpeg">JPEG (smallest for photos)</option><option value="image/png">PNG (transparency)</option><option value="image/webp">WebP (modern, compact)</option></select></div>'+
+    '<div class="field span2"><label for="img-quality">Quality (JPEG / WebP)</label><div class="range-row"><input type="range" id="img-quality" min="40" max="100" value="88"><output id="qOut" for="img-quality">88%</output></div></div>'+
+  '</div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="button" id="resizeBtn" disabled>'+icon("download",16)+' Download exact-size image</button>'+
   '<button class="btn btn-ghost" type="button" id="imgReset">Reset</button></div></section>'+
-  '<section class="panel results-panel" aria-label="Image details"><h2>Image details</h2><p class="panel-sub">Original vs. output at a glance.</p>'+
+  '<section class="panel results-panel" aria-label="Image details"><h2>Before / after</h2><p class="panel-sub">Dimensions and file-size comparison.</p>'+
   '<div id="imgStats"><div class="insight">Choose an image to see its dimensions and file size here.</div></div>'+
-  '<div class="insight">Shopify recommends product images up to 2048 × 2048 px, square for consistent grids. JPEG at ~85% quality keeps photos sharp without slowing your store.</div>'+
-  '</section></div>'+
-  '<div class="prose"><h2>Good to know</h2><ul>'+
-  '<li>Upscaling beyond the original size cannot add detail — it only adds file weight. Resize down, not up.</li>'+
-  '<li>Keep aspect ratio on to avoid stretched product photos.</li>'+
-  '<li>PNG preserves transparency; JPEG fills transparent areas with white.</li>'+
-  '<li>Everything runs locally with the Canvas API. Your images never leave this tab.</li></ul></div>';
+  '<div class="insight">Shopify product grids look best square — try Shopify square 2048 × 2048 in Fit mode so nothing is cropped. Fashion portraits suit 1200 × 1800 or 1600 × 2400.</div>'+
+  '</section></div>';
 }
 function bindImage(){
-  var img=null,fileName="image",origSize=0,aspect=1;
+  var img=null,fileName="image",origSize=0,origType="",outBlob=null,outUrl=null,previewTimer=null;
   var dz=$("#dropzone"),fi=$("#fileInput");
   function fmtBytes(b){if(b<1024)return b+" B";if(b<1048576)return (b/1024).toFixed(1)+" KB";return (b/1048576).toFixed(2)+" MB"}
-  function stats(outText){
+  function mode(){var r=document.querySelector('input[name="img-mode"]:checked');return r?r.value:"fit"}
+  function dims(){
+    var w=Number($("#img-w").value),h=Number($("#img-h").value),ok=true;
+    [["#img-w","#err-img",w,"Width"],["#img-h","#err-img-h",h,"Height"]].forEach(function(x){
+      var bad=!(isFinite(x[2])&&Math.floor(x[2])===x[2]&&x[2]>=1&&x[2]<=8000);
+      var err=$(x[1]);err.textContent=bad?x[3]+" must be a whole number between 1 and 8000 px.":"";
+      err.classList.toggle("show",bad);$(x[0]).setAttribute("aria-invalid",bad?"true":"false");
+      if(bad)ok=false;
+    });
+    return ok?{w:w,h:h}:null;
+  }
+  function renderCanvas(){
+    var d=dims();if(!img||!d)return null;
+    var canvas=document.createElement("canvas");canvas.width=d.w;canvas.height=d.h;
+    var ctx=canvas.getContext("2d");
+    var format=$("#img-format").value;
+    if(mode()==="fit"||format==="image/jpeg"){ctx.fillStyle=$("#img-bg").value||"#ffffff";ctx.fillRect(0,0,d.w,d.h)}
+    ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality="high";
+    var iw=img.naturalWidth,ih=img.naturalHeight;
+    if(mode()==="stretch"){
+      ctx.drawImage(img,0,0,d.w,d.h);
+    }else if(mode()==="fit"){
+      var scale=Math.min(d.w/iw,d.h/ih),dw=Math.round(iw*scale),dh=Math.round(ih*scale);
+      ctx.drawImage(img,Math.round((d.w-dw)/2),Math.round((d.h-dh)/2),dw,dh);
+    }else{ /* fill: centre crop */
+      var s2=Math.max(d.w/iw,d.h/ih),sw=d.w/s2,sh=d.h/s2;
+      ctx.drawImage(img,(iw-sw)/2,(ih-sh)/2,sw,sh,0,0,d.w,d.h);
+    }
+    return canvas;
+  }
+  function stats(){
     if(!img)return;
-    var w=parseInt($("#img-w").value,10)||0,h=parseInt($("#img-h").value,10)||0;
+    var d=dims();
+    var outText=outBlob?fmtBytes(outBlob.size):"Calculating…";
+    var delta=outBlob&&origSize?((outBlob.size-origSize)/origSize*100):null;
     $("#imgStats").innerHTML='<div class="metric-grid">'+
-      '<div class="metric"><div class="m-lbl">Original</div><div class="m-val" style="font-size:20px">'+img.naturalWidth+" × "+img.naturalHeight+'</div><div class="m-sub">'+fmtBytes(origSize)+'</div></div>'+
-      '<div class="metric"><div class="m-lbl">Output</div><div class="m-val" style="font-size:20px">'+w+" × "+h+'</div><div class="m-sub">'+esc(outText||"Ready to download")+'</div></div></div>';
+      '<div class="metric"><div class="m-lbl">Before</div><div class="m-val" style="font-size:20px">'+img.naturalWidth+" × "+img.naturalHeight+'</div><div class="m-sub">'+fmtBytes(origSize)+" · "+esc(origType)+'</div></div>'+
+      '<div class="metric"><div class="m-lbl">After ('+esc(mode())+')</div><div class="m-val" style="font-size:20px">'+(d?d.w+" × "+d.h:"—")+'</div><div class="m-sub">'+outText+(delta===null?"":" · "+(delta>0?"+":"")+delta.toFixed(0)+"% vs original")+'</div></div></div>'+
+      '<div class="insight">Output dimensions are exact: the downloaded file will be '+(d?d.w+" × "+d.h+" px":"the size you enter")+' in '+esc(mode())+' mode.</div>';
+    $("#beforeCap").textContent="Before · "+img.naturalWidth+" × "+img.naturalHeight+" · "+fmtBytes(origSize);
+    $("#afterCap").textContent="After · "+(d?d.w+" × "+d.h:"—")+" · "+outText;
+  }
+  function refreshPreview(){
+    $("#stretchWarn").hidden=mode()!=="stretch";
+    if(!img){stats();return}
+    clearTimeout(previewTimer);
+    previewTimer=setTimeout(function(){
+      var canvas=renderCanvas();if(!canvas){outBlob=null;stats();return}
+      var format=$("#img-format").value,quality=parseInt($("#img-quality").value,10)/100;
+      canvas.toBlob(function(blob){
+        outBlob=blob;
+        if(blob){
+          if(outUrl)URL.revokeObjectURL(outUrl);
+          outUrl=URL.createObjectURL(blob);
+          $("#imgAfter").src=outUrl;
+        }
+        stats();
+      },format,quality);
+    },120);
+    stats();
   }
   function loadFile(file){
+    var err=$("#err-file");
+    function fail(msg){err.textContent=msg;err.classList.add("show");toast(msg)}
+    err.textContent="";err.classList.remove("show");
     if(!file)return;
-    if(!/^image\/(png|jpeg|webp|gif)$/.test(file.type)){toast("Please choose a PNG, JPEG, WebP or GIF image");return}
+    if(!/^image\/(png|jpeg|webp)$/.test(file.type)){fail("Unsupported file type. Choose a PNG, JPEG or WebP image.");return}
+    if(file.size>25*1024*1024){fail("That file is "+fmtBytes(file.size)+" — the limit is 25 MB. Compress it first, then resize.");return}
+    if(file.size===0){fail("That file is empty. Choose a valid image.");return}
     fileName=file.name.replace(/\.[^.]+$/,"")||"image";origSize=file.size;
+    origType=file.type.replace("image/","").toUpperCase();
     var url=URL.createObjectURL(file),probe=new Image();
     probe.onload=function(){
-      img=probe;aspect=probe.naturalWidth/probe.naturalHeight;
-      var prev=$("#imgPreview");prev.src=url;prev.hidden=false;
+      if(probe.naturalWidth>12000||probe.naturalHeight>12000||probe.naturalWidth*probe.naturalHeight>100000000){
+        fail("That image is "+probe.naturalWidth+" × "+probe.naturalHeight+" — too large to process safely (max 12,000 px per side / 100 megapixels).");return;
+      }
+      img=probe;
+      $("#imgBefore").src=url;
+      $("#baGrid").hidden=false;
       $("#fileInfo").textContent=file.name+" · "+probe.naturalWidth+" × "+probe.naturalHeight+" px · "+fmtBytes(file.size);
-      $("#img-w").value=Math.min(probe.naturalWidth,2048);
-      $("#img-h").value=Math.round(parseInt($("#img-w").value,10)/aspect);
-      $("#resizeBtn").disabled=false;stats();
-      toast("Image loaded — adjust size and download");
+      $("#resizeBtn").disabled=false;
+      refreshPreview();
+      toast("Image loaded — choose a preset and mode, then download");
     };
-    probe.onerror=function(){toast("That file could not be read as an image")};
+    probe.onerror=function(){fail("That file could not be read as an image. It may be corrupt or mislabelled.")};
     probe.src=url;
   }
   $("#pickBtn").addEventListener("click",function(){fi.click()});
@@ -1062,37 +2075,35 @@ function bindImage(){
   ["dragleave","drop"].forEach(function(ev){dz.addEventListener(ev,function(e){e.preventDefault();dz.classList.remove("drag")})});
   dz.addEventListener("drop",function(e){loadFile(e.dataTransfer.files&&e.dataTransfer.files[0])});
   $$("[data-preset]").forEach(function(b){b.addEventListener("click",function(){
-    var p=b.getAttribute("data-preset").split("x");$("#img-w").value=p[0];$("#img-h").value=p[1];
-    if($("#img-lock").checked&&img){$("#img-h").value=Math.round(parseInt(p[0],10)/aspect)}
-    stats();toast("Preset applied: "+p[0]+" × "+$("#img-h").value);
+    $$("[data-preset]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
+    var p=b.getAttribute("data-preset");
+    if(p==="custom"){$("#img-w").focus();$("#img-w").select();toast("Custom size — enter exact width and height");return}
+    var wh=p.split("x");$("#img-w").value=wh[0];$("#img-h").value=wh[1];
+    refreshPreview();toast("Preset applied: "+wh[0]+" × "+wh[1]+" px exact");
   })});
-  $("#img-w").addEventListener("input",function(){if($("#img-lock").checked&&img){var w=parseInt(this.value,10);if(w>0)$("#img-h").value=Math.max(1,Math.round(w/aspect))}stats()});
-  $("#img-h").addEventListener("input",function(){if($("#img-lock").checked&&img){var h=parseInt(this.value,10);if(h>0)$("#img-w").value=Math.max(1,Math.round(h*aspect))}stats()});
-  $("#img-quality").addEventListener("input",function(){$("#qOut").textContent=this.value+"%"});
+  ["img-w","img-h","img-bg","img-format"].forEach(function(id){
+    $("#"+id).addEventListener("input",refreshPreview);
+    $("#"+id).addEventListener("change",refreshPreview);
+  });
+  $$('input[name="img-mode"]').forEach(function(r){r.addEventListener("change",refreshPreview)});
+  $("#img-quality").addEventListener("input",function(){$("#qOut").textContent=this.value+"%";refreshPreview()});
   $("#imgReset").addEventListener("click",function(){
-    img=null;fi.value="";$("#imgPreview").hidden=true;$("#fileInfo").textContent="";
+    img=null;outBlob=null;fi.value="";$("#baGrid").hidden=true;$("#fileInfo").textContent="";
     $("#img-w").value=2048;$("#img-h").value=2048;$("#resizeBtn").disabled=true;
+    document.querySelector('input[name="img-mode"][value="fit"]').checked=true;
+    $("#stretchWarn").hidden=true;
     $("#imgStats").innerHTML='<div class="insight">Choose an image to see its dimensions and file size here.</div>';
   });
   $("#resizeBtn").addEventListener("click",function(){
-    var w=parseInt($("#img-w").value,10),h=parseInt($("#img-h").value,10),err=$("#err-img");
     if(!img){toast("Choose an image first");return}
-    if(!(w>=1&&w<=8000&&h>=1&&h<=8000)){
-      err.textContent="Width and height must be between 1 and 8000 px.";err.classList.add("show");
-      $("#img-w").setAttribute("aria-invalid","true");return;
-    }
-    err.textContent="";err.classList.remove("show");$("#img-w").setAttribute("aria-invalid","false");
+    var d=dims();if(!d){toast("Fix the width and height first");return}
+    var canvas=renderCanvas();if(!canvas)return;
     var format=$("#img-format").value,quality=parseInt($("#img-quality").value,10)/100;
-    var canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
-    var ctx=canvas.getContext("2d");
-    if(format==="image/jpeg"){ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,h)}
-    ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality="high";
-    ctx.drawImage(img,0,0,w,h);
     var ext=format==="image/png"?"png":format==="image/webp"?"webp":"jpg";
     canvas.toBlob(function(blob){
       if(!blob){toast("Your browser could not create that format — try JPEG or PNG");return}
-      download(fileName+"-"+w+"x"+h+"."+ext,blob);
-      stats(fmtBytes(blob.size)+" · "+ext.toUpperCase());
+      outBlob=blob;stats();
+      download(fileName+"-"+d.w+"x"+d.h+"-"+mode()+"."+ext,blob);
     },format,quality);
   });
 }
@@ -1100,30 +2111,30 @@ function bindImage(){
 /* ================= pricing ================= */
 var PLANS=[
 {name:"Free",sub:"For sellers getting their numbers straight.",monthly:0,yearly:0,cta:"Start free — no sign-up",href:"#/tools",
- features:[["All 8 calculators & utilities",1],["Unlimited calculations",1],["Copy & CSV export of results",1],["No account required",1],["Saved scenarios",0],["Team workspace",0],["Priority support",0]]},
-{name:"Pro",sub:"For growing stores that run numbers weekly.",monthly:12,yearly:9,featured:1,cta:"Join the Pro waitlist",
- features:[["Everything in Free",1],["Saved scenarios & history",1],["Branded PDF reports",1],["Multi-currency workspaces",1],["Ad-free experience",1],["Priority support",1],["Team seats",0]]},
-{name:"Agency",sub:"For agencies and multi-store operators.",monthly:29,yearly:23,cta:"Join the Agency waitlist",
+ features:[["All "+TOOLS.length+" calculators & utilities",1],["Unlimited calculations",1],["Copy & CSV export of results",1],["No account required",1],["Saved scenarios",0],["Team workspace",0],["Priority support",0]]},
+{name:"Pro",sub:"For growing stores that run numbers weekly.",monthly:12,yearly:9,yearlyTotal:108,featured:1,cta:"Join the Pro waitlist",
+ features:[["Everything in Free",1],["Saved scenarios & history (at launch)",1],["Branded PDF reports",1],["Multi-currency workspaces",1],["Ad-free experience",1],["Priority support",1],["Team seats",0]]},
+{name:"Agency",sub:"For agencies and multi-store operators.",monthly:29,yearly:23,yearlyTotal:276,cta:"Join the Agency waitlist",
  features:[["Everything in Pro",1],["5 team seats included",1],["White-label client reports",1],["Shared scenario library",1],["API access for calculators",1],["Priority support",1],["Custom tool requests",1]]}
 ];
 function viewPricing(){
   return '<div class="wrap"><div class="page-head" style="text-align:center">'+
   '<span class="kicker">Pricing</span><h1>Free forever. Pro when you grow.</h1>'+
-  '<p class="lede" style="margin:0 auto">Every calculator is free with no account. Pro and Agency add saved scenarios, branded reports and team features — join the waitlist to be first in when billing opens.</p>'+
+  '<p class="lede" style="margin:0 auto">Every one of the '+TOOLS.length+' calculators is free with no account. Pro is $12/month or $108/year ($9/month, saving 25%). Agency is $29/month or $276/year ($23/month, saving about 21%). Paid plans are in waitlist mode until payments are verified — join to be first in when billing opens.</p>'+
   '<div class="billing-toggle" role="group" aria-label="Billing period">'+
   '<button type="button" data-billing="monthly" aria-pressed="'+(state.billing==="monthly")+'">Monthly</button>'+
-  '<button type="button" data-billing="yearly" aria-pressed="'+(state.billing==="yearly")+'">Yearly <span class="save-badge">save 25%</span></button></div></div>'+
+  '<button type="button" data-billing="yearly" aria-pressed="'+(state.billing==="yearly")+'">Yearly <span class="save-badge">save up to 25%</span></button></div></div>'+
   '<div class="price-grid" id="planGrid" style="padding-bottom:10px"></div>'+
   affiliateBox()+
   '<section style="padding:40px 0 10px"><div class="sec-head"><h2 style="font-size:28px">Compare plans</h2></div>'+
   '<div class="table-wrap"><table class="cmp"><thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Agency</th></tr></thead><tbody>'+
-  [["All 8 tools, unlimited use","✓","✓","✓"],["Copy & CSV export","✓","✓","✓"],["Saved scenarios","—","✓","✓"],
+  [["All "+TOOLS.length+" tools, unlimited use","✓","✓","✓"],["Copy & CSV export","✓","✓","✓"],["Saved scenarios","—","✓","✓"],
    ["Branded / white-label PDF reports","—","Branded","White-label"],["Ad-free","—","✓","✓"],
    ["Team seats","—","—","5 included"],["Calculator API","—","—","✓"],["Support","Community","Priority","Priority"]]
    .map(function(r){return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td></tr>"}).join("")+
   '</tbody></table></div></section>'+
   '<section class="prose" style="padding-bottom:20px"><h2>How subscriptions will work</h2>'+
-  '<p>Pro and Agency are subscription plans billed through a secure payment provider (card details never touch CommerceKit servers). Plans renew automatically, can be cancelled anytime from account settings, and keep working until the end of the paid period. Yearly billing is charged once per year at the discounted rate shown.</p>'+
+  '<p>Pro and Agency will be subscription plans billed through a secure payment provider (card details will never touch CommerceKit servers). That provider is not connected yet, so billing is not open and no checkout is shown. When it opens, plans will renew automatically, be cancellable anytime, and keep working until the end of the paid period. Yearly billing will be charged once per year: Pro $108/year, Agency $276/year.</p>'+
   '<p>Until billing opens, the waitlist below reserves launch pricing. Joining costs nothing and you can leave with one reply.</p></section>'+
   '<section style="padding-bottom:70px"><div class="sec-head"><h2 style="font-size:28px">Pricing questions</h2></div>'+
   '<div class="faq-list">'+
@@ -1140,7 +2151,7 @@ function renderPlans(){
     return '<article class="plan'+(p.featured?" featured":"")+'">'+(p.featured?'<span class="pop">Most popular</span>':"")+
     '<h3>'+p.name+'</h3><p class="plan-sub">'+p.sub+'</p>'+
     '<div class="price">$'+price+'<small> / month</small></div>'+
-    '<p class="price-note">'+(price===0?"Free forever, no card required":yearly?"Billed yearly ($"+(price*12)+"/year)":"Billed monthly, cancel anytime")+'</p>'+
+    '<p class="price-note">'+(price===0?"Free forever, no card required":yearly?"Billed yearly — $"+p.yearlyTotal+"/year (saves "+Math.round((1-p.yearlyTotal/(p.monthly*12))*100)+"% vs monthly)":"Billed monthly — $"+(p.monthly*12)+"/year if paid monthly")+'</p>'+
     '<ul>'+p.features.map(function(f){return '<li class="'+(f[1]?"":"off")+'">'+icon(f[1]?"check":"chev",16)+esc(f[0])+'</li>'}).join("")+'</ul>'+
     (p.href?'<a class="btn btn-ghost" href="'+p.href+'" style="width:100%">'+p.cta+'</a>'
            :'<button class="btn '+(p.featured?"btn-primary":"btn-dark")+'" type="button" data-plan="'+i+'" style="width:100%">'+p.cta+'</button>')+
@@ -1158,29 +2169,49 @@ function bindPricing(){
 }
 function openPlanModal(plan){
   var yearly=state.billing==="yearly",price=yearly?plan.yearly:plan.monthly;
-  var summary="CommerceKit "+plan.name+" plan — $"+price+"/month ("+(yearly?"billed yearly, $"+(price*12)+"/year":"billed monthly")+"). Please add me to the launch waitlist at this price.";
+  var total=yearly?plan.yearlyTotal:plan.monthly;
+  var summary="CommerceKit "+plan.name+" plan — $"+price+"/month ("+(yearly?"billed yearly, $"+plan.yearlyTotal+"/year":"billed monthly")+"). Please add me to the launch waitlist at this price.";
+  var isAgency=plan.name==="Agency";
   openModal('<button class="icon-btn x" type="button" data-close aria-label="Close">✕</button>'+
-  '<h2 id="modalTitle">'+plan.name+' waitlist</h2>'+
-  '<p>Pro billing is not open yet, so there is nothing to pay today. Reserve launch pricing by sending us the summary below — we will email you before any charge.</p>'+
+  '<h2 id="modalTitle">'+plan.name+(isAgency?" inquiry":" waitlist")+'</h2>'+
+  '<p>'+(CONFIG.paymentsEnabled
+      ? "Reserve launch pricing below."
+      : "Payments are not connected yet, so there is no checkout and nothing to pay today. This form records your interest only when a form endpoint is configured; until then it prepares text you can copy or download — it does not fake a signup.")+'</p>'+
   '<div class="summary-box"><div class="row"><span>Plan</span><b>'+plan.name+'</b></div>'+
   '<div class="row"><span>Billing</span><b>'+(yearly?"Yearly":"Monthly")+'</b></div>'+
   '<div class="row"><span>Price</span><b>$'+price+' / month</b></div>'+
+  (yearly?'<div class="row"><span>Yearly total</span><b>$'+plan.yearlyTotal+' / year</b></div>':"")+
   '<div class="row"><span>Due today</span><b>$0</b></div></div>'+
   '<div class="field"><label for="wl-email">Your email</label><input id="wl-email" type="email" placeholder="you@store.com" autocomplete="email" aria-describedby="err-wl"><p class="err" id="err-wl" role="alert"></p></div>'+
+  (isAgency?'<div class="field" style="margin-top:14px"><label for="wl-team">Team size &amp; needs</label><textarea id="wl-team" maxlength="1000" placeholder="How many seats, which client reports, any API needs…"></textarea></div>':"")+
+  '<div id="wl-notice"></div>'+
   '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">'+
-  '<button class="btn btn-primary" type="button" id="wl-send" style="flex:1">Reserve my spot</button>'+
-  '<button class="btn btn-ghost" type="button" id="wl-copy">'+icon("copy",15)+' Copy summary</button></div>'+
-  '<p class="help" style="margin-top:14px;font-size:13px;color:var(--muted)">“Reserve my spot” opens your email app with the request pre-written — nothing is sent until you press send there.</p>');
-  $("#wl-copy").addEventListener("click",function(){copyText(summary,"Plan summary copied")});
-  $("#wl-send").addEventListener("click",function(){
+  '<button class="btn btn-primary" type="button" id="wl-send" style="flex:1">'+(isAgency?"Send agency inquiry":"Reserve my spot")+'</button>'+
+  '<button class="btn btn-ghost" type="button" id="wl-copy">'+icon("copy",15)+' Copy summary</button>'+
+  '<button class="btn btn-ghost" type="button" id="wl-download">'+icon("download",15)+' Download</button></div>');
+  function collect(){
     var email=$("#wl-email").value.trim(),err=$("#err-wl");
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
       err.textContent="Enter a valid email so we can reach you at launch.";err.classList.add("show");
-      $("#wl-email").setAttribute("aria-invalid","true");$("#wl-email").focus();return;
+      $("#wl-email").setAttribute("aria-invalid","true");$("#wl-email").focus();return null;
     }
-    err.classList.remove("show");
-    openMail("CommerceKit "+plan.name+" waitlist",summary+"\n\nMy email: "+email);
-    toast("Opening your email app — press send to reserve your spot");
+    err.classList.remove("show");$("#wl-email").setAttribute("aria-invalid","false");
+    var data={email:email,plan:plan.name,billing:yearly?"yearly":"monthly",pricePerMonth:price,yearlyTotal:yearly?plan.yearlyTotal:""};
+    if(isAgency)data.needs=$("#wl-team").value.trim();
+    return data;
+  }
+  $("#wl-copy").addEventListener("click",function(){var d=collect();if(d)copyText(summary+"\n\n"+formFallbackText(plan.name+" waitlist",d),"Waitlist summary copied")});
+  $("#wl-download").addEventListener("click",function(){var d=collect();if(d)download("commercekit-"+plan.name.toLowerCase()+"-waitlist.txt",summary+"\n\n"+formFallbackText(plan.name+" waitlist",d))});
+  $("#wl-send").addEventListener("click",function(){
+    var d=collect();if(!d)return;
+    submitFormData(isAgency?"agency-inquiry":"waitlist",d).then(function(r){
+      var box=$("#wl-notice");
+      if(r.ok)box.innerHTML='<div class="notice ok show" role="status">You are on the list — we will email you before any charge. Nothing is due today.</div>';
+      else if(CONFIG.contactEmail){
+        openMail("CommerceKit "+plan.name+" waitlist",summary+"\n\n"+formFallbackText(plan.name+" waitlist",d));
+        box.innerHTML='<div class="notice ok show" role="status">Your email app should open with the request ready — press send there to deliver it.</div>';
+      }else box.innerHTML=setupNoticeHTML("The "+plan.name+" waitlist");
+    });
   });
   setTimeout(function(){var e=$("#wl-email");if(e)e.focus()},60);
 }
@@ -1194,17 +2225,33 @@ function closeModal(){$("#modalBack").classList.remove("open");$("#modalBox").in
 function viewBlog(){
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Blog</span></nav>'+
-  '<h1>The CommerceKit blog</h1><p class="lede">Practical guides on pricing, advertising and operations — written for sellers who would rather keep their margin.</p></div>'+
-  '<div class="blog-grid" style="margin:36px 0 10px">'+POSTS.map(postCard).join("")+'</div>'+
+  '<h1>The CommerceKit blog</h1><p class="lede">Practical guides on pricing, advertising and operations — written for sellers who would rather keep their margin. '+POSTS.length+' guides, including a worked-example guide for every Phase 1 calculator (published 30 December 2026).</p></div>'+
+  '<div class="dir-controls"><div class="search-box">'+icon("roas",18)+
+  '<label class="sr-only" for="blogSearch">Search guides</label>'+
+  '<input id="blogSearch" type="text" placeholder="Search guides — try “ROAS” or “inventory”" autocomplete="off"></div></div>'+
+  '<p id="blogCount" aria-live="polite" style="font-weight:600;color:var(--muted);margin-bottom:16px"></p>'+
+  '<div class="blog-grid" id="blogGrid" style="margin:10px 0"></div><div id="blogEmpty"></div>'+
   adSlot()+affiliateBox()+'<div style="height:40px"></div></div>';
 }
+function bindBlog(){
+  function render(){
+    var q=($("#blogSearch").value||"").toLowerCase().trim();
+    var list=POSTS.filter(function(p){return !q||(p.title+" "+p.excerpt+" "+p.cat).toLowerCase().indexOf(q)>-1});
+    $("#blogGrid").innerHTML=list.map(postCard).join("");
+    $("#blogCount").textContent=list.length+" of "+POSTS.length+" guides";
+    $("#blogEmpty").innerHTML=list.length?"":'<div class="empty"><h3>No guides match</h3><p>Try a different keyword.</p></div>';
+  }
+  $("#blogSearch").addEventListener("input",render);render();
+}
 function viewPost(p){
-  var others=POSTS.filter(function(x){return x.slug!==p.slug});
+  var others=POSTS.filter(function(x){return x.slug!==p.slug}).slice(0,3);
+  var tool=p.toolId?toolById(p.toolId):null;
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><a href="#/blog">Blog</a><span aria-hidden="true">/</span><span>'+esc(p.cat)+'</span></nav>'+
   '<h1 style="max-width:820px">'+esc(p.title)+'</h1>'+
   '<p class="post-meta" style="margin-top:6px"><span>'+new Date(p.date+"T00:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+'</span><span>'+p.mins+' min read</span><span>'+esc(p.cat)+'</span></p></div>'+
   '<article class="prose" style="margin-top:26px">'+p.body+'</article>'+
+  (tool?'<section style="padding:10px 0"><div class="sec-head" style="margin-bottom:20px"><h2 style="font-size:24px">Use the calculator</h2></div><div class="tool-grid related">'+toolCard(tool)+'</div></section>':"")+
   adSlot()+
   '<section style="padding:10px 0 70px"><div class="sec-head" style="margin-bottom:24px"><h2 style="font-size:26px">Keep reading</h2></div>'+
   '<div class="blog-grid">'+others.map(postCard).join("")+'</div></section></div>';
@@ -1219,32 +2266,63 @@ function viewFaq(){
 function viewContact(){
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>'+
-  '<h1>Contact CommerceKit</h1><p class="lede">Bug reports, tool requests, partnership and press — we read everything. Include the tool name and your inputs for bug reports so we can reproduce the issue.</p></div>'+
-  '<div class="two-col" style="padding-bottom:70px">'+
-  '<form class="panel" id="contactForm" novalidate><h2>Send a message</h2>'+
-  '<p class="panel-sub">This form prepares an email in your own mail app — nothing is sent until you press send there.</p>'+
+  '<h1>Contact CommerceKit</h1><p class="lede">General contact, tool requests, bug reports and agency inquiries. For bugs, include the tool name, your inputs and what you expected.</p></div>'+
+  '<div class="two-col" style="padding-bottom:40px">'+
+  '<form class="panel" id="contactForm" novalidate><h2 id="formTitle">Send a message</h2>'+
+  '<p class="panel-sub" id="formSub">Choose a form type. Submissions are only delivered when a form endpoint is configured — until then you will get a clear setup-pending notice with copy/download options, never a fake success message.</p>'+
   '<div class="form-grid">'+
-    '<div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" autocomplete="name" aria-describedby="err-c-name"><p class="err" id="err-c-name" role="alert"></p></div>'+
-    '<div class="field"><label for="c-email">Your email</label><input id="c-email" type="email" autocomplete="email" aria-describedby="err-c-email"><p class="err" id="err-c-email" role="alert"></p></div>'+
-    '<div class="field span2"><label for="c-topic">Topic</label><select id="c-topic"><option>Bug report</option><option>Tool request</option><option>Pro / Agency plans</option><option>Partnership or advertising</option><option>Other</option></select></div>'+
-    '<div class="field span2"><label for="c-msg">Message</label><textarea id="c-msg" maxlength="3000" placeholder="Tell us what happened, or what you would like to see…" aria-describedby="err-c-msg"></textarea><p class="err" id="err-c-msg" role="alert"></p></div>'+
+    '<div class="field span2"><label for="c-type">Form type</label><select id="c-type">'+
+      '<option value="contact">General contact</option>'+
+      '<option value="tool-request">Tool request</option>'+
+      '<option value="bug-report">Bug report</option>'+
+      '<option value="agency-inquiry">Agency inquiry</option>'+
+    '</select></div>'+
+    '<div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" autocomplete="name" maxlength="120" aria-describedby="err-c-name"><p class="err" id="err-c-name" role="alert"></p></div>'+
+    '<div class="field"><label for="c-email">Your email</label><input id="c-email" type="email" autocomplete="email" maxlength="200" aria-describedby="err-c-email"><p class="err" id="err-c-email" role="alert"></p></div>'+
+    '<div class="field span2" id="c-tool-wrap" hidden><label for="c-tool">Tool involved</label><select id="c-tool">'+
+      TOOLS.map(function(t){return '<option>'+esc(t.name)+'</option>'}).join("")+'<option>Other / not a tool</option></select></div>'+
+    '<div class="field span2"><label for="c-subject" id="c-subject-label">Subject</label><input id="c-subject" type="text" maxlength="160" aria-describedby="err-c-subject"><p class="err" id="err-c-subject" role="alert"></p></div>'+
+    '<div class="field span2"><label for="c-msg" id="c-msg-label">Message</label><textarea id="c-msg" maxlength="3000" placeholder="Tell us what happened, or what you would like to see…" aria-describedby="err-c-msg help-c-msg"></textarea>'+
+    '<p class="help" id="help-c-msg">Minimum 10 characters. <span id="c-count">0</span>/3000</p><p class="err" id="err-c-msg" role="alert"></p></div>'+
   '</div>'+
-  '<div class="form-actions"><button class="btn btn-primary" type="submit">Open in email app</button>'+
+  '<div id="c-notice"></div>'+
+  '<div class="form-actions"><button class="btn btn-primary" type="submit" id="c-submit">Send message</button>'+
   '<button class="btn btn-ghost" type="button" id="c-copy">'+icon("copy",15)+' Copy message</button>'+
-  '<button class="btn btn-ghost" type="button" id="c-download">'+icon("download",15)+' Download .txt</button></div>'+
-  '<div class="notice ok" id="c-notice" role="status"></div></form>'+
+  '<button class="btn btn-ghost" type="button" id="c-download">'+icon("download",15)+' Download .txt</button></div></form>'+
   '<aside><div class="panel"><h2>Before you write</h2><p class="panel-sub" style="margin-bottom:12px">Quick answers live in the FAQ.</p>'+
   '<p style="margin-bottom:16px">Most questions about accuracy, privacy and pricing are answered there in one line each.</p>'+
   '<a class="btn btn-ghost" href="#/faq">Read the FAQ</a></div>'+
-  '<div class="panel" style="margin-top:18px"><h2>Response time</h2><p style="margin-top:8px">We aim to reply within two business days. Tool requests with a clear use case jump the queue.</p></div></aside>'+
-  '</div></div>';
+  '<div class="panel" style="margin-top:18px"><h2>Setup status</h2><p style="margin-top:8px" id="setupStatus"></p>'+
+  '<p style="margin-top:10px"><a href="#/roadmap">See roadmap &amp; blockers</a></p></div></aside>'+
+  '</div>'+
+  '<section style="padding-bottom:70px">'+newsletterHTML("contact-news")+'</section></div>';
 }
 function bindContact(){
+  var LABELS={
+    "contact":["Send a message","Subject","Message","Send message"],
+    "tool-request":["Request a tool","Tool you want","What should it calculate, and for whom?","Send tool request"],
+    "bug-report":["Report a bug","What went wrong?","Tool, inputs you used, expected vs actual result","Send bug report"],
+    "agency-inquiry":["Agency inquiry","Agency / company","Team size, client needs, seats and reporting requirements","Send agency inquiry"]
+  };
+  function syncType(){
+    var type=$("#c-type").value,L=LABELS[type];
+    $("#formTitle").textContent=L[0];
+    $("#c-subject-label").textContent=L[1];
+    $("#c-msg-label").textContent=L[2];
+    $("#c-submit").textContent=L[3];
+    $("#c-tool-wrap").hidden=type!=="bug-report";
+  }
+  $("#c-type").addEventListener("change",syncType);syncType();
+  $("#c-msg").addEventListener("input",function(){$("#c-count").textContent=this.value.length});
+  $("#setupStatus").textContent=CONFIG.formEndpoint
+    ? "Form endpoint configured — submissions are delivered to the site owner."
+    : "No form endpoint or verified destination email is configured yet. Forms validate your input and prepare copy/download text, but do not claim delivery.";
   function collect(){
-    var name=$("#c-name").value.trim(),email=$("#c-email").value.trim(),
-        topic=$("#c-topic").value,msg=$("#c-msg").value.trim(),ok=true,first=null;
+    var type=$("#c-type").value,name=$("#c-name").value.trim(),email=$("#c-email").value.trim(),
+        subject=$("#c-subject").value.trim(),msg=$("#c-msg").value.trim(),ok=true,first=null;
     [["#c-name","#err-c-name",name?"":"Please enter your name."],
      ["#c-email","#err-c-email",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)?"":"Enter a valid email address."],
+     ["#c-subject","#err-c-subject",subject.length>=3?"":"Please add a short subject (3+ characters)."],
      ["#c-msg","#err-c-msg",msg.length>=10?"":"Please write at least a sentence (10+ characters)."]
     ].forEach(function(x){
       $(x[0]).setAttribute("aria-invalid",x[2]?"true":"false");
@@ -1252,17 +2330,25 @@ function bindContact(){
       if(x[2]){ok=false;if(!first)first=$(x[0])}
     });
     if(!ok&&first)first.focus();
-    return{ok:ok,name:name,email:email,topic:topic,msg:msg,
-      text:"Name: "+name+"\nEmail: "+email+"\nTopic: "+topic+"\n\n"+msg};
+    var data={name:name,email:email,subject:subject,message:msg};
+    if(type==="bug-report")data.tool=$("#c-tool").value;
+    return{ok:ok,type:type,data:data,text:formFallbackText(LABELS[type][0],data)};
   }
   $("#contactForm").addEventListener("submit",function(e){
     e.preventDefault();var d=collect();if(!d.ok)return;
-    openMail("[CommerceKit] "+d.topic,d.text);
-    var n=$("#c-notice");n.textContent="Your email app should open with the message ready — press send there to deliver it. If nothing opened, use “Copy message” instead.";
-    n.classList.add("show");
+    submitFormData(d.type,d.data).then(function(r){
+      var box=$("#c-notice");
+      if(r.ok)box.innerHTML='<div class="notice ok show" role="status">Message sent. We aim to reply within two business days.</div>';
+      else if(CONFIG.contactEmail){
+        openMail("[CommerceKit] "+d.data.subject,d.text);
+        box.innerHTML='<div class="notice ok show" role="status">Your email app should open with the message ready — press send there to deliver it. If nothing opened, use “Copy message”.</div>';
+      }else box.innerHTML=setupNoticeHTML("This form");
+      box.scrollIntoView({block:"nearest"});
+    });
   });
   $("#c-copy").addEventListener("click",function(){var d=collect();if(d.ok)copyText(d.text,"Message copied")});
-  $("#c-download").addEventListener("click",function(){var d=collect();if(d.ok)download("commercekit-message.txt",d.text)});
+  $("#c-download").addEventListener("click",function(){var d=collect();if(d.ok)download("commercekit-"+d.type+".txt",d.text)});
+  bindNewsletter("contact-news");
 }
 function legalPage(title,updated,sections){
   return '<div class="wrap"><div class="page-head">'+
@@ -1275,7 +2361,7 @@ function viewPrivacy(){
   return legalPage("Privacy Policy","December 30, 2026",[
   ["The short version","<p>CommerceKit calculators run entirely in your browser. The numbers, images and messages you enter into tools are processed on your device and are not uploaded to, or stored on, our servers.</p>"],
   ["What we collect","<p>When you browse the site, standard web server logs may record your IP address, browser type and pages visited, used only for security and aggregate traffic statistics. If you join a waitlist or contact us by email, we keep your email address and message to reply and, for waitlists, to notify you at launch.</p>"],
-  ["Cookies and advertising","<p>We may use cookies for basic analytics and, where advertisement placements are shown, for ad delivery and measurement by our ad partners. You can block cookies in your browser settings; the tools keep working without them. Ad placements are always labelled.</p>"],
+  ["Local storage","<p>Favorites, recently used tools, announcement dismissal and theme preference are stored only in your browser (local storage) so the directory can show them. They are not sent to us, and clearing site data removes them.</p>"],["Cookies and advertising","<p>Analytics and advertising are not connected yet: no analytics ID or ad publisher is configured, so no analytics or ad cookies are set by CommerceKit. If that changes, this policy and the roadmap will be updated first, and placements will remain labelled. You can block cookies in your browser settings; the tools keep working without them. Ad placements are always labelled.</p>"],
   ["Affiliate links","<p>Some outbound links are affiliate links. If you purchase through them, the merchant may share a commission and basic referral information with us. This never changes the price you pay.</p>"],
   ["Third-party services","<p>Payment processing for paid plans is handled by a PCI-compliant payment provider; card details never touch CommerceKit. WhatsApp links open WhatsApp, governed by Meta's privacy policy.</p>"],
   ["Your rights","<p>You may request access to, correction of, or deletion of personal data we hold about you (typically just an email address from a waitlist or message) via the <a href=\"#/contact\">contact page</a>. We respond within 30 days.</p>"],
@@ -1295,7 +2381,7 @@ function viewTerms(){
 function allRoutes(){
   var r=[["#/","Home"],["#/tools","Tools directory"]];
   TOOLS.forEach(function(t){r.push(["#/tools/"+t.id,t.name])});
-  r.push(["#/pricing","Pricing"],["#/blog","Blog"]);
+  r.push(["#/pricing","Pricing"],["#/blog","Blog"],["#/roadmap","Roadmap & implementation status"]);
   POSTS.forEach(function(p){r.push(["#/blog/"+p.slug,p.title])});
   r.push(["#/faq","FAQ"],["#/contact","Contact"],["#/privacy","Privacy Policy"],["#/terms","Terms of Service"],["#/sitemap","Sitemap"]);
   return r;
@@ -1304,7 +2390,7 @@ function viewSitemap(){
   var routes=allRoutes();
   return '<div class="wrap"><div class="page-head">'+
   '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Sitemap</span></nav>'+
-  '<h1>Sitemap</h1><p class="lede">Every page on CommerceKit. Site owners hosting CommerceKit independently can generate a standards-compliant <span class="mono">sitemap.xml</span> and <span class="mono">robots.txt</span> for their domain below.</p></div>'+
+  '<h1>Sitemap</h1><p class="lede">Every published page on CommerceKit — generated from the live route registry ('+allRoutes().length+'), so unpublished Phase 2/3 pages never appear. Site owners hosting CommerceKit independently can generate a standards-compliant <span class="mono">sitemap.xml</span> and <span class="mono">robots.txt</span> for their domain below.</p></div>'+
   '<ul class="sitemap-list" style="margin-top:30px">'+routes.map(function(r){
     return '<li><a href="'+r[0]+'">'+esc(r[1])+'</a> <span class="mono" style="color:var(--muted)">'+esc(r[0])+'</span></li>'}).join("")+'</ul>'+
   '<section class="panel" style="margin:26px 0 70px"><h2>Generate sitemap.xml &amp; robots.txt</h2>'+
@@ -1344,31 +2430,111 @@ function bindSitemap(){
   });
 }
 function view404(){
-  return '<div class="wrap"><div class="page-head" style="text-align:center;padding:90px 0 30px">'+
+  var picks=POPULAR_IDS.slice(0,4).map(function(id){return toolById(id)}).filter(Boolean);
+  return '<div class="wrap"><div class="page-head" style="text-align:center;padding:80px 0 10px">'+
   '<span class="kicker">404</span><h1>That page does not exist</h1>'+
-  '<p class="lede" style="margin:0 auto 28px">The link may be old or mistyped. The tools, however, are very much alive.</p>'+
-  '<p><a class="btn btn-primary" href="#/tools">Browse free tools</a> <a class="btn btn-ghost" href="#/">Go home</a></p></div>'+
-  '<div style="height:60px"></div></div>';
+  '<p class="lede" style="margin:0 auto 28px">The link may be old or mistyped. Search the tools, or start with a popular calculator.</p>'+
+  '<p><a class="btn btn-primary" href="#/tools">Browse all '+TOOLS.length+' tools</a> <a class="btn btn-ghost" href="#/">Go home</a></p></div>'+
+  '<section style="padding:36px 0 70px"><div class="tool-grid">'+picks.map(toolCard).join("")+'</div></section></div>';
 }
-
+function viewRoadmap(){
+  function phase(pill,cls,title,items,blocker){
+    return '<article class="road"><span class="status-pill '+cls+'">'+pill+'</span><h3>'+title+'</h3><ul>'+
+    items.map(function(i){return "<li>"+i+"</li>"}).join("")+'</ul>'+
+    (blocker?'<div class="setup-note" style="margin-top:16px"><strong>Blocker:</strong> '+blocker+'</div>':"")+'</article>';
+  }
+  return '<div class="wrap"><div class="page-head">'+
+  '<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span aria-hidden="true">/</span><span>Roadmap</span></nav>'+
+  '<h1>Implementation status &amp; roadmap</h1><p class="lede">CommerceKit is built step by step. Phase 1 is complete and live on this site; later phases are listed as pending with their blockers, and nothing unavailable is marked as done.</p></div>'+
+  '<div class="road-grid" style="margin:36px 0 10px">'+
+  phase("Phase 1 · Done","status-done","Foundation &amp; finance tools (30 December 2026)",[
+    "Original 8 tools audited and fixed: validation, zero-denominator and unreachable-target handling, markup terminology corrected.",
+    "Image Resizer rebuilt: exact-size Fit / Fill / Stretch modes with 8 presets plus custom size.",
+    "15 new calculators added — "+TOOLS.length+" tools total, counted from the live registry.",
+    "Directory with 9 categories, search, A–Z sort, free/pro filter, favorites and recently used.",
+    "Announcement bar, mega menu, global search, toolkits, marketplace preview (coming soon), guides, newsletter and pricing comparison.",
+    "Per-tool SEO titles, meta, canonical-ready URLs, Open Graph and structured data; sitemap/robots generation; custom 404.",
+    "Contact, newsletter, waitlist, agency, tool-request and bug-report forms with truthful setup states."
+  ],"")+
+  phase("Phase 2 · Pending","status-pending","More categories &amp; marketplace",[
+    "SEO Tools category (currently empty — no placeholder tools listed).",
+    "AI Tools category (currently empty).",
+    "Marketplace listings with real, verified partners only.",
+    "Additional calculators prioritised from tool requests."
+  ],"Needs a prioritised tool list and verified marketplace partners. No products, reviews or AI features will be faked in the meantime.")+
+  phase("Phase 3 · Pending","status-pending","Accounts, payments &amp; analytics",[
+    "Pro ($12/month, $108/year) and Agency ($29/month, $276/year) checkout — waitlist mode until then.",
+    "Saved scenarios, branded/white-label reports and team workspaces.",
+    "Analytics and Search Console verification.",
+    "Ad network placements replacing labelled placeholders."
+  ],"Needs a verified payment provider, form endpoint or destination email, analytics ID, Search Console verification and ad publisher/slot IDs. Configuration slots exist in the site config; none are filled with invented values.")+
+  '</div>'+
+  '<section class="prose" style="margin:30px 0 70px"><h2>Configuration boundaries</h2>'+
+  '<p>The site config holds empty slots for the form endpoint, contact email, GA4 ID, Search Console verification, ad publisher/slot IDs and payments. While a slot is empty, the related feature shows an honest setup-pending state instead of pretending to work.</p>'+
+  '<ul><li>Forms: '+(CONFIG.formEndpoint?"endpoint configured":"not connected — copy/download fallback only")+'</li>'+
+  '<li>Payments: '+(CONFIG.paymentsEnabled?"enabled":"waitlist mode, $0 due today")+'</li>'+
+  '<li>Analytics: '+(CONFIG.ga4Id?"configured":"not configured — no tracking loaded")+'</li>'+
+  '<li>Ads: '+(CONFIG.adPublisherId?"configured":"labelled placeholders only, nothing served")+'</li></ul>'+
+  '<p>Want a Phase 2 tool sooner? <a href="#/contact">Send a tool request</a>.</p></section></div>';
+}
 /* ================= router ================= */
-function setMeta(title,desc){
+function setMeta(title,desc,hashPath,jsonLd){
   document.title=title;
-  var m=document.querySelector('meta[name="description"]');
-  if(m&&desc)m.setAttribute("content",desc);
+  function setSel(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
+  setSel('meta[name="description"]',"content",desc);
+  setSel('meta[property="og:title"]',"content",title);
+  setSel('meta[property="og:description"]',"content",desc);
+  setSel('meta[name="twitter:title"]',"content",title);
+  setSel('meta[name="twitter:description"]',"content",desc);
+  var canonical=CONFIG.siteUrl?CONFIG.siteUrl.replace(/\/+$/,"")+"/#"+(hashPath||"/"):"";
+  setSel('link[rel="canonical"]',"href",canonical);
+  setSel('meta[property="og:url"]',"content",canonical);
+  if(CONFIG.searchConsoleVerification){
+    var vm=document.querySelector('meta[name="google-site-verification"]');
+    if(!vm){vm=document.createElement("meta");vm.setAttribute("name","google-site-verification");document.head.appendChild(vm)}
+    vm.setAttribute("content",CONFIG.searchConsoleVerification);
+  }
+  var old=document.getElementById("page-jsonld");
+  if(old)old.remove();
+  if(jsonLd){
+    var sc=document.createElement("script");
+    sc.type="application/ld+json";sc.id="page-jsonld";
+    sc.textContent=JSON.stringify(jsonLd);
+    document.head.appendChild(sc);
+  }
+}
+function toolJsonLd(t){
+  var url=CONFIG.siteUrl?CONFIG.siteUrl.replace(/\/+$/,"")+"/#/tools/"+t.id:"";
+  var graph=[
+    {"@type":"WebApplication","name":t.name,"description":t.short,"url":url,
+     "applicationCategory":"BusinessApplication","operatingSystem":"Web browser",
+     "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":CONFIG.siteUrl?CONFIG.siteUrl.replace(/\/+$/,"")+"/#/":""},
+      {"@type":"ListItem","position":2,"name":"Tools","item":CONFIG.siteUrl?CONFIG.siteUrl.replace(/\/+$/,"")+"/#/tools":""},
+      {"@type":"ListItem","position":3,"name":t.name,"item":url}]}
+  ];
+  if(t.faqs&&t.faqs.length)graph.push({"@type":"FAQPage","mainEntity":t.faqs.map(function(f){
+    return{"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}})});
+  return{"@context":"https://schema.org","@graph":graph};
 }
 function bindHome(){
+  function val(id){
+    var n=Number($(id).value);
+    return isFinite(n)&&Math.abs(n)<=1e12?Math.max(n,0):0;
+  }
   function calc(){
-    var price=parseFloat($("#m-price").value)||0,cost=parseFloat($("#m-cost").value)||0,
-        ship=parseFloat($("#m-ship").value)||0,ads=parseFloat($("#m-ads").value)||0;
+    var price=val("#m-price"),cost=val("#m-cost"),ship=val("#m-ship"),ads=val("#m-ads");
     var fees=price*0.029+0.30,profit=price-cost-ship-ads-fees;
     var el=$("#m-profit");el.textContent=money(profit,"USD");
     el.classList.toggle("neg",profit<0);
     $("#m-margin").textContent=price?pct(profit/price*100):"—";
-    $("#m-fees").textContent="After product, shipping, ads and an estimated "+money(fees,"USD")+" payment fee (2.9% + $0.30).";
+    $("#m-fees").textContent="After product, shipping, ads and an estimated "+money(fees,"USD")+" payment fee (2.9% + $0.30). Negative or invalid entries are treated as 0 here — use the full calculator for validated inputs.";
   }
   ["m-price","m-cost","m-ship","m-ads"].forEach(function(id){$("#"+id).addEventListener("input",calc)});
   calc();
+  bindNewsletter("home-news");
+  bindFavButtons(document);
 }
 function route(){
   var hash=window.location.hash||"#/";
@@ -1386,25 +2552,34 @@ function route(){
     setMeta("CommerceKit — Free eCommerce Tools & Calculators","Free profit margin, break-even ROAS, COD return, shipping and ad budget calculators for Shopify merchants, entrepreneurs, marketers and agencies.");
   }else if(parts[0]==="tools"&&parts.length===1){
     navKey="tools";
-    var q="";query.split("&").forEach(function(kv){var p=kv.split("=");if(p[0]==="q")q=decodeURIComponent(p[1]||"")});
-    main.innerHTML=viewTools(q);bind=bindTools;
-    setMeta("Free eCommerce Tools — CommerceKit","Browse free calculators: profit margin, break-even ROAS, discount, COD returns, shipping, ad budget, WhatsApp links and image resizing.");
+    var q="",catParam="";
+    query.split("&").forEach(function(kv){var p=kv.split("=");if(p[0]==="q")q=decodeURIComponent((p[1]||"").replace(/\+/g," "));if(p[0]==="cat")catParam=decodeURIComponent(p[1]||"")});
+    main.innerHTML=viewTools(q,catParam);
+    bind=function(){bindTools(catParam)};
+    setMeta("Free eCommerce Tools ("+TOOLS.length+") — CommerceKit","Browse "+TOOLS.length+" free calculators: profit margin, ROAS, pricing, fees, conversion, inventory, COD returns, shipping, WhatsApp links and image resizing.","/tools");
   }else if(parts[0]==="tools"&&parts.length===2&&toolById(parts[1])){
     navKey="tools";var t=toolById(parts[1]);
+    recordRecent(t.id);
     main.innerHTML=viewTool(t);
-    bind=function(){if(t.custom==="whatsapp")bindWhatsapp();else if(t.custom==="image")bindImage();else bindCalculator(t)};
-    setMeta(t.name+" — Free Online Tool | CommerceKit",t.short+" "+t.intro);
+    bind=function(){
+      bindFavButtons(document);
+      if(t.custom==="whatsapp")bindWhatsapp();else if(t.custom==="image")bindImage();else bindCalculator(t);
+    };
+    setMeta(t.name+" — Free Online Calculator | CommerceKit",t.short+" "+t.intro,"/tools/"+t.id,toolJsonLd(t));
   }else if(parts[0]==="pricing"){
     navKey="pricing";main.innerHTML=viewPricing();bind=bindPricing;
-    setMeta("Pricing — CommerceKit","Free calculators forever. Pro and Agency plans add saved scenarios, branded reports and team features.");
+    setMeta("Pricing — CommerceKit","Free calculators forever. Pro $12/month or $108/year; Agency $29/month or $276/year. Waitlist mode until payments are verified.","/pricing");
   }else if(parts[0]==="blog"&&parts.length===1){
-    navKey="blog";main.innerHTML=viewBlog();
-    setMeta("Blog — CommerceKit","Guides on eCommerce pricing, advertising and operations for online sellers.");
+    navKey="blog";main.innerHTML=viewBlog();bind=bindBlog;
+    setMeta("Blog & Guides — CommerceKit","Guides on eCommerce pricing, advertising and operations, including worked examples for every Phase 1 calculator.","/blog");
   }else if(parts[0]==="blog"&&parts.length===2){
     navKey="blog";
     var post=null;POSTS.forEach(function(p){if(p.slug===parts[1])post=p});
-    if(post){main.innerHTML=viewPost(post);setMeta(post.title+" — CommerceKit Blog",post.excerpt)}
+    if(post){main.innerHTML=viewPost(post);setMeta(post.title+" — CommerceKit Blog",post.excerpt,"/blog/"+post.slug,{"@context":"https://schema.org","@type":"Article","headline":post.title,"description":post.excerpt,"datePublished":post.date})}
     else{main.innerHTML=view404();setMeta("Page not found — CommerceKit","That page does not exist.")}
+  }else if(parts[0]==="roadmap"){
+    main.innerHTML=viewRoadmap();
+    setMeta("Roadmap & Implementation Status — CommerceKit","Phase 1 complete: "+TOOLS.length+" tools. Phase 2 and Phase 3 pending with blockers listed.","/roadmap");
   }else if(parts[0]==="faq"){
     navKey="faq";main.innerHTML=viewFaq();
     setMeta("FAQ — CommerceKit","Answers about CommerceKit tools, pricing, privacy, affiliate links and advertising.");
@@ -1421,7 +2596,7 @@ function route(){
   }else{
     main.innerHTML=view404();setMeta("Page not found — CommerceKit","That page does not exist.");
   }
-  $$("#navLinks a").forEach(function(a){
+  $$("#navLinks a, #navLinks .mega-btn").forEach(function(a){
     if(a.getAttribute("data-nav")===navKey)a.setAttribute("aria-current","page");
     else a.removeAttribute("aria-current");
   });
@@ -1430,12 +2605,15 @@ function route(){
     state.ads=false;route();toast("Ad placements hidden for this session");
   })});
   if(bind)bind();
+  bindFavButtons(main);
   window.scrollTo(0,0);
   main.focus({preventScroll:true});
 }
 /* ================= init ================= */
 $("#year").textContent=new Date().getFullYear();
-$("#footTools").innerHTML=TOOLS.map(function(t){return '<li><a href="#/tools/'+t.id+'">'+esc(t.name)+'</a></li>'}).join("");
+$("#footTools").innerHTML=POPULAR_IDS.map(function(id){return toolById(id)}).filter(Boolean).map(function(t){return '<li><a href="#/tools/'+t.id+'">'+esc(t.name)+'</a></li>'}).join("");
+$("#footCats").innerHTML=CATEGORIES.map(function(c){return '<li><a href="#/tools?cat='+encodeURIComponent(c.name)+'">'+esc(c.name)+'</a></li>'}).join("");
+$$("[data-tool-count]").forEach(function(el){el.textContent=TOOLS.length});
 $("#burger").addEventListener("click",function(){
   var open=$("#navLinks").classList.toggle("open");
   this.setAttribute("aria-expanded",String(open));
@@ -1450,6 +2628,62 @@ if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)
 }
 $("#modalBack").addEventListener("click",function(e){if(e.target===this)closeModal()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
+/* announcement bar */
+var announceClose=$("#announceClose");
+if(announceClose)announceClose.addEventListener("click",function(){
+  $("#announce").remove();storeSet("announceDismissed",true);
+});
+if(storeGet("announceDismissed",false)){var an=$("#announce");if(an)an.remove()}
+/* mega menu */
+(function(){
+  var btn=$("#megaBtn"),menu=$("#megaMenu");
+  if(!btn||!menu)return;
+  menu.innerHTML='<div class="mega-grid">'+CATEGORIES.map(function(c){
+    var tools=TOOLS.filter(function(t){return t.cat===c.name});
+    return '<div><h3>'+esc(c.name)+'</h3><ul>'+
+      (tools.length?tools.map(function(t){return '<li><a href="#/tools/'+t.id+'" role="menuitem">'+esc(t.name)+(t.isNew?' <span class="tag new">New</span>':"")+'</a></li>'}).join("")
+                   :'<li class="soon">Coming in a later phase — <a href="#/roadmap">roadmap</a></li>')+
+      '</ul></div>';
+  }).join("")+'</div><p style="margin-top:18px"><a class="btn btn-primary btn-sm" href="#/tools">Browse all '+TOOLS.length+' tools</a></p>';
+  function close(){menu.classList.remove("open");btn.setAttribute("aria-expanded","false")}
+  btn.addEventListener("click",function(e){
+    e.stopPropagation();
+    var open=menu.classList.toggle("open");
+    btn.setAttribute("aria-expanded",String(open));
+  });
+  menu.addEventListener("click",function(e){if(e.target.closest("a"))close()});
+  document.addEventListener("click",function(e){if(!menu.contains(e.target)&&e.target!==btn)close()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+})();
+/* global search */
+(function(){
+  var overlay=$("#searchOverlay"),input=$("#globalSearch"),results=$("#searchResults");
+  if(!overlay)return;
+  function render(){
+    var q=(input.value||"").toLowerCase().trim();
+    var list=TOOLS.filter(function(t){return !q||(t.name+" "+t.short+" "+t.cat).toLowerCase().indexOf(q)>-1}).slice(0,12);
+    results.innerHTML=list.length?list.map(function(t){
+      return '<li><a href="#/tools/'+t.id+'"><span>'+esc(t.name)+'</span><span class="sr-cat">'+esc(t.cat)+'</span></a></li>'}).join("")
+      :'<li style="padding:14px;color:var(--muted)">No tools match. Try “ROAS” or “pricing”, or <a href="#/contact">request a tool</a>.</li>';
+  }
+  function open(){overlay.classList.add("open");render();setTimeout(function(){input.focus()},30)}
+  function close(){overlay.classList.remove("open")}
+  $("#searchBtn").addEventListener("click",open);
+  $("#searchClose").addEventListener("click",close);
+  input.addEventListener("input",render);
+  results.addEventListener("click",function(e){if(e.target.closest("a"))close()});
+  overlay.addEventListener("click",function(e){if(e.target===overlay)close()});
+  document.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();open()}
+    if(e.key==="Escape")close();
+  });
+})();
+/* analytics: only when a real GA4 ID is configured */
+if(CONFIG.ga4Id){
+  var ga=document.createElement("script");
+  ga.async=true;ga.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(CONFIG.ga4Id);
+  document.head.appendChild(ga);
+}
 window.addEventListener("hashchange",route);
 route();
 </script>
